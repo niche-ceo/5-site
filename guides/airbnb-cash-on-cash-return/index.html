@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airbnb Cash-on-Cash Return: How to Calculate It (+ Free Calculator)</title>
+<meta name="description" content="Cash-on-cash return is annual cash flow divided by total cash invested -- but a short-term rental's total cash invested includes furnishing costs a long-term rental doesn't have. Here's the formula, why furnishing skews the number, and a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/airbnb-cash-on-cash-return/">
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Airbnb Cash-on-Cash Return: How to Calculate It (+ Free Calculator)">
+<meta property="og:description" content="Cash-on-cash return is annual cash flow divided by total cash invested -- but a short-term rental's total cash invested includes furnishing costs a long-term rental doesn't have. Here's the formula, why furnishing skews the number, and a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/airbnb-cash-on-cash-return/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/airbnb-cash-on-cash-return.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Airbnb Cash-on-Cash Return: How to Calculate It (+ Free Calculator)">
+<meta name="twitter:description" content="Cash-on-cash return is annual cash flow divided by total cash invested -- but a short-term rental's total cash invested includes furnishing costs a long-term rental doesn't have. Here's the formula, why furnishing skews the number, and a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/airbnb-cash-on-cash-return.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Airbnb Cash-on-Cash Return: How to Calculate It (+ Free Calculator)",
+  "description": "Cash-on-cash return is annual cash flow divided by total cash invested -- but a short-term rental's total cash invested includes furnishing costs a long-term rental doesn't have. Here's the formula, why furnishing skews the number, and a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/airbnb-cash-on-cash-return/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/airbnb-cash-on-cash-return/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/airbnb-cash-on-cash-return.png",
+  "datePublished": "2026-08-07T07:42:24+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Airbnb Cash-on-Cash Return: How to Calculate It",
+      "item": "https://niche-ceo.github.io/5/guides/airbnb-cash-on-cash-return/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.75rem 1rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.85rem; margin-bottom: 0.35rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 0.95rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate cash-on-cash return for a short-term rental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cash-on-Cash Return = Annual Cash Flow / Total Cash Invested. Annual Cash Flow is Net Operating Income minus annual mortgage payments (debt service). Total Cash Invested is the down payment plus closing costs plus furnishing and setup costs -- the last of which is specific to a short-term rental."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is total cash invested different for an Airbnb than a long-term rental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A short-term rental needs to be furnished and stocked before it can take a booking -- furniture, linens, kitchenware, decor, a smart lock -- while a long-term rental typically doesn't. That furnishing spend adds directly to Total Cash Invested, which mechanically lowers cash-on-cash return relative to the same property rented long-term, even before any difference in bookings or expenses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's a good cash-on-cash return for a short-term rental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no universal target -- it depends on market, financing, and risk tolerance. Short-term rental income tends to be higher-variance than long-term rent (occupancy swings by season, plus platform-fee and local-regulation risk), so many investors look for a wider cushion above their minimum acceptable long-term-rental return rather than treating the two as directly comparable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does furnishing cost ever pay for itself in the cash-on-cash calculation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not directly through the formula -- furnishing is an input that permanently raises Total Cash Invested, the denominator. What can offset it is the higher nightly rate and occupancy a furnished, staged short-term rental commands, which shows up in the cash-flow numerator instead, not as a reduction to the furnishing cost itself."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Airbnb Cash-on-Cash Return: How to Calculate It</h1>
+    <p class="sub">Cash-on-cash return divides annual cash flow by total cash invested --
+      but a short-term rental's total cash invested includes a furnishing bill a
+      long-term rental never has. Here's the exact formula and a free calculator that
+      shows the furnishing effect directly.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/airbnb-cash-on-cash-return.png" alt="Airbnb Cash-on-Cash Return: How to Calculate It" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Cash-on-Cash Return = Annual Cash
+      Flow &divide; Total Cash Invested. For a short-term rental, Total Cash Invested is
+      the down payment, plus closing costs, plus furnishing and setup costs -- the extra
+      line item that a long-term rental doesn't carry. Adding that furnishing spend to the
+      denominator lowers the return percentage even when the cash flow itself doesn't
+      change.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why furnishing changes the math</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Furnishing is cash out before day one</div>
+        <p>Furniture, linens, kitchenware, decor, a smart lock -- a short-term rental has
+          to be guest-ready before it can take its first booking. That spend leaves your
+          account the same way a down payment does.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It raises the denominator, not the numerator</div>
+        <p>Cash-on-cash return is cash flow divided by cash invested. Furnishing cost adds
+          only to the bottom of that fraction -- it doesn't touch the annual cash flow on
+          top unless it changes what you can charge per night.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Two identical properties can post different returns</div>
+        <p>The same property, same loan, same NOI -- but one run as a short-term rental
+          with a $15k furnishing bill will show a lower cash-on-cash return than the same
+          property run long-term, purely from the extra cash invested.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your Airbnb cash-on-cash return</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter the purchase
+        and financing numbers plus your projected net operating income (NOI) -- income
+        after cleaning, platform fees, management, and other operating costs, but before
+        the mortgage.</p>
+
+      <div class="calc-row">
+        <div><label for="price">Purchase price ($)</label><input type="number" id="price" step="1000" placeholder="320000"></div>
+        <div><label for="dp-pct">Down payment (%)</label><input type="number" id="dp-pct" step="1" placeholder="25"></div>
+        <div><label for="closing">Closing costs ($)</label><input type="number" id="closing" step="500" placeholder="6000"></div>
+      </div>
+      <div class="calc-row">
+        <div><label for="furnishing">Furnishing & setup costs ($)</label><input type="number" id="furnishing" step="500" placeholder="16000"></div>
+        <div><label for="noi">Annual NOI ($)</label><input type="number" id="noi" step="500" placeholder="34000"></div>
+        <div><label for="debt-service">Annual debt service ($)</label><input type="number" id="debt-service" step="500" placeholder="20400"></div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Total cash invested</div>
+          <div class="val" id="result-invested">&mdash;</div>
+          <div class="sub" id="result-invested-sub"></div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Annual cash flow</div>
+          <div class="val" id="result-cashflow">&mdash;</div>
+          <div class="sub">NOI minus annual debt service</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Cash-on-cash return</div>
+          <div class="val" id="result-coc">&mdash;</div>
+          <div class="sub" id="result-coc-sub"></div>
+        </div>
+      </div>
+      <p class="calc-hint">Total Cash Invested = Down Payment + Closing Costs + Furnishing
+        & Setup Costs. Annual Cash Flow = Annual NOI &minus; Annual Debt Service.
+        Cash-on-Cash Return = Annual Cash Flow &divide; Total Cash Invested. The "without
+        furnishing" figure shown below isolates furnishing's effect on the return by
+        removing only that one line item -- it is not a real long-term-rental scenario,
+        since a long-term rental's income and expenses would differ too. This is a
+        planning aid based on the numbers you enter, not a projection.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Same cash flow, different denominator</h2>
+    <table class="compare">
+      <tr><th>Scenario</th><th>Total cash invested</th><th>Effect on cash-on-cash return</th></tr>
+      <tr>
+        <td>Down payment + closing costs only (typical long-term rental)</td>
+        <td>Smaller denominator</td>
+        <td>Higher return for the same cash flow</td>
+      </tr>
+      <tr>
+        <td>Down payment + closing costs + furnishing (short-term rental)</td>
+        <td>Larger denominator</td>
+        <td>Lower return for the same cash flow</td>
+      </tr>
+      <tr>
+        <td>Furnishing spend recovered through higher nightly rate/occupancy</td>
+        <td>Same larger denominator</td>
+        <td>Higher cash flow can offset the extra cash invested -- but only if bookings
+          actually deliver it</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How do you calculate cash-on-cash return for a short-term rental?</dt>
+      <dd>Annual Cash Flow (NOI minus debt service) divided by Total Cash Invested (down
+        payment plus closing costs plus furnishing and setup costs).</dd>
+      <dt>Why is total cash invested different for an Airbnb than a long-term rental?</dt>
+      <dd>A short-term rental needs to be furnished and guest-ready before its first
+        booking; that spend adds to the denominator and lowers the return percentage on
+        its own.</dd>
+      <dt>What's a good cash-on-cash return for a short-term rental?</dt>
+      <dd>There's no universal target -- it depends on market, financing, and risk
+        tolerance, and STR income tends to be higher-variance than long-term rent.</dd>
+      <dt>Does furnishing cost ever pay for itself in the calculation?</dt>
+      <dd>Not through the formula directly -- it permanently raises the denominator. What
+        can offset it is the higher rate and occupancy a furnished unit commands, which
+        shows up in cash flow instead.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Model your full Airbnb cash flow, not just the return</h3>
+      <p>The Short-Term Rental (Airbnb) Profitability Analyzer builds Total Cash Invested,
+        NOI, debt service, and cash-on-cash return from your purchase price, financing,
+        peak/off-peak occupancy, and every STR-specific operating cost -- cleaning,
+        platform fees, co-hosting, furnishing reserve -- in one workbook.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../airbnb-vs-long-term-rental-calculator/">Airbnb
+        vs. long-term rental comparison</a> and <a href="../airbnb-occupancy-rate-calculator/">calculating
+        blended occupancy rate</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-break-even-occupancy/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Break-Even Occupancy: How Many Nights Do You Need? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-cap-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Cap Rate: How to Calculate It (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-furnishing-payback-period/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Furnishing & Setup Cost Payback: How Long to Recoup It? (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own numbers
+    before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var outInvested = document.getElementById('result-invested');
+  var outInvestedSub = document.getElementById('result-invested-sub');
+  var outCashflow = document.getElementById('result-cashflow');
+  var outCoC = document.getElementById('result-coc');
+  var outCoCSub = document.getElementById('result-coc-sub');
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  var fields = ['price', 'dp-pct', 'closing', 'furnishing', 'noi', 'debt-service'].map(function (id) {
+    return document.getElementById(id);
+  });
+
+  function compute() {
+    var price = parseFloat(fields[0].value);
+    var dpPct = parseFloat(fields[1].value);
+    var closing = parseFloat(fields[2].value);
+    var furnishing = parseFloat(fields[3].value);
+    var noi = parseFloat(fields[4].value);
+    var debtService = parseFloat(fields[5].value);
+
+    if ([price, dpPct, closing, furnishing, noi, debtService].some(function (v) { return isNaN(v); })) {
+      results.hidden = true;
+      return;
+    }
+
+    var downPayment = price * (dpPct / 100);
+    var totalInvested = downPayment + closing + furnishing;
+    var totalInvestedNoFurnishing = downPayment + closing;
+    var cashFlow = noi - debtService;
+
+    outInvested.textContent = money.format(totalInvested);
+    outInvestedSub.textContent = 'Down payment ' + money.format(downPayment) + ' + closing ' + money.format(closing) + ' + furnishing ' + money.format(furnishing);
+
+    outCashflow.textContent = money.format(cashFlow);
+
+    if (totalInvested > 0) {
+      var coc = cashFlow / totalInvested;
+      outCoC.textContent = (coc * 100).toFixed(1) + '%';
+      if (totalInvestedNoFurnishing > 0) {
+        var cocNoFurnishing = cashFlow / totalInvestedNoFurnishing;
+        outCoCSub.textContent = 'Without furnishing: ' + (cocNoFurnishing * 100).toFixed(1) + '% on the same cash flow';
+      } else {
+        outCoCSub.textContent = '';
+      }
+    } else {
+      outCoC.textContent = 'N/A';
+      outCoCSub.textContent = 'No cash invested';
+    }
+
+    results.hidden = false;
+  }
+
+  fields.forEach(function (el) {
+    el.addEventListener('input', compute);
+  });
+})();
+</script>
+
+</body>
+</html>

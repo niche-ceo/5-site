@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1031 Exchange Identification Rules: 3-Property, 200% &amp; 95% Rule Calculator</title>
+<meta name="description" content="Can you identify more than 3 replacement properties in a 1031 exchange? Check your identified properties against the 3-property, 200%, and 95% rules with a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/1031-exchange-identification-rules/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="1031 Exchange Identification Rules: 3-Property, 200% &amp; 95% Rule Calculator">
+<meta property="og:description" content="Can you identify more than 3 replacement properties in a 1031 exchange? Check your identified properties against the 3-property, 200%, and 95% rules with a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/1031-exchange-identification-rules/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/1031-exchange-identification-rules.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="1031 Exchange Identification Rules: 3-Property, 200% &amp; 95% Rule Calculator">
+<meta name="twitter:description" content="Can you identify more than 3 replacement properties in a 1031 exchange? Check your identified properties against the 3-property, 200%, and 95% rules with a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/1031-exchange-identification-rules.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "1031 Exchange Identification Rules: 3-Property, 200% &amp; 95% Rule Calculator",
+  "description": "Can you identify more than 3 replacement properties in a 1031 exchange? Check your identified properties against the 3-property, 200%, and 95% rules with a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/1031-exchange-identification-rules/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/1031-exchange-identification-rules/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/1031-exchange-identification-rules.png",
+  "datePublished": "2026-08-05T13:44:51+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "1031 Exchange Identification Rules: Can You Identify More Than 3 Properties?",
+      "item": "https://niche-ceo.github.io/5/guides/1031-exchange-identification-rules/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.9rem;
+    margin-bottom: 0.9rem;
+  }
+  .calc-row.sale-price { grid-template-columns: 1fr; max-width: 320px; margin-bottom: 1.25rem; }
+  .calc-results { margin-top: 1.1rem; }
+  .calc-results[hidden] { display: none; }
+  .status-banner {
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 0.9rem;
+  }
+  .status-banner.pass { background: #e5f3ea; border: 1px solid #bfe0cb; color: #1e5e37; }
+  .status-banner.fail { background: #fbe9e7; border: 1px solid #f0c4be; color: #8a2f22; }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.9rem;
+  }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.15rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I identify more than 3 replacement properties in a 1031 exchange?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, but only if you switch identification rules. The 3-property rule caps you at three properties regardless of value. To identify more than three, you must satisfy the 200% rule instead — their combined fair market value cannot exceed 200% of what you sold the relinquished property for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if my identified properties exceed the 200% rule limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you've identified more than three properties and their combined value exceeds 200% of your relinquished sale price, your identification only remains valid under the 95% rule — meaning you must actually acquire at least 95% of the total value identified. Falling short of that after missing the 200% cap disqualifies the exchange."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the 95% rule in a 1031 exchange and when would I use it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 95% rule lets you identify any number of properties at any combined value, with no cap, as long as you close on at least 95% of the total value identified. It's rarely chosen deliberately — it's mainly a fallback for exchanges that already exceeded the 3-property and 200% limits, since missing the 95% bar disqualifies the whole exchange."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the 1031 identification rules apply to the number of properties or their total value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both, depending on which rule you're using. The 3-property rule is purely a count limit — up to three properties at any value. The 200% and 95% rules ignore the count entirely and test the combined fair market value of everything identified against your relinquished sale price."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>1031 Exchange Identification Rules: Can You Identify More Than 3 Properties?</h1>
+    <p class="sub">The 3-property, 200%, and 95% rules explained — and a calculator that
+      checks your own identified properties against them.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/1031-exchange-identification-rules.png" alt="1031 Exchange Identification Rules: Can You Identify More Than 3 Properties?" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Within your 45-day identification
+      window, you must qualify under one of three IRS rules. The <strong>3-property rule</strong>
+      lets you identify up to three properties at any value. If you need more than three, the
+      <strong>200% rule</strong> lets you identify any number as long as their combined value
+      doesn't exceed 200% of your relinquished sale price. If you exceed that too, only the
+      <strong>95% rule</strong> can save the exchange — and it requires you to actually close
+      on 95% of what you identified.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>The three rules, and when each one matters</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">3-Property Rule</div>
+        <p>The default for most exchanges. Identify up to three properties, any value, no
+          math required. Use this unless you specifically need a wider net.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">200% Rule</div>
+        <p>Kicks in the moment you identify a fourth property. All identified properties
+          combined must stay at or under 200% of your relinquished sale price — exceed it
+          by even $1 and the whole identification fails this test.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">95% Rule</div>
+        <p>The fallback if you've already blown past both limits above. You must actually
+          acquire at least 95% of the total value identified — a high bar that turns a
+          identification-stage overreach into an acquisition-stage requirement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Check your own identified properties</h2>
+    <div class="calc">
+      <div class="calc-row sale-price">
+        <div>
+          <label for="sale-price">Relinquished property sale price</label>
+          <input type="number" id="sale-price" min="0" step="1000" placeholder="e.g. 450000">
+        </div>
+      </div>
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter the estimated
+        fair market value of each property you've identified (leave any blank).</p>
+      <div class="calc-row">
+        <div>
+          <label for="prop-1">Property 1 FMV</label>
+          <input type="number" id="prop-1" min="0" step="1000" placeholder="e.g. 300000">
+        </div>
+        <div>
+          <label for="prop-2">Property 2 FMV</label>
+          <input type="number" id="prop-2" min="0" step="1000" placeholder="e.g. 250000">
+        </div>
+        <div>
+          <label for="prop-3">Property 3 FMV</label>
+          <input type="number" id="prop-3" min="0" step="1000" placeholder="e.g. 180000">
+        </div>
+        <div>
+          <label for="prop-4">Property 4 FMV</label>
+          <input type="number" id="prop-4" min="0" step="1000" placeholder="e.g. 150000">
+        </div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="status-banner" id="status-banner"></div>
+        <div class="stat-grid">
+          <div class="calc-result">
+            <div class="label">Properties identified</div>
+            <div class="val" id="result-count">&mdash;</div>
+          </div>
+          <div class="calc-result">
+            <div class="label">Total identified value</div>
+            <div class="val" id="result-total">&mdash;</div>
+          </div>
+          <div class="calc-result">
+            <div class="label">% of relinquished sale price</div>
+            <div class="val" id="result-pct">&mdash;</div>
+          </div>
+        </div>
+      </div>
+      <p class="calc-hint">This checks the 3-property and 200% rules only — the 95% rule
+        depends on what you actually close on, not what you identify, so it can't be checked
+        until your exchange closes. This is a planning aid, not tax advice; confirm your
+        identification with your qualified intermediary.</p>
+
+      <table class="prop-table" style="width:100%; border-collapse:collapse; margin-top:1.25rem; font-size:0.9rem;">
+        <tr style="text-align:left; border-bottom:2px solid var(--border);">
+          <th style="padding:0.5rem 0.4rem;">Scenario</th>
+          <th style="padding:0.5rem 0.4rem;">Sale price</th>
+          <th style="padding:0.5rem 0.4rem;">Identified</th>
+          <th style="padding:0.5rem 0.4rem;">Total value</th>
+          <th style="padding:0.5rem 0.4rem;">Result</th>
+        </tr>
+        <tr style="border-bottom:1px solid var(--border);">
+          <td style="padding:0.5rem 0.4rem;">2 backup properties</td>
+          <td style="padding:0.5rem 0.4rem;">$450,000</td>
+          <td style="padding:0.5rem 0.4rem;">2</td>
+          <td style="padding:0.5rem 0.4rem;">$520,000</td>
+          <td style="padding:0.5rem 0.4rem;">Passes — 3-property rule</td>
+        </tr>
+        <tr style="border-bottom:1px solid var(--border);">
+          <td style="padding:0.5rem 0.4rem;">5 properties, modest value</td>
+          <td style="padding:0.5rem 0.4rem;">$450,000</td>
+          <td style="padding:0.5rem 0.4rem;">5</td>
+          <td style="padding:0.5rem 0.4rem;">$780,000</td>
+          <td style="padding:0.5rem 0.4rem;">Passes — 200% rule (173%)</td>
+        </tr>
+        <tr>
+          <td style="padding:0.5rem 0.4rem;">5 properties, high value</td>
+          <td style="padding:0.5rem 0.4rem;">$450,000</td>
+          <td style="padding:0.5rem 0.4rem;">5</td>
+          <td style="padding:0.5rem 0.4rem;">$1,100,000</td>
+          <td style="padding:0.5rem 0.4rem;">Fails — needs the 95% rule</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>Can I identify more than 3 replacement properties in a 1031 exchange?</dt>
+      <dd>Yes, but only under the 200% rule — their combined value can't exceed 200% of
+        your relinquished sale price. The 3-property rule itself caps you at three regardless
+        of value.</dd>
+      <dt>What happens if my identified properties exceed the 200% rule limit?</dt>
+      <dd>Your identification only survives under the 95% rule, which requires you to close
+        on at least 95% of the total value you identified. Missing that bar disqualifies the
+        exchange.</dd>
+      <dt>What is the 95% rule and when would I use it?</dt>
+      <dd>It removes both the count and value caps, but demands you actually acquire 95% of
+        what you identified. It's mainly a fallback for exchanges that already exceeded the
+        3-property and 200% limits.</dd>
+      <dt>Do these rules apply to the number of properties or their total value?</dt>
+      <dd>Both, depending on the rule: the 3-property rule is a pure count limit, while the
+        200% and 95% rules ignore count and test combined fair market value instead.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Track your identified properties against every rule automatically</h3>
+      <p>The 1031-Exchange Timeline Checklist spreadsheet computes your 45-day and 180-day
+        deadlines, tracks up to three identified properties against the 200% rule, and flags
+        identification status alongside all 12 exchange milestones — in the same tracker
+        covered in our <a href="../1031-exchange-deadlines/">deadlines guide</a>.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../1031-exchange-tax-filing-deadline/">when
+        you need a tax filing extension</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../1031-exchange-boot/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">1031 Exchange Boot: Cash & Mortgage Boot Explained (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../1031-exchange-deadlines/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">1031 Exchange Deadlines: 45-Day & 180-Day Rules Explained (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../1031-exchange-depreciation-recapture/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">1031 Exchange Depreciation Recapture: How Much Tax You Defer (+ Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>, and 1031 exchange rules can
+    vary by situation. Always confirm your specific identification against your exchange
+    documents with a qualified intermediary and a licensed tax professional before acting.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var saleInput = document.getElementById('sale-price');
+  var propInputs = [1, 2, 3, 4].map(function (i) { return document.getElementById('prop-' + i); });
+  var results = document.getElementById('calc-results');
+  var banner = document.getElementById('status-banner');
+  var outCount = document.getElementById('result-count');
+  var outTotal = document.getElementById('result-total');
+  var outPct = document.getElementById('result-pct');
+
+  function formatCurrency(n) {
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+
+  function compute() {
+    var sale = parseFloat(saleInput.value) || 0;
+    var values = propInputs
+      .map(function (el) { return parseFloat(el.value); })
+      .filter(function (v) { return v > 0; });
+
+    if (sale <= 0 || values.length === 0) { results.hidden = true; return; }
+
+    var count = values.length;
+    var total = values.reduce(function (a, b) { return a + b; }, 0);
+    var pct = total / sale;
+
+    outCount.textContent = count;
+    outTotal.textContent = formatCurrency(total);
+    outPct.textContent = (pct * 100).toFixed(1) + '%';
+
+    if (count <= 3) {
+      banner.className = 'status-banner pass';
+      banner.textContent = 'Passes — qualifies under the 3-property rule (' + count + ' of 3 used).';
+    } else if (total <= 2 * sale) {
+      banner.className = 'status-banner pass';
+      banner.textContent = 'Passes — qualifies under the 200% rule (' + (pct * 100).toFixed(1) + '% of sale price, limit 200%).';
+    } else {
+      banner.className = 'status-banner fail';
+      banner.textContent = 'Exceeds the 200% limit (' + (pct * 100).toFixed(1) + '% of sale price) — only the 95% rule (acquire 95%+ of identified value) can save this exchange.';
+    }
+
+    results.hidden = false;
+  }
+
+  saleInput.addEventListener('input', compute);
+  propInputs.forEach(function (el) { el.addEventListener('input', compute); });
+})();
+</script>
+
+</body>
+</html>

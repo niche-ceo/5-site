@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 70% Rule for House Flipping: How to Calculate Your Max Offer (+ Free Calculator)</title>
+<meta name="description" content="The 70% rule caps what a house flipper should pay for a property: 70% of after-repair value minus repair costs. How the formula works, where it breaks down, plus a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/70-percent-rule-house-flipping/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="The 70% Rule for House Flipping: How to Calculate Your Max Offer (+ Free Calculator)">
+<meta property="og:description" content="The 70% rule caps what a house flipper should pay for a property: 70% of after-repair value minus repair costs. How the formula works, where it breaks down, plus a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/70-percent-rule-house-flipping/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/70-percent-rule-house-flipping.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The 70% Rule for House Flipping: How to Calculate Your Max Offer (+ Free Calculator)">
+<meta name="twitter:description" content="The 70% rule caps what a house flipper should pay for a property: 70% of after-repair value minus repair costs. How the formula works, where it breaks down, plus a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/70-percent-rule-house-flipping.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The 70% Rule for House Flipping: How to Calculate Your Max Offer (+ Free Calculator)",
+  "description": "The 70% rule caps what a house flipper should pay for a property: 70% of after-repair value minus repair costs. How the formula works, where it breaks down, plus a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/70-percent-rule-house-flipping/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/70-percent-rule-house-flipping/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/70-percent-rule-house-flipping.png",
+  "datePublished": "2026-08-05T02:42:24+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The 70% Rule for House Flipping",
+      "item": "https://niche-ceo.github.io/5/guides/70-percent-rule-house-flipping/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  .calc-note {
+    font-size: 0.88rem;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    margin-top: 0.9rem;
+    color: var(--navy);
+  }
+  .calc-note[hidden] { display: none; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the 70% rule in house flipping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 70% rule is a quick screening formula for how much a flipper should pay for a property: Maximum Allowable Offer equals 70% of the after-repair value (ARV) minus estimated repair costs. The remaining 30% of ARV is meant to cover holding costs, selling costs, financing costs, and profit -- not just profit alone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is ARV (after-repair value)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ARV is the estimated resale value of a property after renovations are complete, based on comparable sales (comps) of similarly renovated homes nearby -- not the current as-is value and not a guess. It is normally estimated by pulling recently sold, renovated comps within a similar size, age, and location, then adjusting for differences."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the 70% rule always the right percentage to use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. 70% is a common starting point, but experienced flippers adjust it by market and deal: lower-value or slower-moving markets often use 65% or less to leave more margin, while some higher-value or fast-moving markets can support 75-80% since selling costs are a smaller percentage of a larger ARV and holding time is shorter. The rule is a fast screening filter, not a substitute for a full budget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the 70% rule include the cost of repairs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes -- repair costs are subtracted after applying the percentage to ARV, not before. The formula is (ARV x rule percentage) minus repair costs equals the maximum offer, so an underestimated repair budget directly inflates the maximum offer and erodes the margin the rule is meant to protect."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>The 70% Rule for House Flipping</h1>
+    <p class="sub">How to calculate the maximum price to pay for a flip using after-repair
+      value and repair costs -- and why 70% is a starting point, not a law.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/70-percent-rule-house-flipping.png" alt="The 70% Rule for House Flipping" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> The 70% rule says a flipper's
+      maximum offer should be no more than <strong>70% of the after-repair value (ARV) minus
+      repair costs</strong>. Example: a property worth $300,000 after renovation, needing
+      $40,000 in repairs, gives a maximum offer of (300,000 &times; 0.70) &minus; 40,000 =
+      $170,000. The 30% held back is meant to cover holding costs, selling costs, financing
+      costs, and profit combined -- not profit on its own.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why 70%, specifically</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">It's a margin buffer, not a profit number</div>
+        <p>The 30% held back has to absorb several costs at once: agent commissions and
+          closing costs on the resale (commonly 8-10% of ARV), holding costs while the
+          property sits (loan interest, taxes, insurance, utilities), financing costs on a
+          hard-money or private loan, and contingency for repair overruns -- profit is what's
+          left after all of that, not the 30% itself.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It's a screening filter, not a full budget</div>
+        <p>The rule exists to quickly reject deals that can't work before spending hours on a
+          full underwrite. A deal that clears the 70% test still needs a real, line-item
+          rehab budget and a comp-based ARV before an offer goes out -- the rule filters,
+          it doesn't replace the analysis.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your maximum offer</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="arv">After-repair value / ARV ($)</label>
+          <input type="number" id="arv" min="0" step="1000" placeholder="300000">
+        </div>
+        <div>
+          <label for="repairs">Estimated repair costs ($)</label>
+          <input type="number" id="repairs" min="0" step="500" placeholder="40000">
+        </div>
+        <div>
+          <label for="pct">Rule percentage (%)</label>
+          <input type="number" id="pct" min="1" max="100" step="1" placeholder="70">
+        </div>
+        <div>
+          <label for="asking">Seller's asking price (optional, $)</label>
+          <input type="number" id="asking" min="0" step="1000" placeholder="185000">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Maximum allowable offer</div>
+          <div class="val" id="result-mao">—</div>
+          <div class="sub">(ARV &times; rule %) &minus; repairs</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Margin held back</div>
+          <div class="val" id="result-margin">—</div>
+          <div class="sub">ARV minus MAO minus repairs</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Vs. asking price</div>
+          <div class="val" id="result-vs-asking">—</div>
+          <div class="sub" id="result-vs-asking-sub">enter an asking price to compare</div>
+        </div>
+      </div>
+      <p class="calc-hint">This is a quick screening estimate based on the numbers you enter,
+        not an appraisal, an ARV estimate, or a guaranteed repair budget -- both ARV and repair
+        costs still need to come from real comps and a line-item scope of work before you
+        make an offer.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>How the percentage shifts by market and deal</h2>
+    <table class="compare">
+      <tr><th>Situation</th><th>Typical adjustment</th></tr>
+      <tr>
+        <td>Lower-priced or slower-moving market</td>
+        <td>Often 60-65%. Selling costs and holding time eat a bigger share of a smaller ARV,
+          so the buffer needs to be wider.</td>
+      </tr>
+      <tr>
+        <td>Higher-priced or fast-moving market</td>
+        <td>Sometimes 75-80%. Fixed selling costs are a smaller percentage of a larger ARV,
+          and shorter time-on-market lowers holding-cost risk.</td>
+      </tr>
+      <tr>
+        <td>Heavy rehab / structural work</td>
+        <td>Push toward a lower percentage (more buffer) -- repair-cost overruns are the most
+          common way a flip's actual margin comes in below plan.</td>
+      </tr>
+      <tr>
+        <td>Light cosmetic rehab</td>
+        <td>Can support a higher percentage -- less repair-budget uncertainty and typically
+          less time on the project.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked</h2>
+    <dl class="faq">
+      <dt>What is the 70% rule in house flipping?</dt>
+      <dd>Maximum offer equals 70% of ARV minus estimated repair costs -- the remaining 30%
+        covers holding, selling, and financing costs plus profit combined.</dd>
+      <dt>What is ARV (after-repair value)?</dt>
+      <dd>The estimated resale value once renovations are complete, based on comps of
+        similarly renovated, nearby, recently sold homes -- not the current as-is value.</dd>
+      <dt>Is the 70% rule always the right percentage to use?</dt>
+      <dd>No -- it's a common starting point that shifts by market and deal. Slower or
+        lower-priced markets often use 65% or less; some fast-moving, higher-value markets
+        can support 75-80%.</dd>
+      <dt>Does the 70% rule include the cost of repairs?</dt>
+      <dd>Yes -- repairs are subtracted after applying the percentage to ARV, so an
+        underestimated repair budget directly inflates the maximum offer.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Budget the rehab, not just the offer</h3>
+      <p>The Fix-&amp;-Flip Rehab Budget template tracks the line-item scope of work behind
+        your repair estimate -- by trade, with contingency built in -- so the number you plug
+        into this rule is a real budget, not a guess.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../arv-after-repair-value-calculator/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">How to Calculate ARV (After Repair Value) Using Comps (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../hard-money-draw-schedule/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Hard Money Draw Schedule: How Rehab Draws Work (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../house-flipping-roi-calculator/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">How to Calculate House Flipping Profit and ROI (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, legal, or tax advice</strong>, and does not predict or
+    promise any future return, resale value, or profit. Always verify your own numbers with
+    real comps and a licensed contractor's estimate before making an investment decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var ids = ['arv', 'repairs', 'pct', 'asking'];
+  var inputs = {};
+  ids.forEach(function (id) { inputs[id] = document.getElementById(id); });
+  var results = document.getElementById('calc-results');
+  var outMao = document.getElementById('result-mao');
+  var outMargin = document.getElementById('result-margin');
+  var outVsAsking = document.getElementById('result-vs-asking');
+  var outVsAskingSub = document.getElementById('result-vs-asking-sub');
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  function recalc() {
+    var arv = parseFloat(inputs.arv.value);
+    var repairs = parseFloat(inputs.repairs.value);
+    var pctRaw = inputs.pct.value;
+    var pct = pctRaw === '' ? 70 : parseFloat(pctRaw);
+    var askingRaw = inputs.asking.value;
+    var asking = askingRaw === '' ? null : parseFloat(askingRaw);
+
+    if ([arv, repairs, pct].some(function (v) { return isNaN(v) || v < 0; }) || arv <= 0) {
+      results.hidden = true;
+      return;
+    }
+
+    var mao = arv * (pct / 100) - repairs;
+    var margin = arv - mao - repairs;
+
+    outMao.textContent = money.format(mao);
+    outMargin.textContent = money.format(margin);
+
+    if (asking === null || isNaN(asking) || asking < 0) {
+      outVsAsking.textContent = '—';
+      outVsAskingSub.textContent = 'enter an asking price to compare';
+    } else {
+      var diff = mao - asking;
+      if (diff >= 0) {
+        outVsAsking.textContent = money.format(diff) + ' under';
+        outVsAskingSub.textContent = 'asking price is within your maximum offer';
+      } else {
+        outVsAsking.textContent = money.format(Math.abs(diff)) + ' over';
+        outVsAskingSub.textContent = 'asking price exceeds your maximum offer';
+      }
+    }
+
+    results.hidden = false;
+  }
+
+  ids.forEach(function (id) { inputs[id].addEventListener('input', recalc); });
+})();
+</script>
+
+</body>
+</html>

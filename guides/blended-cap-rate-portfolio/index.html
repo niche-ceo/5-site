@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blended Cap Rate: How to Compare a Rental Property Portfolio (+ Free Calculator)</title>
+<meta name="description" content="How to calculate blended cap rate across a rental property portfolio -- total net operating income divided by total purchase price, weighted by size instead of averaged. Includes a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/blended-cap-rate-portfolio/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Blended Cap Rate: How to Compare a Rental Property Portfolio (+ Free Calculator)">
+<meta property="og:description" content="How to calculate blended cap rate across a rental property portfolio -- total net operating income divided by total purchase price, weighted by size instead of averaged. Includes a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/blended-cap-rate-portfolio/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/blended-cap-rate-portfolio.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blended Cap Rate: How to Compare a Rental Property Portfolio (+ Free Calculator)">
+<meta name="twitter:description" content="How to calculate blended cap rate across a rental property portfolio -- total net operating income divided by total purchase price, weighted by size instead of averaged. Includes a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/blended-cap-rate-portfolio.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Blended Cap Rate: How to Compare a Rental Property Portfolio (+ Free Calculator)",
+  "description": "How to calculate blended cap rate across a rental property portfolio -- total net operating income divided by total purchase price, weighted by size instead of averaged. Includes a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/blended-cap-rate-portfolio/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/blended-cap-rate-portfolio/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/blended-cap-rate-portfolio.png",
+  "datePublished": "2026-08-05T05:42:29+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Blended Cap Rate: Comparing a Rental Property Portfolio",
+      "item": "https://niche-ceo.github.io/5/guides/blended-cap-rate-portfolio/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fff;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  .prop-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 0.5rem; }
+  .prop-table th, .prop-table td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); }
+  .prop-table th { color: var(--muted); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is blended cap rate in real estate investing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's a single cap rate figure for an entire portfolio of rental properties, calculated by adding up every property's net operating income and dividing by the sum of every property's purchase price -- rather than averaging each property's individual cap rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate blended cap rate for a portfolio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For each property, calculate annual net operating income (monthly rent minus monthly operating expenses, times 12). Sum that across every property, then sum every property's purchase price. Divide total net operating income by total purchase price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why not just average each property's cap rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A simple average weights a $130,000 property the same as a $310,000 one, which distorts the result. Blended cap rate weights each property by its own size, so a larger property naturally pulls the portfolio number more than a smaller one -- the same way it does in your actual returns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does blended cap rate include mortgage payments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Cap rate is an unlevered measure -- it uses net operating income before debt service, so it can compare properties regardless of how each one is financed. Cash-on-cash return is the levered measure that does account for financing and cash invested."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Blended Cap Rate: Comparing a Rental Property Portfolio</h1>
+    <p class="sub">How to combine every property in your portfolio into one size-weighted cap
+      rate instead of a misleading simple average, plus a free calculator.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/blended-cap-rate-portfolio.png" alt="Blended Cap Rate: Comparing a Rental Property Portfolio" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Blended cap rate = total annual net
+      operating income across every property (monthly rent &minus; monthly operating expenses,
+      &times; 12) divided by total purchase price across every property. It's a
+      size-weighted average, not a simple average of each property's individual cap rate.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why blend instead of average</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">A simple average ignores size</div>
+        <p>Averaging three cap rates of 7.6%, 8.75%, and 7.1% gives 7.8% -- but that treats a
+          $130,000 condo the same as a $310,000 triplex, even though the triplex drives far
+          more of your actual dollars.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Blending weights by dollars, not by count</div>
+        <p>Summing every property's income and every property's price first, then dividing,
+          lets larger properties pull the portfolio number the same way they pull your
+          actual total return.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">One number for the whole portfolio</div>
+        <p>A blended cap rate gives a single at-a-glance figure to track quarter over
+          quarter as you add, sell, or refinance properties -- instead of juggling a separate
+          rate per property.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own portfolio's blended cap rate</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter up to three
+        properties. Leave a purchase price blank to skip it.</p>
+
+      <div class="calc-row">
+        <div>
+          <label for="price-1">Property 1 purchase price</label>
+          <input type="number" id="price-1" min="0" step="1000" placeholder="e.g. 185000">
+        </div>
+        <div>
+          <label for="rent-1">Monthly rent</label>
+          <input type="number" id="rent-1" min="0" step="10" placeholder="e.g. 1650">
+        </div>
+        <div>
+          <label for="exp-1">Monthly expenses</label>
+          <input type="number" id="exp-1" min="0" step="10" placeholder="e.g. 474">
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="price-2">Property 2 purchase price</label>
+          <input type="number" id="price-2" min="0" step="1000" placeholder="e.g. 240000">
+        </div>
+        <div>
+          <label for="rent-2">Monthly rent</label>
+          <input type="number" id="rent-2" min="0" step="10" placeholder="e.g. 2400">
+        </div>
+        <div>
+          <label for="exp-2">Monthly expenses</label>
+          <input type="number" id="exp-2" min="0" step="10" placeholder="e.g. 650">
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="price-3">Property 3 purchase price</label>
+          <input type="number" id="price-3" min="0" step="1000" placeholder="e.g. 130000">
+        </div>
+        <div>
+          <label for="rent-3">Monthly rent</label>
+          <input type="number" id="rent-3" min="0" step="10" placeholder="e.g. 1150">
+        </div>
+        <div>
+          <label for="exp-3">Monthly expenses</label>
+          <input type="number" id="exp-3" min="0" step="10" placeholder="e.g. 380">
+        </div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Total purchase price</div>
+          <div class="val" id="result-price">&mdash;</div>
+          <div class="sub">across entered properties</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Total annual NOI</div>
+          <div class="val" id="result-noi">&mdash;</div>
+          <div class="sub">(rent &minus; expenses) &times; 12, summed</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Blended cap rate</div>
+          <div class="val" id="result-caprate">&mdash;</div>
+          <div class="sub">total NOI &divide; total price</div>
+        </div>
+      </div>
+      <p class="calc-hint">Monthly expenses here exclude mortgage/debt service -- cap rate is
+        an unlevered measure, so financing terms don't affect it. A property with a blank
+        purchase price is skipped from every total.</p>
+
+      <table class="prop-table">
+        <tr><th>Property</th><th>Purchase price</th><th>Monthly rent</th><th>Monthly expenses</th><th>Individual cap rate</th></tr>
+        <tr><td>Example 1</td><td>$185,000</td><td>$1,650</td><td>$474</td><td>7.6%</td></tr>
+        <tr><td>Example 2</td><td>$240,000</td><td>$2,400</td><td>$650</td><td>8.8%</td></tr>
+        <tr><td>Example 3</td><td>$130,000</td><td>$1,150</td><td>$380</td><td>7.1%</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What is blended cap rate in real estate investing?</dt>
+      <dd>A single cap rate for an entire portfolio, calculated from total net operating
+        income divided by total purchase price across all properties -- not an average of
+        each property's individual cap rate.</dd>
+      <dt>How do you calculate blended cap rate for a portfolio?</dt>
+      <dd>Sum each property's annual net operating income (monthly rent minus monthly
+        operating expenses, times 12), sum each property's purchase price, then divide the
+        first total by the second.</dd>
+      <dt>Why not just average each property's cap rate?</dt>
+      <dd>A simple average weights every property equally regardless of size, which distorts
+        the result. Blending weights each property by its own dollars.</dd>
+      <dt>Does blended cap rate include mortgage payments?</dt>
+      <dd>No -- cap rate is unlevered and excludes debt service, so it can compare properties
+        regardless of financing. Cash-on-cash return is the levered figure that accounts for
+        financing and cash invested.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>See your whole portfolio at a glance, not just three properties</h3>
+      <p>The Portfolio Dashboard spreadsheet runs this same blended cap rate math -- plus
+        blended cash-on-cash return, total equity, and monthly cash flow -- across up to 8
+        properties automatically, with a row-per-property comparison table and bar charts
+        showing which properties are actually working.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../blended-cash-on-cash-return-portfolio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Blended Cash-on-Cash Return: Comparing a Rental Property Portfolio (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../portfolio-debt-service-coverage-ratio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../portfolio-equity-growth/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Portfolio Equity: How to Calculate Total Equity Across Rental Properties (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own
+    numbers against your own statements before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var outPrice = document.getElementById('result-price');
+  var outNoi = document.getElementById('result-noi');
+  var outCapRate = document.getElementById('result-caprate');
+  var rows = [1, 2, 3].map(function (i) {
+    return {
+      price: document.getElementById('price-' + i),
+      rent: document.getElementById('rent-' + i),
+      exp: document.getElementById('exp-' + i)
+    };
+  });
+
+  function formatCurrency(n) {
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+
+  function compute() {
+    var anyPrice = rows.some(function (r) { return r.price.value !== ''; });
+    if (!anyPrice) { results.hidden = true; return; }
+
+    var totalPrice = 0;
+    var totalNoi = 0;
+    rows.forEach(function (r) {
+      var price = parseFloat(r.price.value);
+      if (!price || price <= 0) { return; }
+      var rent = parseFloat(r.rent.value) || 0;
+      var exp = parseFloat(r.exp.value) || 0;
+      totalPrice += price;
+      totalNoi += (rent - exp) * 12;
+    });
+
+    outPrice.textContent = formatCurrency(totalPrice);
+    outNoi.textContent = formatCurrency(totalNoi);
+    outCapRate.textContent = totalPrice > 0 ? (totalNoi / totalPrice * 100).toFixed(2) + '%' : '—';
+    results.hidden = false;
+  }
+
+  rows.forEach(function (r) {
+    r.price.addEventListener('input', compute);
+    r.rent.addEventListener('input', compute);
+    r.exp.addEventListener('input', compute);
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Loan-to-Value (LTV): How Leveraged Is Your Rental Portfolio? (+ Free Calculator)</title>
+<meta name="description" content="How to calculate your rental portfolio's blended loan-to-value ratio across every property, and why leverage is a different question from cap rate, cash-on-cash return, or total equity. Includes a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/portfolio-loan-to-value/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Portfolio Loan-to-Value (LTV): How Leveraged Is Your Rental Portfolio? (+ Free Calculator)">
+<meta property="og:description" content="How to calculate your rental portfolio's blended loan-to-value ratio across every property, and why leverage is a different question from cap rate, cash-on-cash return, or total equity. Includes a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/portfolio-loan-to-value/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/portfolio-loan-to-value.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Portfolio Loan-to-Value (LTV): How Leveraged Is Your Rental Portfolio? (+ Free Calculator)">
+<meta name="twitter:description" content="How to calculate your rental portfolio's blended loan-to-value ratio across every property, and why leverage is a different question from cap rate, cash-on-cash return, or total equity. Includes a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/portfolio-loan-to-value.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Portfolio Loan-to-Value (LTV): How Leveraged Is Your Rental Portfolio? (+ Free Calculator)",
+  "description": "How to calculate your rental portfolio's blended loan-to-value ratio across every property, and why leverage is a different question from cap rate, cash-on-cash return, or total equity. Includes a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/portfolio-loan-to-value/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/portfolio-loan-to-value/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/portfolio-loan-to-value.png",
+  "datePublished": "2026-08-07T14:42:42+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Portfolio Loan-to-Value (LTV): How Leveraged Is Your Rental Portfolio?",
+      "item": "https://niche-ceo.github.io/5/guides/portfolio-loan-to-value/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.3;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-result.highlight { border: 1px solid var(--accent); }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is portfolio loan-to-value (LTV)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Portfolio LTV is your total current loan balance across every property divided by the total current value of those same properties, expressed as a percentage. It rolls per-property leverage into a single blended figure -- a portfolio can hold one heavily leveraged property and one nearly paid off and still show a moderate LTV overall, so the blended number and any single property's own LTV can tell different stories."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is portfolio LTV different from cap rate or cash-on-cash return?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cap rate and cash-on-cash return measure how a portfolio is performing -- income relative to price or cash invested. LTV measures how a portfolio is financed -- debt relative to current value. Two portfolios can post an identical blended cap rate while carrying very different LTV, because leverage doesn't appear anywhere in the cap rate formula (it deliberately excludes debt service). LTV isolates the financing question on its own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an ideal portfolio LTV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no single ideal number -- it depends on your goals, how much of a value decline you want to be able to absorb before your equity is at risk, and the terms available to you. A lower LTV means more equity cushion and typically fewer refinancing constraints; a higher LTV means more leverage working for (or against) you. This calculator reports your blended ratio so you can judge it against your own comfort level, not a fixed target."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why calculate LTV at the portfolio level instead of per property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A single property's LTV only tells you about that one loan. Portfolio LTV tells you your overall equity cushion and leverage exposure across everything you own combined -- the number a lender or your own risk assessment cares about when you're evaluating the portfolio as a whole, such as before a cash-out refinance, a HELOC, or adding another property."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Portfolio Loan-to-Value (LTV): How Leveraged Is Your Rental Portfolio?</h1>
+    <p class="sub">Cap rate and cash-on-cash return tell you how a portfolio is performing.
+      LTV tells you how it's financed -- a different question with its own answer.
+      Here's how to calculate your own blended ratio, plus a free calculator.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/portfolio-loan-to-value.png" alt="Portfolio Loan-to-Value (LTV): How Leveraged Is Your Rental Portfolio?" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> add up the current loan balance
+      across every property you own, add up their current value, and divide the two. That
+      blended ratio is your portfolio LTV -- the higher it is, the less equity cushion you
+      hold relative to your properties' combined value, and the more your overall position
+      depends on financing rather than ownership.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Leverage is a separate question from performance</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Cap rate excludes debt on purpose</div>
+        <p>The standard cap rate formula deliberately leaves out debt service so properties
+          can be compared on an unlevered basis. That's useful for comparing deals, but it
+          means cap rate can't tell you anything about how leveraged your portfolio actually
+          is -- a strong blended cap rate says nothing about how much of it is financed.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">One property can hide behind another</div>
+        <p>A portfolio can show a moderate blended LTV while one property sits at 90%+
+          leverage and another is nearly paid off. The blended figure is useful for the
+          portfolio as a whole, but it's still worth checking whether that average is masking
+          a concentrated risk in a single property.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own portfolio LTV</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="totaldebt">Total current loan balance across all properties ($)</label>
+          <input type="number" id="totaldebt" min="0" step="1000" placeholder="763700">
+        </div>
+        <div>
+          <label for="totalvalue">Total current value across all properties ($)</label>
+          <input type="number" id="totalvalue" min="0" step="1000" placeholder="1101000">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result highlight">
+          <div class="label">Portfolio LTV</div>
+          <div class="val" id="result-ltv">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Total equity (value &minus; debt)</div>
+          <div class="val" id="result-equity">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Equity cushion</div>
+          <div class="val" id="result-cushion">&mdash;</div>
+          <div class="sub" id="result-cushion-sub"></div>
+        </div>
+      </div>
+      <p class="calc-hint">This is an organizational planning aid based on the numbers you
+        enter -- not a lending pre-qualification, a refinance eligibility check, or a
+        substitute for your lender's own underwriting. It only calculates the ratio between
+        the totals you provide.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Reading your blended LTV</h2>
+    <table class="compare">
+      <tr><th>Portfolio LTV</th><th>What it suggests</th></tr>
+      <tr>
+        <td>Under 50%</td>
+        <td>A large equity cushion relative to combined value -- more room to absorb a value
+          decline before equity is at risk, and typically more flexibility when seeking
+          financing.</td>
+      </tr>
+      <tr>
+        <td>50% &ndash; 75%</td>
+        <td>A moderate, commonly seen range for an actively financed rental portfolio --
+          meaningful leverage with a real equity cushion still in place.</td>
+      </tr>
+      <tr>
+        <td>Above 75%</td>
+        <td>A thinner equity cushion relative to combined value -- worth understanding which
+          properties are driving it and how sensitive your position is to a value decline or
+          a change in financing terms.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked</h2>
+    <dl class="faq">
+      <dt>What is portfolio loan-to-value (LTV)?</dt>
+      <dd>Portfolio LTV is your total current loan balance across every property divided by
+        the total current value of those same properties, expressed as a percentage. It
+        rolls per-property leverage into a single blended figure -- a portfolio can hold one
+        heavily leveraged property and one nearly paid off and still show a moderate LTV
+        overall, so the blended number and any single property's own LTV can tell different
+        stories.</dd>
+      <dt>How is portfolio LTV different from cap rate or cash-on-cash return?</dt>
+      <dd>Cap rate and cash-on-cash return measure how a portfolio is performing -- income
+        relative to price or cash invested. LTV measures how a portfolio is financed -- debt
+        relative to current value. Two portfolios can post an identical blended cap rate
+        while carrying very different LTV, because leverage doesn't appear anywhere in the
+        cap rate formula (it deliberately excludes debt service). LTV isolates the financing
+        question on its own.</dd>
+      <dt>Is there an ideal portfolio LTV?</dt>
+      <dd>There is no single ideal number -- it depends on your goals, how much of a value
+        decline you want to be able to absorb before your equity is at risk, and the terms
+        available to you. A lower LTV means more equity cushion and typically fewer
+        refinancing constraints; a higher LTV means more leverage working for (or against)
+        you. This calculator reports your blended ratio so you can judge it against your own
+        comfort level, not a fixed target.</dd>
+      <dt>Why calculate LTV at the portfolio level instead of per property?</dt>
+      <dd>A single property's LTV only tells you about that one loan. Portfolio LTV tells you
+        your overall equity cushion and leverage exposure across everything you own combined
+        -- the number a lender or your own risk assessment cares about when you're evaluating
+        the portfolio as a whole, such as before a cash-out refinance, a HELOC, or adding
+        another property.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>See leverage alongside every other portfolio metric</h3>
+      <p>The Portfolio Dashboard rolls current loan balance, current value, equity, cap rate,
+        and cash-on-cash return into one comparison table across up to 8 properties -- so your
+        blended LTV updates the moment you edit a balance or a value, no separate math
+        required.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../blended-cap-rate-portfolio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Blended Cap Rate: How to Compare a Rental Property Portfolio (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../blended-cash-on-cash-return-portfolio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Blended Cash-on-Cash Return: Comparing a Rental Property Portfolio (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../portfolio-debt-service-coverage-ratio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt? (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>, and does not predict or promise
+    any future return, appraisal outcome, or loan approval. Always verify current lending
+    requirements and consult a qualified professional before making an investment decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var ids = ['totaldebt', 'totalvalue'];
+  var inputs = {};
+  ids.forEach(function (id) { inputs[id] = document.getElementById(id); });
+  var results = document.getElementById('calc-results');
+  var outLtv = document.getElementById('result-ltv');
+  var outEquity = document.getElementById('result-equity');
+  var outCushion = document.getElementById('result-cushion');
+  var outCushionSub = document.getElementById('result-cushion-sub');
+  var pct = new Intl.NumberFormat('en-US', { style: 'percent', maximumFractionDigits: 1 });
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  function recalc() {
+    var totalDebt = parseFloat(inputs.totaldebt.value);
+    var totalValue = parseFloat(inputs.totalvalue.value);
+
+    if ([totalDebt, totalValue].some(function (v) { return isNaN(v); }) || totalValue <= 0 || totalDebt < 0) {
+      results.hidden = true;
+      return;
+    }
+
+    var ltv = totalDebt / totalValue;
+    var equity = totalValue - totalDebt;
+    var cushion = 1 - ltv;
+
+    outLtv.textContent = pct.format(ltv);
+    outEquity.textContent = usd.format(equity);
+    outCushion.textContent = pct.format(cushion);
+    outCushionSub.textContent = 'equity as a share of total value';
+    results.hidden = false;
+  }
+
+  ids.forEach(function (id) { inputs[id].addEventListener('input', recalc); });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Gross Rent Multiplier (GRM): Comparing Pricing Efficiency Across a Rental Portfolio (+ Free Calculator)</title>
+<meta name="description" content="How to calculate blended gross rent multiplier (GRM) across a rental property portfolio -- total purchase price divided by total annual gross rent -- to compare pricing efficiency across properties. Includes a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/portfolio-gross-rent-multiplier/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Portfolio Gross Rent Multiplier (GRM): Comparing Pricing Efficiency Across a Rental Portfolio (+ Free Calculator)">
+<meta property="og:description" content="How to calculate blended gross rent multiplier (GRM) across a rental property portfolio -- total purchase price divided by total annual gross rent -- to compare pricing efficiency across properties. Includes a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/portfolio-gross-rent-multiplier/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/portfolio-gross-rent-multiplier.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Portfolio Gross Rent Multiplier (GRM): Comparing Pricing Efficiency Across a Rental Portfolio (+ Free Calculator)">
+<meta name="twitter:description" content="How to calculate blended gross rent multiplier (GRM) across a rental property portfolio -- total purchase price divided by total annual gross rent -- to compare pricing efficiency across properties. Includes a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/portfolio-gross-rent-multiplier.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Portfolio Gross Rent Multiplier (GRM): Comparing Pricing Efficiency Across a Rental Portfolio (+ Free Calculator)",
+  "description": "How to calculate blended gross rent multiplier (GRM) across a rental property portfolio -- total purchase price divided by total annual gross rent -- to compare pricing efficiency across properties. Includes a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/portfolio-gross-rent-multiplier/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/portfolio-gross-rent-multiplier/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/portfolio-gross-rent-multiplier.png",
+  "datePublished": "2026-08-08T08:43:33+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Portfolio Gross Rent Multiplier (GRM): Comparing Pricing Efficiency",
+      "item": "https://niche-ceo.github.io/5/guides/portfolio-gross-rent-multiplier/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fff;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  .prop-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 0.5rem; }
+  .prop-table th, .prop-table td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); }
+  .prop-table th { color: var(--muted); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is gross rent multiplier (GRM) in real estate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GRM is a quick screening ratio equal to a property's purchase price divided by its gross annual rent, before any operating expenses are subtracted. It answers roughly how many years of gross rent it would take to buy the property outright."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate GRM for a whole portfolio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sum every property's purchase price, sum every property's annual gross rent (monthly rent times 12), then divide total purchase price by total annual rent -- the same size-weighted, blended approach used for blended cap rate, not a simple average of each property's individual GRM."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What counts as a \"good\" GRM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no universal threshold -- it depends on local rent levels and property type. A lower GRM means you're paying less relative to the rent the property generates, so GRM is most useful for comparing properties against each other or against local market norms, not for judging a single deal in isolation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does GRM account for expenses, vacancy, or financing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. GRM uses gross rent only, before operating expenses, vacancy loss, or debt service are subtracted. That's what makes it fast to calculate, but it also means GRM should be paired with cap rate or cash-on-cash return -- which do account for those costs -- before making a decision."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Portfolio Gross Rent Multiplier (GRM): Comparing Pricing Efficiency</h1>
+    <p class="sub">How to blend gross rent multiplier across every property in your portfolio
+      into one size-weighted figure for comparing pricing efficiency, plus a free
+      calculator.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/portfolio-gross-rent-multiplier.png" alt="Portfolio Gross Rent Multiplier (GRM): Comparing Pricing Efficiency" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Gross rent multiplier (GRM) =
+      purchase price &divide; annual gross rent. For a whole portfolio, blend it the same way
+      as blended cap rate: total purchase price across every property &divide; total annual
+      gross rent across every property. A lower blended GRM means you're paying fewer years
+      of rent to own the portfolio -- it's a fast pricing-efficiency screen, not a
+      profitability measure on its own.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why GRM matters for a portfolio</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">A fast screening ratio</div>
+        <p>GRM only needs purchase price and gross rent -- no expense figures, no financing
+          terms -- so you can eyeball how a property's price compares to its rent-generating
+          potential in seconds.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Blend it like cap rate, not average it</div>
+        <p>Sum every property's purchase price and every property's annual gross rent first,
+          then divide -- the same size-weighting logic as blended cap rate, so a larger
+          property pulls the portfolio number proportionally more than a smaller one.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">A screen, not a verdict</div>
+        <p>GRM ignores operating expenses and vacancy entirely, so use it to compare
+          properties or spot an overpriced outlier -- then confirm with cap rate or
+          cash-on-cash return before deciding anything.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own portfolio's blended GRM</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter up to three
+        properties. Leave a purchase price blank to skip it.</p>
+
+      <div class="calc-row">
+        <div>
+          <label for="price-1">Property 1 purchase price</label>
+          <input type="number" id="price-1" min="0" step="1000" placeholder="e.g. 185000">
+        </div>
+        <div>
+          <label for="rent-1">Monthly gross rent</label>
+          <input type="number" id="rent-1" min="0" step="10" placeholder="e.g. 1650">
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="price-2">Property 2 purchase price</label>
+          <input type="number" id="price-2" min="0" step="1000" placeholder="e.g. 240000">
+        </div>
+        <div>
+          <label for="rent-2">Monthly gross rent</label>
+          <input type="number" id="rent-2" min="0" step="10" placeholder="e.g. 2400">
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="price-3">Property 3 purchase price</label>
+          <input type="number" id="price-3" min="0" step="1000" placeholder="e.g. 130000">
+        </div>
+        <div>
+          <label for="rent-3">Monthly gross rent</label>
+          <input type="number" id="rent-3" min="0" step="10" placeholder="e.g. 1150">
+        </div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Total purchase price</div>
+          <div class="val" id="result-price">&mdash;</div>
+          <div class="sub">across entered properties</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Total annual gross rent</div>
+          <div class="val" id="result-rent">&mdash;</div>
+          <div class="sub">monthly rent &times; 12, summed</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Blended GRM</div>
+          <div class="val" id="result-grm">&mdash;</div>
+          <div class="sub">total price &divide; total annual rent</div>
+        </div>
+      </div>
+      <p class="calc-hint">A lower GRM means the portfolio is priced cheaper relative to its
+        rent. A property with a blank purchase price is skipped from every total.</p>
+
+      <table class="prop-table">
+        <tr><th>Property</th><th>Purchase price</th><th>Monthly rent</th><th>Individual GRM</th></tr>
+        <tr><td>Example 1</td><td>$185,000</td><td>$1,650</td><td>9.34</td></tr>
+        <tr><td>Example 2</td><td>$240,000</td><td>$2,400</td><td>8.33</td></tr>
+        <tr><td>Example 3</td><td>$130,000</td><td>$1,150</td><td>9.42</td></tr>
+      </table>
+      <p class="calc-hint" style="margin-top:0.75rem;">Blended across all three: $555,000
+        total price &divide; $62,400 total annual rent = <strong>8.89</strong>. Notice this
+        sits closer to Property 2's 8.33 than a simple average of 9.03 would suggest --
+        Property 2 is the largest and pulls the blended figure toward it, the same
+        size-weighting effect as blended cap rate. Property 3, at 9.42, is the most
+        expensive of the three relative to its rent and worth a second look.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What is gross rent multiplier (GRM) in real estate?</dt>
+      <dd>A quick screening ratio equal to a property's purchase price divided by its gross
+        annual rent, before any operating expenses are subtracted -- roughly how many years
+        of gross rent it would take to buy the property outright.</dd>
+      <dt>How do you calculate GRM for a whole portfolio?</dt>
+      <dd>Sum every property's purchase price, sum every property's annual gross rent (monthly
+        rent times 12), then divide total price by total rent -- the same size-weighted,
+        blended approach as blended cap rate, not an average of each property's individual
+        GRM.</dd>
+      <dt>What counts as a "good" GRM?</dt>
+      <dd>There's no universal threshold -- it depends on local rent levels and property type.
+        A lower GRM means less price paid relative to rent, so it's most useful for comparing
+        properties against each other or local market norms, not judging one deal alone.</dd>
+      <dt>Does GRM account for expenses, vacancy, or financing?</dt>
+      <dd>No -- GRM uses gross rent only, before expenses, vacancy loss, or debt service.
+        Pair it with cap rate or cash-on-cash return, which do account for those costs,
+        before making a decision.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>See blended GRM alongside every other portfolio metric</h3>
+      <p>The Portfolio Dashboard spreadsheet tracks purchase price and gross rent for up to 8
+        properties automatically, alongside blended cap rate, blended cash-on-cash return,
+        total equity, and monthly cash flow -- one comparison table instead of a separate
+        calculation per property.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../blended-cap-rate-portfolio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Blended Cap Rate: How to Compare a Rental Property Portfolio (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../blended-cash-on-cash-return-portfolio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Blended Cash-on-Cash Return: Comparing a Rental Property Portfolio (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../portfolio-debt-service-coverage-ratio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt? (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own
+    numbers against your own statements before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var outPrice = document.getElementById('result-price');
+  var outRent = document.getElementById('result-rent');
+  var outGrm = document.getElementById('result-grm');
+  var rows = [1, 2, 3].map(function (i) {
+    return {
+      price: document.getElementById('price-' + i),
+      rent: document.getElementById('rent-' + i)
+    };
+  });
+
+  function formatCurrency(n) {
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+
+  function compute() {
+    var anyPrice = rows.some(function (r) { return r.price.value !== ''; });
+    if (!anyPrice) { results.hidden = true; return; }
+
+    var totalPrice = 0;
+    var totalRent = 0;
+    rows.forEach(function (r) {
+      var price = parseFloat(r.price.value);
+      if (!price || price <= 0) { return; }
+      var rent = parseFloat(r.rent.value) || 0;
+      totalPrice += price;
+      totalRent += rent * 12;
+    });
+
+    outPrice.textContent = formatCurrency(totalPrice);
+    outRent.textContent = formatCurrency(totalRent);
+    outGrm.textContent = totalRent > 0 ? (totalPrice / totalRent).toFixed(2) : '—';
+    results.hidden = false;
+  }
+
+  rows.forEach(function (r) {
+    r.price.addEventListener('input', compute);
+    r.rent.addEventListener('input', compute);
+  });
+})();
+</script>
+
+</body>
+</html>

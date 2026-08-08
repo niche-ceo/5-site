@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipeline Stage Conversion Rate: Where Real Estate Deals Stall (+ Free Calculator)</title>
+<meta name="description" content="How to calculate stage conversion rate for a real estate deal pipeline -- the share of deals advancing from one CRM stage to the next, and which stage leaks the most deals. Includes a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/pipeline-stage-conversion-rate/">
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Pipeline Stage Conversion Rate: Where Real Estate Deals Stall (+ Free Calculator)">
+<meta property="og:description" content="How to calculate stage conversion rate for a real estate deal pipeline -- the share of deals advancing from one CRM stage to the next, and which stage leaks the most deals. Includes a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/pipeline-stage-conversion-rate/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/pipeline-stage-conversion-rate.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pipeline Stage Conversion Rate: Where Real Estate Deals Stall (+ Free Calculator)">
+<meta name="twitter:description" content="How to calculate stage conversion rate for a real estate deal pipeline -- the share of deals advancing from one CRM stage to the next, and which stage leaks the most deals. Includes a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/pipeline-stage-conversion-rate.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Pipeline Stage Conversion Rate: Where Real Estate Deals Stall (+ Free Calculator)",
+  "description": "How to calculate stage conversion rate for a real estate deal pipeline -- the share of deals advancing from one CRM stage to the next, and which stage leaks the most deals. Includes a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/pipeline-stage-conversion-rate/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/pipeline-stage-conversion-rate/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/pipeline-stage-conversion-rate.png",
+  "datePublished": "2026-08-08T06:43:52+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Pipeline Stage Conversion Rate: Where Real Estate Deals Stall",
+      "item": "https://niche-ceo.github.io/5/guides/pipeline-stage-conversion-rate/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 2fr 1.4fr;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fff;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is pipeline stage conversion rate in real estate investing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The share of deals that advance from one pipeline stage to the next -- for example, the percentage of contacted leads that make it to the analyzing stage. Unlike deal win rate, which only looks at the two end states, stage conversion rate is calculated separately for each transition, showing exactly where deals fall out along the way."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate stage conversion rate for a real estate deal pipeline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For each stage boundary, divide the number of deals that reached the later stage by the number that reached the earlier stage. If 40 deals reached Contacted and 18 of those reached Analyzing, the Contacted-to-Analyzing conversion rate is 18 / 40 = 45%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is stage conversion rate different from deal win rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Win rate compares only closed won deals to closed lost deals, ignoring how a deal moved through earlier stages. Stage conversion rate breaks the same journey into segments -- Lead to Contacted, Contacted to Analyzing, and so on -- so a weak win rate can be traced back to the specific stage where most deals are actually being lost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need special software to track stage conversion rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No -- a spreadsheet works fine, but it does need a running count of how many deals ever reached each stage, not just each deal's current stage. A CRM snapshot alone (today's stage for each active deal) can't reconstruct history; keep a simple running tally each time a deal advances or drops out of a stage."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Pipeline Stage Conversion Rate: Where Real Estate Deals Stall</h1>
+    <p class="sub">The share of deals that advance from one pipeline stage to the next, why
+      it's a different number from win rate, and a free calculator for your own stages.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/pipeline-stage-conversion-rate.png" alt="Pipeline Stage Conversion Rate: Where Real Estate Deals Stall" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Stage conversion rate is the
+      percentage of deals that make it from one pipeline stage to the next -- calculated
+      separately for each boundary (Lead &rarr; Contacted, Contacted &rarr; Analyzing,
+      Analyzing &rarr; Under Contract, Under Contract &rarr; Closed Won). It's a different
+      question from deal win rate, which only compares the two closed outcomes.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why win rate alone doesn't show you the leak</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Win rate hides which stage is the problem</div>
+        <p>A 30% win rate could mean weak lead sourcing, sloppy follow-up after first
+          contact, or underwriting that falls apart once a deal goes under contract. Win
+          rate alone can't tell those apart.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Each boundary is a different fix</div>
+        <p>A low Lead-to-Contacted rate points at outreach and response time. A low
+          Analyzing-to-Under-Contract rate points at your offers or underwriting standards.
+          Same overall result, completely different corrective action.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It needs a running count, not just today's snapshot</div>
+        <p>The Deal Pipeline CRM template tracks each deal's current stage, not a log of
+          every deal that ever passed through each one. Getting a real conversion number
+          means tallying deals as they move, not just reading today's Stage column.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own stage conversion rates</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter how many
+        deals ever reached each stage over the period you're measuring (a month, a quarter,
+        or since you started tracking). Each number should be a running count, not a
+        current snapshot -- a deal that advanced counts toward every stage it passed
+        through.</p>
+
+      <div class="calc-row">
+        <div>
+          <label for="lead">Reached Lead</label>
+          <input type="number" id="lead" min="0" step="1" placeholder="e.g. 60">
+        </div>
+        <div>
+          <label for="contacted">Reached Contacted</label>
+          <input type="number" id="contacted" min="0" step="1" placeholder="e.g. 40">
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="analyzing">Reached Analyzing</label>
+          <input type="number" id="analyzing" min="0" step="1" placeholder="e.g. 18">
+        </div>
+        <div>
+          <label for="undercontract">Reached Under Contract</label>
+          <input type="number" id="undercontract" min="0" step="1" placeholder="e.g. 9">
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="closedwon">Reached Closed Won</label>
+          <input type="number" id="closedwon" min="0" step="1" placeholder="e.g. 6">
+        </div>
+        <div></div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Lead &rarr; Contacted</div>
+          <div class="val" id="result-r1">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Contacted &rarr; Analyzing</div>
+          <div class="val" id="result-r2">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Analyzing &rarr; Under Contract</div>
+          <div class="val" id="result-r3">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Under Contract &rarr; Closed Won</div>
+          <div class="val" id="result-r4">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Overall Lead &rarr; Closed Won</div>
+          <div class="val" id="result-overall">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Weakest stage</div>
+          <div class="val" id="result-weakest">&mdash;</div>
+          <div class="sub" id="result-weakest-note"></div>
+        </div>
+      </div>
+      <p class="calc-hint">Stage names match the Deal Pipeline CRM template's own Stage
+        dropdown, so these figures line up directly with the deals you're already
+        tracking there.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What is pipeline stage conversion rate in real estate investing?</dt>
+      <dd>The share of deals that advance from one pipeline stage to the next -- for
+        example, the percentage of contacted leads that make it to the analyzing stage.
+        Unlike deal win rate, it's calculated separately for each transition, showing
+        exactly where deals fall out along the way.</dd>
+      <dt>How do you calculate stage conversion rate for a real estate deal pipeline?</dt>
+      <dd>Divide the number of deals that reached the later stage by the number that
+        reached the earlier stage, for each boundary. 18 of 40 contacted deals reaching
+        Analyzing is a 45% Contacted-to-Analyzing conversion rate.</dd>
+      <dt>How is stage conversion rate different from deal win rate?</dt>
+      <dd>Win rate compares only closed won to closed lost deals. Stage conversion rate
+        breaks the same journey into segments, so a weak win rate can be traced back to the
+        specific stage where most deals are actually being lost.</dd>
+      <dt>Do I need special software to track stage conversion rate?</dt>
+      <dd>No -- a spreadsheet works, but it needs a running count of deals that ever reached
+        each stage, not just each deal's current stage. A CRM snapshot alone can't
+        reconstruct that history, so keep a simple running tally as deals move.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Track every stage from the same pipeline</h3>
+      <p>The Deal Pipeline CRM spreadsheet rolls up win rate, weighted pipeline value, and
+        days-in-pipeline from the same deal roster you're already keeping -- add a running
+        tally column alongside it to track stage conversion the same way.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../deal-win-rate/">deal win rate</a> and
+        <a href="../weighted-pipeline-value/">scoring pipeline value by stage</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../days-in-pipeline-real-estate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Days in Pipeline: How to Track Real Estate Deal Cycle Time (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deal-source-win-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deal Source Win Rate: Which Lead Channel Actually Converts? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deal-win-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deal Win Rate: How to Calculate It for a Real Estate Pipeline (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own
+    numbers before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+<!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var leadInput = document.getElementById('lead');
+  var contactedInput = document.getElementById('contacted');
+  var analyzingInput = document.getElementById('analyzing');
+  var underContractInput = document.getElementById('undercontract');
+  var closedWonInput = document.getElementById('closedwon');
+  var outR1 = document.getElementById('result-r1');
+  var outR2 = document.getElementById('result-r2');
+  var outR3 = document.getElementById('result-r3');
+  var outR4 = document.getElementById('result-r4');
+  var outOverall = document.getElementById('result-overall');
+  var outWeakest = document.getElementById('result-weakest');
+  var outWeakestNote = document.getElementById('result-weakest-note');
+
+  function pct(numerator, denominator) {
+    if (denominator <= 0) { return null; }
+    return numerator / denominator;
+  }
+
+  function fmt(rate) {
+    return rate === null ? 'N/A' : (rate * 100).toFixed(1) + '%';
+  }
+
+  function compute() {
+    var raw = [leadInput.value, contactedInput.value, analyzingInput.value, underContractInput.value, closedWonInput.value];
+    if (raw.every(function (v) { return v === ''; })) { results.hidden = true; return; }
+
+    function num(v) {
+      var n = parseFloat(v);
+      return isNaN(n) || n < 0 ? 0 : n;
+    }
+
+    var lead = num(leadInput.value);
+    var contacted = num(contactedInput.value);
+    var analyzing = num(analyzingInput.value);
+    var underContract = num(underContractInput.value);
+    var closedWon = num(closedWonInput.value);
+
+    var stages = [
+      { label: 'Lead → Contacted', rate: pct(contacted, lead) },
+      { label: 'Contacted → Analyzing', rate: pct(analyzing, contacted) },
+      { label: 'Analyzing → Under Contract', rate: pct(underContract, analyzing) },
+      { label: 'Under Contract → Closed Won', rate: pct(closedWon, underContract) }
+    ];
+
+    outR1.textContent = fmt(stages[0].rate);
+    outR2.textContent = fmt(stages[1].rate);
+    outR3.textContent = fmt(stages[2].rate);
+    outR4.textContent = fmt(stages[3].rate);
+    outOverall.textContent = fmt(pct(closedWon, lead));
+
+    var valid = stages.filter(function (s) { return s.rate !== null; });
+    if (valid.length === 0) {
+      outWeakest.textContent = 'N/A';
+      outWeakestNote.textContent = 'enter at least one stage boundary';
+    } else {
+      var weakest = valid.reduce(function (a, b) { return b.rate < a.rate ? b : a; });
+      outWeakest.textContent = weakest.label;
+      outWeakestNote.textContent = fmt(weakest.rate) + ' conversion';
+    }
+
+    results.hidden = false;
+  }
+
+  [leadInput, contactedInput, analyzingInput, underContractInput, closedWonInput].forEach(function (input) {
+    input.addEventListener('input', compute);
+  });
+})();
+</script>
+
+</body>
+</html>

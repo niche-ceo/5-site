@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Days in Pipeline: How to Track Real Estate Deal Cycle Time (+ Free Calculator)</title>
+<meta name="description" content="How to calculate days in pipeline for a real estate deal -- days since it was added for an active deal, or add-to-close days for a closed one. Includes a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/days-in-pipeline-real-estate/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Days in Pipeline: How to Track Real Estate Deal Cycle Time (+ Free Calculator)">
+<meta property="og:description" content="How to calculate days in pipeline for a real estate deal -- days since it was added for an active deal, or add-to-close days for a closed one. Includes a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/days-in-pipeline-real-estate/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/days-in-pipeline-real-estate.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Days in Pipeline: How to Track Real Estate Deal Cycle Time (+ Free Calculator)">
+<meta name="twitter:description" content="How to calculate days in pipeline for a real estate deal -- days since it was added for an active deal, or add-to-close days for a closed one. Includes a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/days-in-pipeline-real-estate.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Days in Pipeline: How to Track Real Estate Deal Cycle Time (+ Free Calculator)",
+  "description": "How to calculate days in pipeline for a real estate deal -- days since it was added for an active deal, or add-to-close days for a closed one. Includes a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/days-in-pipeline-real-estate/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/days-in-pipeline-real-estate/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/days-in-pipeline-real-estate.png",
+  "datePublished": "2026-08-05T18:44:36+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Days in Pipeline: Tracking Real Estate Deal Cycle Time",
+      "item": "https://niche-ceo.github.io/5/guides/days-in-pipeline-real-estate/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="date"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fff;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  .breakdown { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 1rem; }
+  .breakdown[hidden] { display: none; }
+  .breakdown th, .breakdown td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); }
+  .breakdown th { color: var(--muted); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does \"days in pipeline\" mean for a real estate deal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's how long a deal has been in your pipeline. For a deal still active, it's today's date minus the date it was added. For a deal that already closed, it's the close date minus the date it was added -- a fixed historical cycle-time record."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is days in pipeline different from win rate or weighted pipeline value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Win rate measures how often closed deals succeed, and weighted pipeline value estimates what active deals are worth today. Days in pipeline measures speed, not outcome or value -- it flags deals that are stalling before you know whether they'll close at all."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do closed deals still show a days-in-pipeline number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A closed deal's days-in-pipeline freezes at add-to-close, rather than continuing to count up after the close date. That frozen number is what builds your own cycle-time history -- the benchmark you compare new active deals against."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's a good number of days for a deal to stay in the pipeline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no universal number -- cycle time depends heavily on deal source and complexity (a wholesaler assignment closes far faster than a negotiated off-market purchase). Track your own average from closed deals and use it as the benchmark for whether an active deal is running long."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Days in Pipeline: Tracking Real Estate Deal Cycle Time</h1>
+    <p class="sub">How long a deal has actually been in your pipeline -- active or closed --
+      and a free calculator to check your own deals against your average.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/days-in-pipeline-real-estate.png" alt="Days in Pipeline: Tracking Real Estate Deal Cycle Time" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Days in Pipeline = today minus the
+      date a deal was added, for a deal still active. For a deal that already closed, it's
+      the close date minus the date added instead -- a frozen cycle-time record rather than a
+      number that keeps climbing after the deal is done.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why it runs on two different clocks</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Active deals count up to today</div>
+        <p>A lead, a deal being analyzed, or one under contract keeps accruing days until it
+          closes one way or the other -- the number moves every day you check it.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Closed deals freeze at the close date</div>
+        <p>Once a deal is Closed Won or Closed Lost, its days-in-pipeline stops at that close
+          date. It becomes a fixed data point, not a moving one -- the raw material for your
+          own cycle-time average.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It's a speed check, not a value or outcome metric</div>
+        <p>Win rate tells you if deals close; weighted pipeline value tells you what they're
+          worth. Days in pipeline tells you if a deal is stalling -- often the earliest warning,
+          before either of those numbers moves.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Check your own deals against your average</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter up to three
+        deals' add dates. Fill in a close date only for deals that have already closed --
+        leave it blank for a deal still active.</p>
+
+      <div class="calc-row">
+        <div>
+          <label for="added-1">Deal 1 date added</label>
+          <input type="date" id="added-1">
+        </div>
+        <div>
+          <label for="closed-1">Close date (blank = still active)</label>
+          <input type="date" id="closed-1">
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="added-2">Deal 2 date added</label>
+          <input type="date" id="added-2">
+        </div>
+        <div>
+          <label for="closed-2">Close date (blank = still active)</label>
+          <input type="date" id="closed-2">
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="added-3">Deal 3 date added</label>
+          <input type="date" id="added-3">
+        </div>
+        <div>
+          <label for="closed-3">Close date (blank = still active)</label>
+          <input type="date" id="closed-3">
+        </div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Average days to close</div>
+          <div class="val" id="result-avg">&mdash;</div>
+          <div class="sub" id="result-avg-sub"></div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Longest active deal</div>
+          <div class="val" id="result-oldest">&mdash;</div>
+          <div class="sub" id="result-oldest-sub"></div>
+        </div>
+      </div>
+      <table class="breakdown" id="breakdown" hidden>
+        <tr><th>Deal</th><th>Days</th><th>Status</th></tr>
+      </table>
+      <p class="calc-hint">Average days to close uses only deals with a close date entered.
+        An active deal is flagged if it's already running longer than that average.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What does "days in pipeline" mean for a real estate deal?</dt>
+      <dd>How long a deal has been in your pipeline -- today minus the date added for an
+        active deal, or close date minus date added for one that already closed.</dd>
+      <dt>How is days in pipeline different from win rate or weighted pipeline value?</dt>
+      <dd>Win rate measures whether closed deals succeed; weighted pipeline value estimates
+        what active deals are worth. Days in pipeline measures speed, and often flags a
+        stalling deal before either of those numbers moves.</dd>
+      <dt>Why do closed deals still show a days-in-pipeline number?</dt>
+      <dd>It freezes at add-to-close instead of continuing to climb after the deal is done --
+        that frozen number is what builds your own cycle-time history.</dd>
+      <dt>What's a good number of days for a deal to stay in the pipeline?</dt>
+      <dd>There's no universal number -- it depends on deal source and complexity. Track your
+        own average from closed deals and use it as the benchmark for active ones.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Track cycle time across your whole pipeline</h3>
+      <p>The Deal Pipeline CRM spreadsheet computes Days in Pipeline automatically for every
+        deal in your roster, alongside win rate and weighted pipeline value from the same
+        deal list -- so a stalling deal shows up the moment you check the sheet.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../deal-win-rate/">calculating deal win
+        rate</a> and <a href="../weighted-pipeline-value/">scoring pipeline value by
+        stage</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deal-source-win-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deal Source Win Rate: Which Lead Channel Actually Converts? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deal-win-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deal Win Rate: How to Calculate It for a Real Estate Pipeline (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deals-closing-next-30-days/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deals Closing in the Next 30 Days: How to Forecast a Pipeline (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own
+    numbers before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var breakdown = document.getElementById('breakdown');
+  var outAvg = document.getElementById('result-avg');
+  var outAvgSub = document.getElementById('result-avg-sub');
+  var outOldest = document.getElementById('result-oldest');
+  var outOldestSub = document.getElementById('result-oldest-sub');
+  var rows = [1, 2, 3].map(function (i) {
+    return {
+      idx: i,
+      added: document.getElementById('added-' + i),
+      closed: document.getElementById('closed-' + i)
+    };
+  });
+
+  function parseDate(value) {
+    if (!value) { return null; }
+    var parts = value.split('-');
+    return new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+  }
+
+  function diffDays(from, to) {
+    var msPerDay = 24 * 60 * 60 * 1000;
+    return Math.round((to.getTime() - from.getTime()) / msPerDay);
+  }
+
+  function compute() {
+    var today = new Date();
+    today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+
+    var entries = [];
+    rows.forEach(function (r) {
+      var added = parseDate(r.added.value);
+      if (!added) { return; }
+      var closedDate = parseDate(r.closed.value);
+      if (closedDate) {
+        entries.push({ idx: r.idx, days: diffDays(added, closedDate), status: 'closed' });
+      } else {
+        entries.push({ idx: r.idx, days: diffDays(added, today), status: 'active' });
+      }
+    });
+
+    if (entries.length === 0) {
+      results.hidden = true;
+      breakdown.hidden = true;
+      return;
+    }
+
+    var closedEntries = entries.filter(function (e) { return e.status === 'closed'; });
+    var activeEntries = entries.filter(function (e) { return e.status === 'active'; });
+
+    if (closedEntries.length > 0) {
+      var avg = closedEntries.reduce(function (sum, e) { return sum + e.days; }, 0) / closedEntries.length;
+      outAvg.textContent = Math.round(avg) + ' days';
+      outAvgSub.textContent = closedEntries.length + ' closed deal' + (closedEntries.length === 1 ? '' : 's') + ' entered';
+    } else {
+      avg = null;
+      outAvg.textContent = '—';
+      outAvgSub.textContent = 'enter a close date to see this';
+    }
+
+    if (activeEntries.length > 0) {
+      var oldest = activeEntries.reduce(function (a, b) { return b.days > a.days ? b : a; });
+      outOldest.textContent = oldest.days + ' days (Deal ' + oldest.idx + ')';
+      if (avg !== null) {
+        outOldestSub.textContent = oldest.days > avg
+          ? 'longer than your average — worth a check-in'
+          : 'within your average';
+      } else {
+        outOldestSub.textContent = 'no closed deals entered yet to compare against';
+      }
+    } else {
+      outOldest.textContent = '—';
+      outOldestSub.textContent = 'no active deals entered';
+    }
+
+    var tbody = '<tr><th>Deal</th><th>Days</th><th>Status</th></tr>';
+    entries.forEach(function (e) {
+      var statusText = e.status === 'closed' ? 'Closed (add to close)' : 'Active (add to today)';
+      tbody += '<tr><td>Deal ' + e.idx + '</td><td>' + e.days + '</td><td>' + statusText + '</td></tr>';
+    });
+    breakdown.innerHTML = tbody;
+    breakdown.hidden = false;
+    results.hidden = false;
+  }
+
+  rows.forEach(function (r) {
+    r.added.addEventListener('input', compute);
+    r.closed.addEventListener('input', compute);
+  });
+})();
+</script>
+
+</body>
+</html>

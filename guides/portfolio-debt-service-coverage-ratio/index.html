@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt? (+ Free Calculator)</title>
+<meta name="description" content="How to calculate your rental portfolio's blended debt service coverage ratio (DSCR) across every property, why a healthy blended cap rate can still hide a negative DSCR, and a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/portfolio-debt-service-coverage-ratio/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt? (+ Free Calculator)">
+<meta property="og:description" content="How to calculate your rental portfolio's blended debt service coverage ratio (DSCR) across every property, why a healthy blended cap rate can still hide a negative DSCR, and a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/portfolio-debt-service-coverage-ratio/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/portfolio-debt-service-coverage-ratio.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt? (+ Free Calculator)">
+<meta name="twitter:description" content="How to calculate your rental portfolio's blended debt service coverage ratio (DSCR) across every property, why a healthy blended cap rate can still hide a negative DSCR, and a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/portfolio-debt-service-coverage-ratio.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt? (+ Free Calculator)",
+  "description": "How to calculate your rental portfolio's blended debt service coverage ratio (DSCR) across every property, why a healthy blended cap rate can still hide a negative DSCR, and a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/portfolio-debt-service-coverage-ratio/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/portfolio-debt-service-coverage-ratio/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/portfolio-debt-service-coverage-ratio.png",
+  "datePublished": "2026-08-07T23:43:06+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt?",
+      "item": "https://niche-ceo.github.io/5/guides/portfolio-debt-service-coverage-ratio/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.3;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-result.highlight { border: 1px solid var(--accent); }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  .calc-note {
+    font-size: 0.88rem;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    margin-top: 0.9rem;
+    color: var(--navy);
+  }
+  .calc-note[hidden] { display: none; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is portfolio DSCR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Portfolio DSCR is your total net operating income (rent minus operating expenses, before debt service) across every property you own, divided by your total monthly debt service across those same properties. It rolls each property's coverage into one blended ratio -- a portfolio can hold one property that's deeply cash-flow negative and several that are comfortably covering their payments and still land above or below 1.00 depending on how those cancel out."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is portfolio DSCR different from the DSCR used to qualify a single DSCR loan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most DSCR-loan programs (the no-income-verification loans used to buy one investment property) calculate DSCR as gross rent divided by PITIA -- principal, interest, taxes, insurance, and HOA -- with no operating-expense deduction. Portfolio DSCR, as commercial and blanket lenders typically use it, is net operating income (rent minus operating expenses) divided by total debt service across every property combined. Same underlying idea -- does income cover the payment -- but a different formula and a portfolio-wide scope instead of a single loan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can one weak property drag down an otherwise healthy portfolio DSCR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Because portfolio DSCR sums income and debt service across every property before dividing, a single property with negative cash flow -- high vacancy, an underwater rate, or expenses that have outrun rent -- can pull the blended ratio below 1.00 even while every other property in the portfolio is comfortably covering its own payment. A blended cap rate or cash-on-cash figure looking healthy doesn't rule this out, since neither one expresses coverage as a ratio against total debt service the way DSCR does."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do portfolio and blanket lenders care about DSCR at the portfolio level?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A blanket loan, portfolio refinance, or cross-collateralized line of credit is underwritten against the combined income and combined payment of every property it covers, not any single property in isolation. Portfolio DSCR is the number that answers whether that combined income supports that combined payment -- the same question a single-property DSCR loan asks, just scaled to everything the lender's facility would be secured by."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt?</h1>
+    <p class="sub">Cap rate and cash-on-cash return tell you how a portfolio is performing.
+      DSCR tells you whether its combined income actually covers its combined loan
+      payments -- a coverage question of its own. Here's how to calculate your blended
+      ratio, plus a free calculator.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/portfolio-debt-service-coverage-ratio.png" alt="Portfolio DSCR: Is Your Whole Rental Portfolio Covering Its Debt?" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> add up net operating income
+      (rent minus operating expenses, before debt service) across every property you
+      own, add up their total monthly debt service, and divide the two. That blended
+      ratio is your portfolio DSCR -- the number that tells you whether your combined
+      rental income actually covers your combined loan payments, a question cap rate
+      and cash-on-cash return don't answer on their own.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Coverage is a separate question from performance</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">DSCR = Portfolio NOI &divide; Total Debt Service</div>
+        <p>The blended version of the general commercial DSCR formula: total net
+          operating income across every property, divided by total monthly debt
+          service across every property. Different from the gross-rent &divide; PITIA
+          formula most DSCR-loan programs use to qualify a single purchase --
+          see the FAQ below for the distinction.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">One property can pull the whole portfolio under 1.0</div>
+        <p>A blended DSCR can hide the fact that one property is deeply cash-flow
+          negative while the rest comfortably cover their payments. A healthy blended
+          cap rate doesn't rule this out either -- cap rate excludes debt service
+          entirely, so it can look strong at the same time DSCR is signaling a
+          coverage problem.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own portfolio DSCR</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="rent">Total monthly rent, gross, all properties ($)</label>
+          <input type="number" id="rent" min="0" step="100" placeholder="9900">
+        </div>
+        <div>
+          <label for="opex">Total monthly operating expenses, excl. debt service ($)</label>
+          <input type="number" id="opex" min="0" step="100" placeholder="2914">
+        </div>
+        <div>
+          <label for="debt">Total monthly debt service, all properties ($)</label>
+          <input type="number" id="debt" min="0" step="100" placeholder="5170">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Portfolio NOI</div>
+          <div class="val" id="result-noi">&mdash;</div>
+          <div class="sub">monthly, before debt service</div>
+        </div>
+        <div class="calc-result highlight">
+          <div class="label">Portfolio DSCR</div>
+          <div class="val" id="result-dscr">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Monthly coverage</div>
+          <div class="val" id="result-coverage">&mdash;</div>
+          <div class="sub" id="result-coverage-sub"></div>
+        </div>
+      </div>
+      <p class="calc-note" id="calc-note" hidden></p>
+      <p class="calc-hint">This is an organizational planning aid based on the totals
+        you enter -- not a lender pre-qualification, a refinance eligibility check, or
+        a substitute for your lender's own underwriting. It only calculates the ratio
+        between the totals you provide.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Reading your blended DSCR</h2>
+    <table class="compare">
+      <tr><th>Portfolio DSCR</th><th>What it suggests</th></tr>
+      <tr>
+        <td>1.25&times; or higher</td>
+        <td>Combined income comfortably exceeds combined debt service -- a range many
+          portfolio and blanket lenders treat as a strong starting point for a
+          refinance or new acquisition.</td>
+      </tr>
+      <tr>
+        <td>1.00&times; &ndash; 1.24&times;</td>
+        <td>Combined income covers combined debt service but with a thinner cushion --
+          worth checking whether one property is offsetting weakness in another before
+          treating the blended number as evenly spread.</td>
+      </tr>
+      <tr>
+        <td>Below 1.00&times;</td>
+        <td>Combined debt service exceeds combined income -- the portfolio as a whole
+          is not covering its own debt from operations, even if some individual
+          properties are.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked</h2>
+    <dl class="faq">
+      <dt>What is portfolio DSCR?</dt>
+      <dd>Portfolio DSCR is your total net operating income (rent minus operating
+        expenses, before debt service) across every property, divided by your total
+        monthly debt service across those same properties. It rolls each property's
+        coverage into one blended ratio.</dd>
+      <dt>How is portfolio DSCR different from the DSCR used to qualify a single DSCR
+        loan?</dt>
+      <dd>Most DSCR-loan programs calculate DSCR as gross rent divided by PITIA
+        (principal, interest, taxes, insurance, HOA), with no operating-expense
+        deduction, to qualify one property purchase. Portfolio DSCR uses net
+        operating income divided by total debt service across every property --
+        the general commercial definition, scaled to the whole portfolio.</dd>
+      <dt>Can one weak property drag down an otherwise healthy portfolio DSCR?</dt>
+      <dd>Yes. Because the blended ratio sums income and debt service across every
+        property first, a single cash-flow-negative property can pull the whole
+        portfolio's DSCR below 1.00 even while the rest are comfortably covering
+        their own payments.</dd>
+      <dt>Why do portfolio and blanket lenders care about DSCR at the portfolio
+        level?</dt>
+      <dd>A blanket loan or portfolio refinance is underwritten against the combined
+        income and combined payment of every property it covers, not any single
+        property alone. Portfolio DSCR is the number that answers whether that
+        combined income supports that combined payment.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>See DSCR alongside every other portfolio metric</h3>
+      <p>The Portfolio Dashboard tracks monthly rent, operating expenses, and debt
+        service for up to 8 properties side by side -- so your blended DSCR updates
+        the moment you edit a number, no separate math required.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../blended-cap-rate-portfolio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Blended Cap Rate: How to Compare a Rental Property Portfolio (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../blended-cash-on-cash-return-portfolio/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Blended Cash-on-Cash Return: Comparing a Rental Property Portfolio (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../portfolio-equity-growth/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Portfolio Equity: How to Calculate Total Equity Across Rental Properties (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>, and does not predict or promise
+    any future return, appraisal outcome, or loan approval. Always verify current lending
+    requirements and consult a qualified professional before making an investment decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var ids = ['rent', 'opex', 'debt'];
+  var inputs = {};
+  ids.forEach(function (id) { inputs[id] = document.getElementById(id); });
+  var results = document.getElementById('calc-results');
+  var note = document.getElementById('calc-note');
+  var outNoi = document.getElementById('result-noi');
+  var outDscr = document.getElementById('result-dscr');
+  var outCoverage = document.getElementById('result-coverage');
+  var outCoverageSub = document.getElementById('result-coverage-sub');
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  function recalc() {
+    var rent = parseFloat(inputs.rent.value);
+    var opex = parseFloat(inputs.opex.value);
+    var debt = parseFloat(inputs.debt.value);
+
+    if ([rent, opex, debt].some(function (v) { return isNaN(v); }) || debt <= 0 || rent < 0 || opex < 0) {
+      results.hidden = true;
+      note.hidden = true;
+      return;
+    }
+
+    var noi = rent - opex;
+    var dscr = noi / debt;
+    var coverage = noi - debt;
+
+    outNoi.textContent = usd.format(noi);
+    outDscr.textContent = isFinite(dscr) ? dscr.toFixed(2) + 'x' : '—';
+    outCoverage.textContent = usd.format(coverage);
+    outCoverageSub.textContent = coverage >= 0 ? 'surplus over debt service' : 'shortfall below debt service';
+    results.hidden = false;
+
+    if (dscr < 1) {
+      note.hidden = false;
+      note.textContent = 'This blended DSCR is below 1.00 -- combined net operating income does not fully cover combined debt service. Worth checking whether one property is driving this before treating it as spread evenly across the portfolio.';
+    } else {
+      note.hidden = true;
+    }
+  }
+
+  ids.forEach(function (id) { inputs[id].addEventListener('input', recalc); });
+})();
+</script>
+
+</body>
+</html>

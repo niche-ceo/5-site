@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deals Closing in the Next 30 Days: How to Forecast a Pipeline (+ Free Calculator)</title>
+<meta name="description" content="How to count which active deals in a real estate pipeline are expected to close within 30 days -- a short-horizon capital-planning number distinct from win rate or weighted pipeline value. Includes a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/deals-closing-next-30-days/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Deals Closing in the Next 30 Days: How to Forecast a Pipeline (+ Free Calculator)">
+<meta property="og:description" content="How to count which active deals in a real estate pipeline are expected to close within 30 days -- a short-horizon capital-planning number distinct from win rate or weighted pipeline value. Includes a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/deals-closing-next-30-days/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/deals-closing-next-30-days.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deals Closing in the Next 30 Days: How to Forecast a Pipeline (+ Free Calculator)">
+<meta name="twitter:description" content="How to count which active deals in a real estate pipeline are expected to close within 30 days -- a short-horizon capital-planning number distinct from win rate or weighted pipeline value. Includes a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/deals-closing-next-30-days.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Deals Closing in the Next 30 Days: How to Forecast a Pipeline (+ Free Calculator)",
+  "description": "How to count which active deals in a real estate pipeline are expected to close within 30 days -- a short-horizon capital-planning number distinct from win rate or weighted pipeline value. Includes a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/deals-closing-next-30-days/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/deals-closing-next-30-days/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/deals-closing-next-30-days.png",
+  "datePublished": "2026-08-07T10:43:29+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Deals Closing in the Next 30 Days: How to Forecast a Pipeline",
+      "item": "https://niche-ceo.github.io/5/guides/deals-closing-next-30-days/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 2fr 1.4fr;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fff;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  .deal-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem 1rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .deal-row:last-of-type { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does \"deals closing in the next 30 days\" mean in a real estate pipeline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's a count of your active pipeline deals (not yet Closed Won or Closed Lost) whose expected close date falls between today and 30 days from today. It's a short-horizon forecast, not a total pipeline value or a win-rate history."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate deals closing in the next 30 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Count every active deal (excluding Closed Won and Closed Lost) whose expected close date is on or after today and on or before today plus 30 days. A deal with no expected close date yet, or one whose close date is more than 30 days out, isn't counted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from win rate or weighted pipeline value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Win rate looks backward at deals that already closed. Weighted pipeline value estimates the dollar value of every active deal, discounted by stage probability, with no time horizon. Deals closing in the next 30 days is forward-looking but time-boxed -- it answers 'what do I need to be ready to fund soon,' not 'what is my pipeline worth overall.'"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does this number matter for an investor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Closing a deal usually means lining up a down payment, earnest money already at risk, or a hard-money draw -- capital that has to be available on a specific date, not just in the abstract. A short list of near-term closings is also a natural follow-up priority list: those are the deals to double-check for stalled paperwork or financing contingencies before the date arrives."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Deals Closing in the Next 30 Days: How to Forecast a Pipeline</h1>
+    <p class="sub">Which active deals actually need capital ready soon, how it differs from
+      win rate and weighted pipeline value, and a free calculator for your own numbers.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/deals-closing-next-30-days.png" alt="Deals Closing in the Next 30 Days: How to Forecast a Pipeline" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Count every active deal in your
+      pipeline (not Closed Won, not Closed Lost) whose expected close date falls between
+      today and 30 days from today. Deals with no expected close date yet, or a date further
+      out than 30 days, don't count -- and neither do deals that have already closed.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why a 30-day window is its own number</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">It's a capital-readiness signal</div>
+        <p>A down payment, earnest money already committed, or a hard-money draw has to be
+          available on a specific date -- not just budgeted for eventually. Knowing how many
+          deals are about to actually close, and their combined value, is what capital
+          planning runs on.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It's different from weighted pipeline value</div>
+        <p>Weighted pipeline value discounts every active deal by its stage probability, with
+          no time horizon at all -- a Lead-stage deal and a Closing-stage deal both count,
+          just at different weights. This number ignores probability and only asks: is the
+          close date inside the next 30 days?</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It's a follow-up priority list</div>
+        <p>A deal expected to close soon is exactly the one worth checking for stalled
+          paperwork, a financing contingency that hasn't cleared, or an inspection that
+          hasn't been scheduled -- before the date arrives, not after it slips.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own near-term forecast</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter up to 5 active
+        deals: how many days from today each one is expected to close, and its estimated
+        purchase price. Leave a deal blank to skip it -- that matches deals with no expected
+        close date set yet.</p>
+
+      <div id="deal-rows">
+        <div class="deal-row">
+          <div>
+            <label for="days-1">Deal 1 &mdash; days until expected close</label>
+            <input type="number" id="days-1" step="1" placeholder="e.g. 12">
+          </div>
+          <div>
+            <label for="price-1">Deal 1 &mdash; est. purchase price ($)</label>
+            <input type="number" id="price-1" min="0" step="1" placeholder="e.g. 185000">
+          </div>
+        </div>
+        <div class="deal-row">
+          <div>
+            <label for="days-2">Deal 2 &mdash; days until expected close</label>
+            <input type="number" id="days-2" step="1" placeholder="e.g. 45">
+          </div>
+          <div>
+            <label for="price-2">Deal 2 &mdash; est. purchase price ($)</label>
+            <input type="number" id="price-2" min="0" step="1" placeholder="e.g. 240000">
+          </div>
+        </div>
+        <div class="deal-row">
+          <div>
+            <label for="days-3">Deal 3 &mdash; days until expected close</label>
+            <input type="number" id="days-3" step="1" placeholder="optional">
+          </div>
+          <div>
+            <label for="price-3">Deal 3 &mdash; est. purchase price ($)</label>
+            <input type="number" id="price-3" min="0" step="1" placeholder="optional">
+          </div>
+        </div>
+        <div class="deal-row">
+          <div>
+            <label for="days-4">Deal 4 &mdash; days until expected close</label>
+            <input type="number" id="days-4" step="1" placeholder="optional">
+          </div>
+          <div>
+            <label for="price-4">Deal 4 &mdash; est. purchase price ($)</label>
+            <input type="number" id="price-4" min="0" step="1" placeholder="optional">
+          </div>
+        </div>
+        <div class="deal-row">
+          <div>
+            <label for="days-5">Deal 5 &mdash; days until expected close</label>
+            <input type="number" id="days-5" step="1" placeholder="optional">
+          </div>
+          <div>
+            <label for="price-5">Deal 5 &mdash; est. purchase price ($)</label>
+            <input type="number" id="price-5" min="0" step="1" placeholder="optional">
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Deals closing within 30 days</div>
+          <div class="val" id="result-count">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Combined value of those deals</div>
+          <div class="val" id="result-value">&mdash;</div>
+          <div class="sub" id="result-note"></div>
+        </div>
+      </div>
+      <p class="calc-hint">This matches the Deal Pipeline CRM template's own Deals Closing in
+        Next 30 Days formula -- a deal only counts with a days-until-close value between 0
+        and 30, inclusive. A negative value (an overdue expected close date) or a value over
+        30 is left out, same as the spreadsheet.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What does "deals closing in the next 30 days" mean in a real estate pipeline?</dt>
+      <dd>A count of active pipeline deals (not yet Closed Won or Closed Lost) whose expected
+        close date falls between today and 30 days from today. It's a short-horizon forecast,
+        not a total pipeline value or a win-rate history.</dd>
+      <dt>How do you calculate deals closing in the next 30 days?</dt>
+      <dd>Count every active deal, excluding Closed Won and Closed Lost, whose expected close
+        date is on or after today and on or before today plus 30 days. No expected close date
+        yet, or a date more than 30 days out, means it isn't counted.</dd>
+      <dt>How is this different from win rate or weighted pipeline value?</dt>
+      <dd>Win rate looks backward at deals that already closed. Weighted pipeline value
+        estimates every active deal's dollar worth, discounted by stage probability, with no
+        time horizon. This number is forward-looking but time-boxed -- what needs funding
+        soon, not what the whole pipeline is worth.</dd>
+      <dt>Why does this number matter for an investor?</dt>
+      <dd>Closing usually means lining up a down payment, earnest money already at risk, or a
+        hard-money draw -- capital that has to be ready on a specific date. It also doubles as
+        a follow-up priority list: those are the deals to check for stalled paperwork before
+        the date arrives.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Forecast this automatically as deals move</h3>
+      <p>The Deal Pipeline CRM spreadsheet computes Deals Closing in Next 30 Days, win rate,
+        and weighted pipeline value from the same deal roster -- update a stage or an expected
+        close date and every metric recalculates.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../deal-win-rate/">calculating win
+        rate</a> and <a href="../weighted-pipeline-value/">scoring pipeline value by
+        stage</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../days-in-pipeline-real-estate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Days in Pipeline: How to Track Real Estate Deal Cycle Time (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deal-source-win-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deal Source Win Rate: Which Lead Channel Actually Converts? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deal-win-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deal Win Rate: How to Calculate It for a Real Estate Pipeline (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own
+    numbers before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var outCount = document.getElementById('result-count');
+  var outValue = document.getElementById('result-value');
+  var outNote = document.getElementById('result-note');
+  var rows = [1, 2, 3, 4, 5].map(function (i) {
+    return {
+      days: document.getElementById('days-' + i),
+      price: document.getElementById('price-' + i)
+    };
+  });
+
+  function compute() {
+    var anyFilled = rows.some(function (r) { return r.days.value !== ''; });
+    if (!anyFilled) { results.hidden = true; return; }
+
+    var count = 0;
+    var value = 0;
+    rows.forEach(function (r) {
+      if (r.days.value === '') return;
+      var days = parseFloat(r.days.value);
+      if (isNaN(days)) return;
+      if (days < 0 || days > 30) return;
+      var price = parseFloat(r.price.value);
+      price = isNaN(price) || price < 0 ? 0 : price;
+      count += 1;
+      value += price;
+    });
+
+    outCount.textContent = String(count);
+    outValue.textContent = '$' + value.toLocaleString('en-US');
+    outNote.textContent = count === 0
+      ? 'no active deals fall within the next 30 days'
+      : 'from the ' + count + ' deal' + (count === 1 ? '' : 's') + ' entered with a 0-30 day close window';
+    results.hidden = false;
+  }
+
+  rows.forEach(function (r) {
+    r.days.addEventListener('input', compute);
+    r.price.addEventListener('input', compute);
+  });
+})();
+</script>
+
+</body>
+</html>

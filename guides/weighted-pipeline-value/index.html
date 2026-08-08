@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weighted Pipeline Value: How to Score a Real Estate Deal Pipeline (+ Free Calculator)</title>
+<meta name="description" content="How to calculate weighted pipeline value for a real estate deal pipeline -- purchase price times stage probability, summed across active deals. Includes a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/weighted-pipeline-value/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Weighted Pipeline Value: How to Score a Real Estate Deal Pipeline (+ Free Calculator)">
+<meta property="og:description" content="How to calculate weighted pipeline value for a real estate deal pipeline -- purchase price times stage probability, summed across active deals. Includes a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/weighted-pipeline-value/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/weighted-pipeline-value.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Weighted Pipeline Value: How to Score a Real Estate Deal Pipeline (+ Free Calculator)">
+<meta name="twitter:description" content="How to calculate weighted pipeline value for a real estate deal pipeline -- purchase price times stage probability, summed across active deals. Includes a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/weighted-pipeline-value.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Weighted Pipeline Value: How to Score a Real Estate Deal Pipeline (+ Free Calculator)",
+  "description": "How to calculate weighted pipeline value for a real estate deal pipeline -- purchase price times stage probability, summed across active deals. Includes a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/weighted-pipeline-value/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/weighted-pipeline-value/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/weighted-pipeline-value.png",
+  "datePublished": "2026-08-05T04:42:17+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Weighted Pipeline Value: Scoring a Real Estate Deal Pipeline",
+      "item": "https://niche-ceo.github.io/5/guides/weighted-pipeline-value/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 2fr 1.4fr;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"],
+  .calc select {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fff;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  .prob-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 0.5rem; }
+  .prob-table th, .prob-table td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); }
+  .prob-table th { color: var(--muted); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is weighted pipeline value in real estate investing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's an active deal pipeline's value adjusted for how likely each deal is to actually close, instead of counting every deal at full face value. Each deal's purchase price is multiplied by a probability tied to its current stage, then summed across all active deals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate weighted pipeline value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For each active deal, multiply its purchase price by the probability assigned to its current stage (for example, 10% for a new lead, 75% for a deal under contract). Add those weighted amounts together across every active deal in the pipeline. Closed won and closed lost deals are excluded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why not just track total pipeline value instead?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Total pipeline value treats a brand-new lead the same as a deal already under contract, which overstates what's actually likely to close. Weighting by stage gives a more realistic number for planning capital or comparing pipeline health period over period."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can stage probabilities be customized?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes -- the percentages tied to each stage are your own assumptions, not a fixed rule. They should be tuned to your own historical close rate at each stage, and revisited periodically as that history grows."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Weighted Pipeline Value: Scoring a Real Estate Deal Pipeline</h1>
+    <p class="sub">How to weight each deal in your pipeline by its stage probability instead
+      of counting every deal at full price, plus a free calculator for your own pipeline.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/weighted-pipeline-value.png" alt="Weighted Pipeline Value: Scoring a Real Estate Deal Pipeline" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Weighted pipeline value = each
+      active deal's purchase price &times; the probability assigned to its current stage,
+      summed across every active deal. A new lead might carry a 10% probability; a deal
+      already under contract might carry 75%. Closed won and closed lost deals are excluded
+      from the total.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why weight a pipeline instead of just totaling it</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Face value overstates the pipeline</div>
+        <p>Adding up every deal's asking price treats a first phone call the same as a
+          signed contract -- both count in full, which flatters a pipeline full of early
+          leads that may never close.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Probability reflects your own close rate</div>
+        <p>Weighting by stage builds in the reality that most leads don't close, and most
+          under-contract deals do -- using your own history rather than treating every deal
+          as equally likely.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Comparable across deals at different stages</div>
+        <p>A $400,000 lead and a $200,000 deal under contract aren't equally close to
+          closing. Weighted value makes them comparable on the same realistic basis.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own pipeline's weighted value</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter up to three
+        active deals. Leave a price blank to skip it.</p>
+
+      <div class="calc-row">
+        <div>
+          <label for="price-1">Deal 1 purchase price</label>
+          <input type="number" id="price-1" min="0" step="1000" placeholder="e.g. 185000">
+        </div>
+        <div>
+          <label for="stage-1">Stage</label>
+          <select id="stage-1">
+            <option value="0.10">Lead (10%)</option>
+            <option value="0.25">Contacted (25%)</option>
+            <option value="0.40">Analyzing (40%)</option>
+            <option value="0.75">Under Contract (75%)</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="price-2">Deal 2 purchase price</label>
+          <input type="number" id="price-2" min="0" step="1000" placeholder="e.g. 240000">
+        </div>
+        <div>
+          <label for="stage-2">Stage</label>
+          <select id="stage-2">
+            <option value="0.10">Lead (10%)</option>
+            <option value="0.25" selected>Contacted (25%)</option>
+            <option value="0.40">Analyzing (40%)</option>
+            <option value="0.75">Under Contract (75%)</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-row">
+        <div>
+          <label for="price-3">Deal 3 purchase price</label>
+          <input type="number" id="price-3" min="0" step="1000" placeholder="e.g. 310000">
+        </div>
+        <div>
+          <label for="stage-3">Stage</label>
+          <select id="stage-3">
+            <option value="0.10">Lead (10%)</option>
+            <option value="0.25">Contacted (25%)</option>
+            <option value="0.40" selected>Analyzing (40%)</option>
+            <option value="0.75">Under Contract (75%)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Total pipeline value</div>
+          <div class="val" id="result-total">&mdash;</div>
+          <div class="sub">active deals, full price</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Weighted pipeline value</div>
+          <div class="val" id="result-weighted">&mdash;</div>
+          <div class="sub">adjusted for stage probability</div>
+        </div>
+      </div>
+      <p class="calc-hint">Closed won and closed lost deals are left out of this calculator
+        by design -- they're no longer part of an active pipeline. This tool uses the
+        default probabilities below; your own close rates may differ.</p>
+
+      <table class="prob-table">
+        <tr><th>Stage</th><th>Default probability</th></tr>
+        <tr><td>Lead</td><td>10%</td></tr>
+        <tr><td>Contacted</td><td>25%</td></tr>
+        <tr><td>Analyzing</td><td>40%</td></tr>
+        <tr><td>Under Contract</td><td>75%</td></tr>
+        <tr><td>Closed Won</td><td>100% (excluded from active total)</td></tr>
+        <tr><td>Closed Lost</td><td>0% (excluded from active total)</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What is weighted pipeline value in real estate investing?</dt>
+      <dd>An active pipeline's value adjusted for how likely each deal is to actually close,
+        instead of counting every deal at full face value. Each deal's purchase price is
+        multiplied by a probability tied to its current stage, then summed.</dd>
+      <dt>How do you calculate weighted pipeline value?</dt>
+      <dd>Multiply each active deal's purchase price by its stage's probability, then add
+        those amounts together across every active deal. Closed won and closed lost deals
+        are excluded.</dd>
+      <dt>Why not just track total pipeline value instead?</dt>
+      <dd>Total pipeline value treats a brand-new lead the same as a deal already under
+        contract, which overstates what's actually likely to close. Weighting by stage gives
+        a more realistic number.</dd>
+      <dt>Can stage probabilities be customized?</dt>
+      <dd>Yes -- they're your own assumptions, not a fixed rule. Tune them to your own
+        historical close rate at each stage.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Track your whole pipeline, not just three deals</h3>
+      <p>The Deal Pipeline CRM spreadsheet runs this same purchase-price &times;
+        stage-probability math down a full roster of active deals automatically -- with an
+        editable stage probability table, days-in-pipeline tracking, and a win-rate roll-up,
+        so your weighted pipeline value updates the moment you change a deal's stage.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../deal-win-rate/">calculating deal win
+        rate</a> and <a href="../days-in-pipeline-real-estate/">tracking deal cycle
+        time</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../days-in-pipeline-real-estate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Days in Pipeline: How to Track Real Estate Deal Cycle Time (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deal-source-win-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deal Source Win Rate: Which Lead Channel Actually Converts? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../deal-win-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Deal Win Rate: How to Calculate It for a Real Estate Pipeline (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Stage probabilities are
+    assumptions you set yourself, not a guarantee of any deal closing. Always verify your
+    own numbers before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var outTotal = document.getElementById('result-total');
+  var outWeighted = document.getElementById('result-weighted');
+  var rows = [1, 2, 3].map(function (i) {
+    return {
+      price: document.getElementById('price-' + i),
+      stage: document.getElementById('stage-' + i)
+    };
+  });
+
+  function formatCurrency(n) {
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+
+  function compute() {
+    var anyPrice = rows.some(function (r) { return r.price.value !== ''; });
+    if (!anyPrice) { results.hidden = true; return; }
+
+    var total = 0;
+    var weighted = 0;
+    rows.forEach(function (r) {
+      var price = parseFloat(r.price.value);
+      if (!price || price <= 0) { return; }
+      var prob = parseFloat(r.stage.value);
+      total += price;
+      weighted += price * prob;
+    });
+
+    outTotal.textContent = formatCurrency(total);
+    outWeighted.textContent = formatCurrency(weighted);
+    results.hidden = false;
+  }
+
+  rows.forEach(function (r) {
+    r.price.addEventListener('input', compute);
+    r.stage.addEventListener('change', compute);
+  });
+})();
+</script>
+
+</body>
+</html>

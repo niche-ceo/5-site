@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rent Collection Rate: How to Calculate It (+ Free Calculator)</title>
+<meta name="description" content="Rent collection rate measures how much of the rent you were owed actually came in. The formula, what counts as a healthy rate, and a free calculator for your own numbers.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/rent-collection-rate/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Rent Collection Rate: How to Calculate It (+ Free Calculator)">
+<meta property="og:description" content="Rent collection rate measures how much of the rent you were owed actually came in. The formula, what counts as a healthy rate, and a free calculator for your own numbers.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/rent-collection-rate/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/rent-collection-rate.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rent Collection Rate: How to Calculate It (+ Free Calculator)">
+<meta name="twitter:description" content="Rent collection rate measures how much of the rent you were owed actually came in. The formula, what counts as a healthy rate, and a free calculator for your own numbers.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/rent-collection-rate.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Rent Collection Rate: How to Calculate It (+ Free Calculator)",
+  "description": "Rent collection rate measures how much of the rent you were owed actually came in. The formula, what counts as a healthy rate, and a free calculator for your own numbers.",
+  "url": "https://niche-ceo.github.io/5/guides/rent-collection-rate/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/rent-collection-rate/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/rent-collection-rate.png",
+  "datePublished": "2026-08-05T09:42:23+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Rent Collection Rate: How to Calculate It",
+      "item": "https://niche-ceo.github.io/5/guides/rent-collection-rate/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .val.status-strong { color: var(--accent); }
+  .calc-result .val.status-watch { color: #b8862b; }
+  .calc-result .val.status-attention { color: #a33a2c; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate rent collection rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide the total rent you actually received in a period by the total rent that was due for that same period, then convert to a percentage: collection rate = rent received / rent due. It's a period snapshot, not a running total -- recalculate it each month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What counts as a good rent collection rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no single legal or universal benchmark, but many landlords treat 95% or higher as strong, 85-95% as worth watching, and below 85% as needing attention -- these are planning thresholds you can adjust, not fixed rules."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is rent collection rate the same as occupancy rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Occupancy rate measures how many units are rented out; collection rate measures how much of the rent owed on occupied units actually came in. A fully occupied property can still have a weak collection rate if tenants are paying late or short."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I track collection rate across multiple units at once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes -- sum the rent due and rent received across every unit for the period, then apply the same formula. That blended number is usually more useful than checking each unit's payment status one at a time."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Rent Collection Rate: How to Calculate It</h1>
+    <p class="sub">How much of the rent you were owed actually came in this period, and what
+      counts as a healthy rate -- plus a free calculator for your own numbers.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/rent-collection-rate.png" alt="Rent Collection Rate: How to Calculate It" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Rent collection rate = total rent
+      received &divide; total rent due, for the same period. A rate near 100% means nearly
+      everything owed came in; a lower rate flags late payers, partial payments, or unpaid
+      rent before it becomes a bigger cash-flow problem.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why collection rate is different from "is the unit rented"</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Occupancy isn't cash flow</div>
+        <p>A unit can be fully occupied and still not paying -- occupancy rate only tells you
+          a lease exists, not whether the rent actually showed up.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It's a period snapshot</div>
+        <p>Collection rate resets every period. Last month's 100% doesn't guarantee this
+          month's -- recalculate it each time rent is due, not once a year.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Catches problems early</div>
+        <p>A dropping collection rate across a portfolio is often the first visible sign of a
+          tenant, unit, or market-wide payment issue -- before a lease actually defaults.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own collection rate</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="rent-due">Total rent due this period ($)</label>
+          <input type="number" id="rent-due" min="0" step="1" placeholder="e.g. 6250">
+        </div>
+        <div>
+          <label for="rent-received">Total rent received this period ($)</label>
+          <input type="number" id="rent-received" min="0" step="1" placeholder="e.g. 5900">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Collection rate</div>
+          <div class="val" id="result-rate">&mdash;</div>
+          <div class="sub" id="result-status-sub"></div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Balance still due</div>
+          <div class="val" id="result-balance">&mdash;</div>
+          <div class="sub">rent due minus rent received</div>
+        </div>
+      </div>
+      <p class="calc-hint">A planning snapshot for one period. It doesn't carry balances
+        forward or account for security deposits, late fees, or partial-payment plans --
+        for that, track each unit's rent-due and amount-received individually.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How do you calculate rent collection rate?</dt>
+      <dd>Divide total rent received by total rent due for the same period, then express it
+        as a percentage. Recalculate each period rather than treating it as a running total.</dd>
+      <dt>What counts as a good rent collection rate?</dt>
+      <dd>No universal benchmark exists, but many landlords treat 95%+ as strong, 85-95% as
+        worth watching, and below 85% as needing attention -- adjust these to your own
+        portfolio and tenant mix.</dd>
+      <dt>Is rent collection rate the same as occupancy rate?</dt>
+      <dd>No. Occupancy measures how many units are rented; collection rate measures how much
+        of the rent owed on those units actually came in. Full occupancy doesn't guarantee a
+        strong collection rate.</dd>
+      <dt>Can I track this across multiple units at once?</dt>
+      <dd>Yes -- sum rent due and rent received across every unit for the period and apply the
+        same formula. A blended portfolio rate is usually more useful than checking each unit
+        one at a time.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Track collection rate for every unit automatically</h3>
+      <p>The Tenant &amp; Lease Tracker spreadsheet runs this same rent-due-versus-received
+        math across your full unit roster every month -- flagging each unit Unpaid, Partial,
+        or Paid in Full, and rolling everything up into one portfolio-wide collection rate --
+        alongside the same lease-status tracking as the free lease expiration calculator.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../lease-expiration-tracker/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Lease Expiration Tracker: How to Calculate Days Until Lease End (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../outstanding-rent-balance/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Outstanding Rent Balance: How to Track Who Still Owes Rent (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../rent-roll/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Rent Roll: How to Calculate Your Portfolio's Total Monthly Rent (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not legal, financial, investment, or tax advice</strong>. Always confirm your own
+    numbers and any tenant or lease decisions independently.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var dueInput = document.getElementById('rent-due');
+  var receivedInput = document.getElementById('rent-received');
+  var results = document.getElementById('calc-results');
+  var outRate = document.getElementById('result-rate');
+  var outStatusSub = document.getElementById('result-status-sub');
+  var outBalance = document.getElementById('result-balance');
+
+  function compute() {
+    var due = parseFloat(dueInput.value);
+    var received = parseFloat(receivedInput.value);
+    if (!due || due <= 0 || isNaN(received) || received < 0) { results.hidden = true; return; }
+
+    var rate = received / due;
+    var ratePct = (rate * 100).toFixed(1) + '%';
+    var balance = due - received;
+
+    outRate.textContent = ratePct;
+    var cls, sub;
+    if (rate >= 0.95) {
+      cls = 'status-strong'; sub = 'strong -- 95%+';
+    } else if (rate >= 0.85) {
+      cls = 'status-watch'; sub = 'worth watching -- 85-95%';
+    } else {
+      cls = 'status-attention'; sub = 'needs attention -- below 85%';
+    }
+    outRate.className = 'val ' + cls;
+    outStatusSub.textContent = sub;
+
+    outBalance.textContent = '$' + balance.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+    outBalance.className = 'val' + (balance > 0 ? ' status-watch' : '');
+
+    results.hidden = false;
+  }
+
+  dueInput.addEventListener('input', compute);
+  receivedInput.addEventListener('input', compute);
+})();
+</script>
+
+</body>
+</html>

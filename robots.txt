@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://niche-ceo.github.io/5/sitemap.xml

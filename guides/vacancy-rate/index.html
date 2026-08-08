@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vacancy Rate: How to Calculate It for a Rental Property (+ Free Calculator)</title>
+<meta name="description" content="Vacancy rate measures what share of your units are sitting empty. The formula, physical vs. economic vacancy, and a free calculator for your own portfolio.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/vacancy-rate/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Vacancy Rate: How to Calculate It for a Rental Property (+ Free Calculator)">
+<meta property="og:description" content="Vacancy rate measures what share of your units are sitting empty. The formula, physical vs. economic vacancy, and a free calculator for your own portfolio.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/vacancy-rate/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/vacancy-rate.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vacancy Rate: How to Calculate It for a Rental Property (+ Free Calculator)">
+<meta name="twitter:description" content="Vacancy rate measures what share of your units are sitting empty. The formula, physical vs. economic vacancy, and a free calculator for your own portfolio.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/vacancy-rate.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Vacancy Rate: How to Calculate It for a Rental Property (+ Free Calculator)",
+  "description": "Vacancy rate measures what share of your units are sitting empty. The formula, physical vs. economic vacancy, and a free calculator for your own portfolio.",
+  "url": "https://niche-ceo.github.io/5/guides/vacancy-rate/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/vacancy-rate/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/vacancy-rate.png",
+  "datePublished": "2026-08-05T14:42:46+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Vacancy Rate: How to Calculate It",
+      "item": "https://niche-ceo.github.io/5/guides/vacancy-rate/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .val.status-strong { color: var(--accent); }
+  .calc-result .val.status-watch { color: #b8862b; }
+  .calc-result .val.status-attention { color: #a33a2c; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .related { font-size: 0.9rem; color: var(--muted); }
+  .related a { color: var(--navy); }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate vacancy rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide the number of vacant units by the total number of units you track, then convert to a percentage: vacancy rate = vacant units / total units. It's a point-in-time snapshot -- recalculate it whenever a lease turns over."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good vacancy rate for a rental property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no single legal or universal benchmark, but many landlords treat under 5% as strong, 5-10% as normal turnover, and above 10% as worth investigating -- these are planning thresholds you can adjust to your own market, not fixed rules."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between physical vacancy and economic vacancy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Physical vacancy counts empty units -- how many doors have no tenant. Economic vacancy counts lost rent dollars -- it also includes occupied units that are paying below market rent, in a concession period, or not paying at all. A property can have 0% physical vacancy and still lose income to economic vacancy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I track vacancy rate across a whole portfolio at once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes -- sum vacant units and total units across every property, then apply the same formula. A blended portfolio rate is usually more useful for planning than checking each property's vacancy one at a time."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Vacancy Rate: How to Calculate It</h1>
+    <p class="sub">What share of your units are sitting empty right now, and what counts as a
+      healthy rate -- plus a free calculator for your own portfolio.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/vacancy-rate.png" alt="Vacancy Rate: How to Calculate It" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Vacancy rate = vacant units &divide;
+      total units, for the same point in time. A low rate means most of your doors are
+      generating rent; a rising rate flags turnover, pricing, or marketing problems before
+      they show up as a cash-flow shortfall.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why vacancy rate needs more context than one number</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Physical vs. economic vacancy</div>
+        <p>Physical vacancy only counts empty doors. Economic vacancy also counts occupied
+          units paying below market, in a concession, or not paying at all -- the number that
+          actually matches lost income.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It's a snapshot, not a trend</div>
+        <p>One month's vacancy rate can be noise -- a single unit turning over on an 8-unit
+          building swings the rate by 12.5 points. Track it over several months to see the
+          real pattern.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Benchmarks are local, not universal</div>
+        <p>"Normal" vacancy varies a lot by market and property type. Compare your rate to your
+          own trailing average and to comparable local listings, not a single national figure.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own vacancy rate</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="units-total">Total units tracked</label>
+          <input type="number" id="units-total" min="0" step="1" placeholder="e.g. 8">
+        </div>
+        <div>
+          <label for="units-occupied">Occupied units right now</label>
+          <input type="number" id="units-occupied" min="0" step="1" placeholder="e.g. 7">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Vacancy rate</div>
+          <div class="val" id="result-rate">&mdash;</div>
+          <div class="sub" id="result-status-sub"></div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Vacant units</div>
+          <div class="val" id="result-vacant">&mdash;</div>
+          <div class="sub">total units minus occupied units</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Occupancy rate</div>
+          <div class="val" id="result-occupancy">&mdash;</div>
+          <div class="sub">the flip side of vacancy rate</div>
+        </div>
+      </div>
+      <p class="calc-hint">This is physical vacancy -- empty doors as a share of total units.
+        It doesn't account for below-market rent, concessions, or unpaid rent on occupied
+        units; for that, track economic vacancy or collection rate separately.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How do you calculate vacancy rate?</dt>
+      <dd>Divide vacant units by total units tracked, then express it as a percentage.
+        Recalculate whenever a lease turns over rather than treating it as fixed.</dd>
+      <dt>What is a good vacancy rate for a rental property?</dt>
+      <dd>No universal benchmark exists, but many landlords treat under 5% as strong, 5-10% as
+        normal turnover, and above 10% as worth investigating -- adjust these to your own
+        market and property type.</dd>
+      <dt>What's the difference between physical vacancy and economic vacancy?</dt>
+      <dd>Physical vacancy counts empty units. Economic vacancy counts lost rent dollars,
+        including occupied units paying below market, in a concession, or not paying --
+        0% physical vacancy can still mean real economic vacancy.</dd>
+      <dt>Can I track this across a whole portfolio at once?</dt>
+      <dd>Yes -- sum vacant units and total units across every property and apply the same
+        formula. A blended portfolio rate is usually more useful for planning than checking
+        each property one at a time.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Track vacancy for every unit automatically</h3>
+      <p>The Tenant &amp; Lease Tracker spreadsheet calculates vacancy rate, rent collection
+        rate, and lease expirations from the same unit roster -- one place to see which doors
+        are empty, which tenants are behind, and which leases are about to turn over. See also
+        the free <a href="../rent-collection-rate/index.html">rent collection rate</a> and
+        <a href="../lease-expiration-tracker/index.html">lease expiration</a> calculators.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../lease-expiration-tracker/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Lease Expiration Tracker: How to Calculate Days Until Lease End (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../outstanding-rent-balance/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Outstanding Rent Balance: How to Track Who Still Owes Rent (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../rent-collection-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Rent Collection Rate: How to Calculate It (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not legal, financial, investment, or tax advice</strong>. Always confirm your own
+    numbers and any tenant or lease decisions independently.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var totalInput = document.getElementById('units-total');
+  var occupiedInput = document.getElementById('units-occupied');
+  var results = document.getElementById('calc-results');
+  var outRate = document.getElementById('result-rate');
+  var outStatusSub = document.getElementById('result-status-sub');
+  var outVacant = document.getElementById('result-vacant');
+  var outOccupancy = document.getElementById('result-occupancy');
+
+  function compute() {
+    var total = parseFloat(totalInput.value);
+    var occupied = parseFloat(occupiedInput.value);
+    if (!total || total <= 0 || isNaN(occupied) || occupied < 0 || occupied > total) { results.hidden = true; return; }
+
+    var vacant = total - occupied;
+    var rate = vacant / total;
+    var ratePct = (rate * 100).toFixed(1) + '%';
+    var occupancyPct = ((occupied / total) * 100).toFixed(1) + '%';
+
+    outRate.textContent = ratePct;
+    var cls, sub;
+    if (rate < 0.05) {
+      cls = 'status-strong'; sub = 'strong -- under 5%';
+    } else if (rate <= 0.10) {
+      cls = 'status-watch'; sub = 'normal turnover -- 5-10%';
+    } else {
+      cls = 'status-attention'; sub = 'worth investigating -- above 10%';
+    }
+    outRate.className = 'val ' + cls;
+    outStatusSub.textContent = sub;
+
+    outVacant.textContent = vacant.toLocaleString();
+    outOccupancy.textContent = occupancyPct;
+
+    results.hidden = false;
+  }
+
+  totalInput.addEventListener('input', compute);
+  occupiedInput.addEventListener('input', compute);
+})();
+</script>
+
+</body>
+</html>

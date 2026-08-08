@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airbnb Occupancy Rate: How to Calculate It (+ Free Blended Calculator)</title>
+<meta name="description" content="Occupancy rate is nights booked divided by nights available -- but a single annual number hides the peak/off-peak swing that actually drives your revenue. Here's how to calculate blended occupancy and RevPAR, plus a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/airbnb-occupancy-rate-calculator/">
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Airbnb Occupancy Rate: How to Calculate It (+ Free Blended Calculator)">
+<meta property="og:description" content="Occupancy rate is nights booked divided by nights available -- but a single annual number hides the peak/off-peak swing that actually drives your revenue. Here's how to calculate blended occupancy and RevPAR, plus a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/airbnb-occupancy-rate-calculator/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/airbnb-occupancy-rate-calculator.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Airbnb Occupancy Rate: How to Calculate It (+ Free Blended Calculator)">
+<meta name="twitter:description" content="Occupancy rate is nights booked divided by nights available -- but a single annual number hides the peak/off-peak swing that actually drives your revenue. Here's how to calculate blended occupancy and RevPAR, plus a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/airbnb-occupancy-rate-calculator.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Airbnb Occupancy Rate: How to Calculate It (+ Free Blended Calculator)",
+  "description": "Occupancy rate is nights booked divided by nights available -- but a single annual number hides the peak/off-peak swing that actually drives your revenue. Here's how to calculate blended occupancy and RevPAR, plus a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/airbnb-occupancy-rate-calculator/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/airbnb-occupancy-rate-calculator/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/airbnb-occupancy-rate-calculator.png",
+  "datePublished": "2026-08-07T05:43:32+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Airbnb Occupancy Rate: How to Calculate It",
+      "item": "https://niche-ceo.github.io/5/guides/airbnb-occupancy-rate-calculator/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.75rem 1rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.85rem; margin-bottom: 0.35rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 0.95rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate Airbnb occupancy rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Occupancy rate = nights booked divided by nights available, times 100. If a listing was booked 18 nights out of 30 available nights in a month, occupancy is 18 / 30 = 60%. The same formula applies over a season or a full year -- just use total nights booked and total nights available for that period."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good occupancy rate for a short-term rental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It varies heavily by market and season -- there's no universal target. What matters more than the single annual number is the peak/off-peak split: a listing running 80% in peak season and 30% off-peak can land at the same ~55% annual average as a listing running a flat 55% year-round, but the two properties have very different cash flow timing and risk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a blended annual occupancy rate hide important information?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because two very different booking patterns can average to the same number. A flat 55% occupancy year-round funds a mortgage payment every month; an 80%-peak/30%-off-peak listing that also averages 55% has to cover months where revenue barely arrives. Calculating peak and off-peak occupancy separately, then blending them, shows the real revenue timing that a single annual percentage doesn't."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is occupancy rate different from RevPAR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Occupancy rate measures how often the unit is booked, with no price information. RevPAR (Revenue Per Available Rental) is ADR (average nightly rate) multiplied by occupancy rate -- it blends price and booking frequency into a single per-night yield, which is why two listings with identical occupancy can have very different RevPAR if their nightly rates differ."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Airbnb Occupancy Rate: How to Calculate It</h1>
+    <p class="sub">A single annual occupancy percentage hides the peak/off-peak swing that
+      actually drives short-term rental revenue. Here's the real formula, why blending
+      matters, and a free calculator that does both.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/airbnb-occupancy-rate-calculator.png" alt="Airbnb Occupancy Rate: How to Calculate It" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Occupancy Rate = Nights Booked
+      &divide; Nights Available &times; 100. For a short-term rental with a real peak and
+      off-peak season, calculate occupancy separately for each season, then blend them by
+      the number of nights in each season to get an accurate annual figure -- a single
+      year-round average can look identical for two properties with very different revenue
+      timing.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why one annual number isn't enough</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Two different listings can share one average</div>
+        <p>A flat 55% occupancy all year and an 80%-peak/30%-off-peak listing can both land
+          on roughly 55% annual occupancy -- but the second one has to survive months where
+          bookings are thin.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Occupancy alone doesn't tell you revenue</div>
+        <p>A fully booked listing at a low nightly rate can earn less than a half-booked
+          listing at a premium rate. That's what RevPAR (ADR &times; occupancy) is for --
+          occupancy is only half the equation.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Nightly rate usually moves with season too</div>
+        <p>Peak season often carries both higher occupancy AND a higher nightly rate, while
+          off-peak season is lower on both -- which is why blending occupancy alone, without
+          also blending rate, still understates the real seasonal swing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your blended occupancy and RevPAR</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter a peak season
+        and an off-peak season for the same listing -- season length in nights, occupancy,
+        and average nightly rate for each.</p>
+
+      <div class="calc-row">
+        <div><label for="peak-len">Peak season length (nights)</label><input type="number" id="peak-len" step="1" placeholder="120"></div>
+        <div><label for="peak-occ">Peak occupancy (%)</label><input type="number" id="peak-occ" step="1" placeholder="80"></div>
+        <div><label for="peak-adr">Peak nightly rate ($)</label><input type="number" id="peak-adr" step="5" placeholder="220"></div>
+      </div>
+      <div class="calc-row">
+        <div><label for="off-len">Off-peak season length (nights)</label><input type="number" id="off-len" step="1" placeholder="245"></div>
+        <div><label for="off-occ">Off-peak occupancy (%)</label><input type="number" id="off-occ" step="1" placeholder="35"></div>
+        <div><label for="off-adr">Off-peak nightly rate ($)</label><input type="number" id="off-adr" step="5" placeholder="140"></div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Blended annual occupancy</div>
+          <div class="val" id="result-occ">&mdash;</div>
+          <div class="sub" id="result-occ-sub"></div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Blended ADR</div>
+          <div class="val" id="result-adr">&mdash;</div>
+          <div class="sub">Revenue-weighted average nightly rate</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Annual RevPAR</div>
+          <div class="val" id="result-revpar">&mdash;</div>
+          <div class="sub" id="result-revpar-sub"></div>
+        </div>
+      </div>
+      <p class="calc-hint">Blended occupancy = total nights booked (peak + off-peak)
+        &divide; total nights available. Blended ADR is weighted by nights booked in each
+        season, not a simple average of the two rates. RevPAR = annual gross booking
+        revenue &divide; total nights available. Excludes cleaning, platform fees, and
+        financing, which apply on top of this revenue figure. This is a planning aid based
+        on the numbers you enter, not a projection.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Occupancy vs. RevPAR at a glance</h2>
+    <table class="compare">
+      <tr><th>Metric</th><th>What it measures</th><th>What it misses alone</th></tr>
+      <tr>
+        <td>Occupancy rate</td>
+        <td>How often the unit is booked</td>
+        <td>Says nothing about the price per night</td>
+      </tr>
+      <tr>
+        <td>ADR (Average Daily Rate)</td>
+        <td>The average nightly price actually collected</td>
+        <td>Says nothing about how often the unit is booked</td>
+      </tr>
+      <tr>
+        <td>RevPAR</td>
+        <td>ADR &times; occupancy -- revenue per available night</td>
+        <td>Doesn't net out cleaning, platform fees, or financing</td>
+      </tr>
+      <tr>
+        <td>Blended (seasonal) occupancy</td>
+        <td>A single annual figure weighted by peak/off-peak nights</td>
+        <td>Still hides month-to-month cash flow timing within each season</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How do you calculate Airbnb occupancy rate?</dt>
+      <dd>Nights booked divided by nights available, times 100. Apply the same formula to a
+        month, a season, or a full year.</dd>
+      <dt>What is a good occupancy rate for a short-term rental?</dt>
+      <dd>It depends heavily on market and season -- there's no universal target. The
+        peak/off-peak split matters more than the single annual average.</dd>
+      <dt>Why does a blended annual occupancy rate hide important information?</dt>
+      <dd>Very different booking patterns can average to the same annual number. Calculating
+        peak and off-peak separately, then blending, shows the real revenue timing.</dd>
+      <dt>How is occupancy rate different from RevPAR?</dt>
+      <dd>Occupancy measures booking frequency alone. RevPAR (ADR &times; occupancy) blends
+        price and frequency into one per-night revenue figure.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Model your own peak and off-peak seasons</h3>
+      <p>The Short-Term Rental (Airbnb) Profitability Analyzer models a full peak/off-peak
+        seasonality split -- separate nightly rate, occupancy, and season length for each --
+        plus turnover-cleaning cost, ADR, and RevPAR, all rolled into one annual cash flow
+        picture.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../airbnb-vs-long-term-rental-calculator/">Airbnb
+        vs. long-term rental comparison</a> and <a href="../monthly-cash-flow-tracking-rental-property/">tracking
+        monthly cash flow</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-break-even-occupancy/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Break-Even Occupancy: How Many Nights Do You Need? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-cap-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Cap Rate: How to Calculate It (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-cash-on-cash-return/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Cash-on-Cash Return: How to Calculate It (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own numbers
+    before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var outOcc = document.getElementById('result-occ');
+  var outOccSub = document.getElementById('result-occ-sub');
+  var outADR = document.getElementById('result-adr');
+  var outRevPAR = document.getElementById('result-revpar');
+  var outRevPARSub = document.getElementById('result-revpar-sub');
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  var fields = ['peak-len', 'peak-occ', 'peak-adr', 'off-len', 'off-occ', 'off-adr'].map(function (id) {
+    return document.getElementById(id);
+  });
+
+  function compute() {
+    var peakLen = parseFloat(fields[0].value);
+    var peakOcc = parseFloat(fields[1].value);
+    var peakADR = parseFloat(fields[2].value);
+    var offLen = parseFloat(fields[3].value);
+    var offOcc = parseFloat(fields[4].value);
+    var offADR = parseFloat(fields[5].value);
+
+    if ([peakLen, peakOcc, peakADR, offLen, offOcc, offADR].some(function (v) { return isNaN(v); }) || (peakLen + offLen) <= 0) {
+      results.hidden = true;
+      return;
+    }
+
+    var peakNightsBooked = peakLen * (peakOcc / 100);
+    var offNightsBooked = offLen * (offOcc / 100);
+    var totalNightsAvailable = peakLen + offLen;
+    var totalNightsBooked = peakNightsBooked + offNightsBooked;
+
+    var peakRevenue = peakNightsBooked * peakADR;
+    var offRevenue = offNightsBooked * offADR;
+    var totalRevenue = peakRevenue + offRevenue;
+
+    var blendedOcc = totalNightsBooked / totalNightsAvailable;
+    var blendedADR = totalNightsBooked > 0 ? totalRevenue / totalNightsBooked : 0;
+    var revpar = totalRevenue / totalNightsAvailable;
+
+    outOcc.textContent = (blendedOcc * 100).toFixed(1) + '%';
+    outOccSub.textContent = totalNightsBooked.toFixed(0) + ' of ' + totalNightsAvailable.toFixed(0) + ' nights booked';
+
+    outADR.textContent = money.format(blendedADR) + '/night';
+
+    outRevPAR.textContent = money.format(revpar) + '/night';
+    outRevPARSub.textContent = money.format(totalRevenue) + ' annual gross booking revenue';
+
+    results.hidden = false;
+  }
+
+  fields.forEach(function (el) {
+    el.addEventListener('input', compute);
+  });
+})();
+</script>
+
+</body>
+</html>

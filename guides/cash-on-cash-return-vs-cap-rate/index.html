@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cash-on-Cash Return vs. Cap Rate: What's the Difference? (+ Free Calculator)</title>
+<meta name="description" content="Cash-on-cash return and cap rate both measure a rental property's return, but they answer different questions. Plain-language definitions, the formulas, when each one is misleading, and a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/cash-on-cash-return-vs-cap-rate/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Cash-on-Cash Return vs. Cap Rate: What's the Difference? (+ Free Calculator)">
+<meta property="og:description" content="Cash-on-cash return and cap rate both measure a rental property's return, but they answer different questions. Plain-language definitions, the formulas, when each one is misleading, and a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/cash-on-cash-return-vs-cap-rate/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/cash-on-cash-return-vs-cap-rate.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cash-on-Cash Return vs. Cap Rate: What's the Difference? (+ Free Calculator)">
+<meta name="twitter:description" content="Cash-on-cash return and cap rate both measure a rental property's return, but they answer different questions. Plain-language definitions, the formulas, when each one is misleading, and a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/cash-on-cash-return-vs-cap-rate.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cash-on-Cash Return vs. Cap Rate: What's the Difference? (+ Free Calculator)",
+  "description": "Cash-on-cash return and cap rate both measure a rental property's return, but they answer different questions. Plain-language definitions, the formulas, when each one is misleading, and a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/cash-on-cash-return-vs-cap-rate/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/cash-on-cash-return-vs-cap-rate/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/cash-on-cash-return-vs-cap-rate.png",
+  "datePublished": "2026-08-04T20:42:36+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cash-on-Cash Return vs. Cap Rate: What's the Difference?",
+      "item": "https://niche-ceo.github.io/5/guides/cash-on-cash-return-vs-cap-rate/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between cash-on-cash return and cap rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cap rate measures a property's return on its full purchase price, ignoring how it was financed: cap rate = net operating income divided by purchase price. Cash-on-cash return measures the return only on the cash you actually put in, after financing: cash-on-cash return = annual pre-tax cash flow divided by total cash invested. Two investors buying the same property with different financing get the same cap rate but different cash-on-cash returns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are cash-on-cash return and cap rate ever the same number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for an all-cash purchase with no mortgage. With no debt service, annual cash flow equals net operating income and total cash invested equals the purchase price, so the two formulas produce the same result. Once a mortgage is added, they diverge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which is a better metric, cash-on-cash return or cap rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Neither is universally better; they answer different questions. Cap rate is useful for comparing properties on a level, financing-independent basis and for gauging market pricing. Cash-on-cash return is useful for judging the return on the actual dollars an investor is putting into a specific deal, including the effect of their financing terms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why can a property have a high cash-on-cash return but a low cap rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leverage. A small cash investment combined with a large, low-cost mortgage can produce a high cash-on-cash return even on a property with an average or below-average cap rate, because the return is measured against a small equity base rather than the full purchase price. This also means a high cash-on-cash return does not by itself indicate the underlying property is a strong deal -- it can also mean the deal is highly leveraged."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Cash-on-Cash Return vs. Cap Rate: What's the Difference?</h1>
+    <p class="sub">Two of the most-used rental property return metrics measure two different
+      things. Here's what each one actually tells you, when they diverge, and a free
+      calculator for both.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/cash-on-cash-return-vs-cap-rate.png" alt="Cash-on-Cash Return vs. Cap Rate: What's the Difference?" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> <strong>Cap rate</strong> is a
+      property's net operating income divided by its purchase price — it ignores financing
+      entirely. <strong>Cash-on-cash return</strong> is a property's annual pre-tax cash flow
+      divided by the actual cash you invested — it's built around your financing. Buy the same
+      property with more leverage (a smaller down payment) and the cap rate doesn't move, but
+      the cash-on-cash return usually goes up.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>The two formulas</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Cap Rate = NOI &divide; Purchase Price</div>
+        <p>Net operating income (rental income minus operating expenses, before debt service
+          and before income taxes) divided by the property's purchase price. Financing-
+          independent — a useful way to compare properties or gauge market pricing on an
+          apples-to-apples basis.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Cash-on-Cash = Annual Cash Flow &divide; Cash Invested</div>
+        <p>Annual pre-tax cash flow (NOI minus annual debt service) divided by the total cash
+          you put in — down payment, closing costs, and any initial repairs. Reflects the
+          effect of your specific mortgage terms, not just the property.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate both for your own numbers</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="price">Purchase price ($)</label>
+          <input type="number" id="price" min="0" step="1000" placeholder="300000">
+        </div>
+        <div>
+          <label for="income">Annual rental income ($)</label>
+          <input type="number" id="income" min="0" step="100" placeholder="30000">
+        </div>
+        <div>
+          <label for="opex">Annual operating expenses ($)</label>
+          <input type="number" id="opex" min="0" step="100" placeholder="9000">
+        </div>
+        <div>
+          <label for="cash">Total cash invested ($)</label>
+          <input type="number" id="cash" min="0" step="1000" placeholder="80000">
+        </div>
+        <div>
+          <label for="debt">Annual debt service ($)</label>
+          <input type="number" id="debt" min="0" step="100" placeholder="12000">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Net operating income</div>
+          <div class="val" id="result-noi">—</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Cap rate</div>
+          <div class="val" id="result-cap">—</div>
+          <div class="sub">NOI &divide; purchase price</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Annual cash flow</div>
+          <div class="val" id="result-cf">—</div>
+          <div class="sub">NOI &minus; debt service</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Cash-on-cash return</div>
+          <div class="val" id="result-coc">—</div>
+          <div class="sub">cash flow &divide; cash invested</div>
+        </div>
+      </div>
+      <p class="calc-hint">"Operating expenses" excludes mortgage payments (taxes, insurance,
+        maintenance, management, vacancy reserve only). This is a planning aid based on the
+        numbers you enter, not a projection or guarantee of future performance.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>When each one is misleading</h2>
+    <table class="compare">
+      <tr><th>Situation</th><th>What to watch for</th></tr>
+      <tr>
+        <td>Comparing an all-cash listing's cap rate to a leveraged deal's cash-on-cash return</td>
+        <td>They're not the same kind of number — comparing them directly favors whichever
+          one happens to be higher for the wrong reason.</td>
+      </tr>
+      <tr>
+        <td>A very high cash-on-cash return</td>
+        <td>Often a sign of heavy leverage (a small down payment), not necessarily a strong
+          underlying property — check the cap rate too.</td>
+      </tr>
+      <tr>
+        <td>A cap rate quoted by a seller or listing</td>
+        <td>Confirm the NOI inputs; expenses are sometimes understated or a vacancy reserve is
+          left out entirely, inflating the rate.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked</h2>
+    <dl class="faq">
+      <dt>Do cap rate and cash-on-cash return ever match?</dt>
+      <dd>Yes — on an all-cash purchase with no mortgage, annual cash flow equals NOI and cash
+        invested equals the purchase price, so both formulas give the same number.</dd>
+      <dt>Which one should I use to compare two properties?</dt>
+      <dd>Cap rate, if you want a financing-independent comparison. Cash-on-cash return, if you
+        want to know the return on the actual cash you'd be putting into each specific deal
+        given its financing.</dd>
+      <dt>Does either metric include appreciation or loan paydown?</dt>
+      <dd>No. Both are cash-flow metrics for a single year. Equity multiple, IRR, or total
+        return calculations are needed to account for appreciation and principal paydown over
+        a hold period.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Run every return metric on a real deal, not just these two</h3>
+      <p>The Cash-Flow &amp; ROI Tracker and Rental Property Deal Analyzer templates compute
+        cap rate, cash-on-cash return, and cash flow together from one set of inputs — no
+        separate spreadsheets to keep in sync.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../monthly-cash-flow-tracking-rental-property/">tracking
+        cash flow month by month</a> and <a href="../total-return-rental-property/">calculating
+        total return</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../1-percent-rule-rental-property/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">What Is the 1% Rule in Real Estate? (+ Free 1% Rule Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../dscr-for-rental-properties/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">What Is a Good DSCR for a Rental Property? (+ Free DSCR Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../monthly-cash-flow-tracking-rental-property/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">How to Track Rental Property Cash Flow Month by Month (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>, and does not predict or promise
+    any future return. Always verify your own numbers and consult a qualified professional
+    before making an investment decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var ids = ['price', 'income', 'opex', 'cash', 'debt'];
+  var inputs = {};
+  ids.forEach(function (id) { inputs[id] = document.getElementById(id); });
+  var results = document.getElementById('calc-results');
+  var outNoi = document.getElementById('result-noi');
+  var outCap = document.getElementById('result-cap');
+  var outCf = document.getElementById('result-cf');
+  var outCoc = document.getElementById('result-coc');
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  function pct(n) {
+    if (!isFinite(n)) { return '—'; }
+    return (n * 100).toFixed(2) + '%';
+  }
+
+  function recalc() {
+    var price = parseFloat(inputs.price.value);
+    var income = parseFloat(inputs.income.value);
+    var opex = parseFloat(inputs.opex.value);
+    var cash = parseFloat(inputs.cash.value);
+    var debt = parseFloat(inputs.debt.value);
+
+    if ([price, income, opex, cash, debt].some(function (v) { return isNaN(v); })) {
+      results.hidden = true;
+      return;
+    }
+
+    var noi = income - opex;
+    var capRate = price > 0 ? noi / price : NaN;
+    var cashFlow = noi - debt;
+    var coc = cash > 0 ? cashFlow / cash : NaN;
+
+    outNoi.textContent = money.format(noi);
+    outCap.textContent = pct(capRate);
+    outCf.textContent = money.format(cashFlow);
+    outCoc.textContent = pct(coc);
+    results.hidden = false;
+  }
+
+  ids.forEach(function (id) { inputs[id].addEventListener('input', recalc); });
+})();
+</script>
+
+</body>
+</html>

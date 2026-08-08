@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Calculate Total Return on a Rental Property (Cash Flow + Equity) (+ Free Calculator)</title>
+<meta name="description" content="Cash-on-cash return only counts cash flow. Total return also counts the equity you've built through appreciation and loan paydown. How to calculate both, what they leave out, and a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/total-return-rental-property/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="How to Calculate Total Return on a Rental Property (Cash Flow + Equity) (+ Free Calculator)">
+<meta property="og:description" content="Cash-on-cash return only counts cash flow. Total return also counts the equity you've built through appreciation and loan paydown. How to calculate both, what they leave out, and a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/total-return-rental-property/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/total-return-rental-property.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Calculate Total Return on a Rental Property (Cash Flow + Equity) (+ Free Calculator)">
+<meta name="twitter:description" content="Cash-on-cash return only counts cash flow. Total return also counts the equity you've built through appreciation and loan paydown. How to calculate both, what they leave out, and a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/total-return-rental-property.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Calculate Total Return on a Rental Property (Cash Flow + Equity) (+ Free Calculator)",
+  "description": "Cash-on-cash return only counts cash flow. Total return also counts the equity you've built through appreciation and loan paydown. How to calculate both, what they leave out, and a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/total-return-rental-property/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/total-return-rental-property/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/total-return-rental-property.png",
+  "datePublished": "2026-08-05T07:42:55+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Calculate Total Return on a Rental Property",
+      "item": "https://niche-ceo.github.io/5/guides/total-return-rental-property/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is total return on a rental property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Total return combines this year's cash flow with the equity you've built since purchase through loan paydown and appreciation, divided by your total cash invested. It's a blended snapshot of both income and wealth-building, not just one or the other."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is total return different from cash-on-cash return?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cash-on-cash return only counts annual cash flow divided by cash invested. Total return adds equity growth (current equity minus cash invested) into the numerator, so it also credits the property for loan paydown and appreciation that cash-on-cash ignores entirely."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate equity growth on a rental property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Current equity is current estimated value minus current loan balance. Equity growth is current equity minus your total cash invested (down payment, closing costs, and rehab). It's a cumulative figure since purchase, not an annual one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is total return the same as IRR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Total return as calculated here is a simple blended snapshot -- this year's cash flow plus cumulative equity growth, divided by cash invested. It does not account for the timing of cash flows the way an annualized IRR does, so it should be read as a planning aid, not a precise time-weighted return."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>How to Calculate Total Return on a Rental Property</h1>
+    <p class="sub">Cash-on-cash return only counts the check you receive. Total return also
+      counts the equity you're quietly building through loan paydown and appreciation.
+      Here's how to calculate both, and a free calculator.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/total-return-rental-property.png" alt="How to Calculate Total Return on a Rental Property" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Total Return = (This Year's Cash
+      Flow + Equity Growth) &divide; Total Cash Invested, where Equity Growth = Current
+      Equity (value minus loan balance) &minus; Cash Invested. It's a blended snapshot of
+      income <em>and</em> wealth-building since purchase -- not an annualized IRR.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why cash-on-cash return understates your real return</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Cash-on-cash only sees the check</div>
+        <p>Annual cash flow &divide; cash invested tells you the yield on the cash you put
+          in -- nothing else. A property with modest cash flow but heavy loan paydown looks
+          weak by this metric alone, even while it's building real equity.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Equity growth is cumulative, not annual</div>
+        <p>Current equity (value minus loan balance) minus what you originally put in is the
+          wealth you've built since purchase -- through both appreciation and every mortgage
+          payment that chipped away at principal.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Total return blends both</div>
+        <p>Add this year's cash flow to cumulative equity growth, then divide by cash
+          invested. It's the number that answers "how has this investment actually done for
+          me so far," not just "what did it pay me this year."</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own total return</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="cash">Total cash invested ($)</label>
+          <input type="number" id="cash" min="0" step="500" placeholder="42000">
+        </div>
+        <div>
+          <label for="loanbal">Current loan balance ($)</label>
+          <input type="number" id="loanbal" min="0" step="500" placeholder="136500">
+        </div>
+        <div>
+          <label for="value">Current estimated value ($)</label>
+          <input type="number" id="value" min="0" step="500" placeholder="205000">
+        </div>
+        <div>
+          <label for="cashflow">This year's cash flow ($)</label>
+          <input type="number" id="cashflow" step="100" placeholder="3600">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Current equity</div>
+          <div class="val" id="result-equity">&mdash;</div>
+          <div class="sub">value &minus; loan balance</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Equity growth</div>
+          <div class="val" id="result-growth">&mdash;</div>
+          <div class="sub">current equity &minus; cash invested</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Cash-on-cash return</div>
+          <div class="val" id="result-coc">&mdash;</div>
+          <div class="sub">cash flow &divide; cash invested</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Total return since purchase</div>
+          <div class="val" id="result-total">&mdash;</div>
+          <div class="sub">(cash flow + equity growth) &divide; cash invested</div>
+        </div>
+      </div>
+      <p class="calc-hint">Equity growth is cumulative since purchase; cash flow is this
+        year's figure only -- the blend is a snapshot, not an annualized rate. This is a
+        planning aid based on the numbers you enter, not a substitute for your own financial
+        statements.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Three return metrics, three different jobs</h2>
+    <table class="compare">
+      <tr><th>Metric</th><th>What it counts</th><th>What it misses</th></tr>
+      <tr>
+        <td>Cap rate</td>
+        <td>NOI &divide; purchase price</td>
+        <td>Financing, cash flow after debt service, equity growth</td>
+      </tr>
+      <tr>
+        <td>Cash-on-cash return</td>
+        <td>Annual cash flow &divide; cash invested</td>
+        <td>Equity built through paydown and appreciation</td>
+      </tr>
+      <tr>
+        <td>Total return</td>
+        <td>Cash flow + equity growth, &divide; cash invested</td>
+        <td>Time-weighting of cash flows (not a true annualized IRR)</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What is total return on a rental property?</dt>
+      <dd>This year's cash flow plus equity growth since purchase, divided by total cash
+        invested -- a blended snapshot of income and wealth-building together.</dd>
+      <dt>How is total return different from cash-on-cash return?</dt>
+      <dd>Cash-on-cash only counts cash flow. Total return also credits equity growth from
+        loan paydown and appreciation, so it rarely equals cash-on-cash on a property with
+        real equity built up.</dd>
+      <dt>How do you calculate equity growth on a rental property?</dt>
+      <dd>Current equity (value minus loan balance) minus your total cash invested. It's
+        cumulative since purchase, not an annual figure.</dd>
+      <dt>Is total return the same as IRR?</dt>
+      <dd>No -- it's a simple blended snapshot, not a time-weighted annualized return. Treat
+        it as a planning aid, not a precise IRR calculation.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Track cash flow and total return together, every month</h3>
+      <p>The Cash-Flow &amp; ROI Tracker logs monthly income and expenses per property,
+        rolls them into a running annual cash flow total, and calculates cash-on-cash return
+        and total return since purchase across your whole portfolio automatically.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../monthly-cash-flow-tracking-rental-property/">tracking
+        cash flow month by month</a> and <a href="../cash-on-cash-return-vs-cap-rate/">cash-on-cash
+        return vs. cap rate</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../cash-on-cash-return-vs-cap-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Cash-on-Cash Return vs. Cap Rate: What's the Difference? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../monthly-cash-flow-tracking-rental-property/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">How to Track Rental Property Cash Flow Month by Month (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../operating-expense-ratio-rental-property/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">What Is the Operating Expense Ratio for a Rental Property? (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own
+    numbers against your own statements before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var ids = ['cash', 'loanbal', 'value', 'cashflow'];
+  var inputs = {};
+  ids.forEach(function (id) { inputs[id] = document.getElementById(id); });
+  var results = document.getElementById('calc-results');
+  var outEquity = document.getElementById('result-equity');
+  var outGrowth = document.getElementById('result-growth');
+  var outCoc = document.getElementById('result-coc');
+  var outTotal = document.getElementById('result-total');
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  var pct = new Intl.NumberFormat('en-US', { style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+  function recalc() {
+    var cash = parseFloat(inputs.cash.value);
+    var loanbal = parseFloat(inputs.loanbal.value);
+    var value = parseFloat(inputs.value.value);
+    var cashflow = parseFloat(inputs.cashflow.value);
+
+    if ([cash, loanbal, value, cashflow].some(function (v) { return isNaN(v); })) {
+      results.hidden = true;
+      return;
+    }
+
+    var equity = value - loanbal;
+    var growth = equity - cash;
+    var coc = cash <= 0 ? null : cashflow / cash;
+    var total = cash <= 0 ? null : (cashflow + growth) / cash;
+
+    outEquity.textContent = money.format(equity);
+    outGrowth.textContent = money.format(growth);
+    outCoc.textContent = coc === null ? 'N/A' : pct.format(coc);
+    outTotal.textContent = total === null ? 'N/A' : pct.format(total);
+    results.hidden = false;
+  }
+
+  ids.forEach(function (id) { inputs[id].addEventListener('input', recalc); });
+})();
+</script>
+
+</body>
+</html>

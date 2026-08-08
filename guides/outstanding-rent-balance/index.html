@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outstanding Rent Balance: How to Track Who Still Owes Rent (+ Free Calculator)</title>
+<meta name="description" content="A collection rate tells you the trend; an outstanding balance tells you who still owes rent and how much, right now. How to calculate it across a rental portfolio, plus a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/outstanding-rent-balance/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Outstanding Rent Balance: How to Track Who Still Owes Rent (+ Free Calculator)">
+<meta property="og:description" content="A collection rate tells you the trend; an outstanding balance tells you who still owes rent and how much, right now. How to calculate it across a rental portfolio, plus a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/outstanding-rent-balance/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/outstanding-rent-balance.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Outstanding Rent Balance: How to Track Who Still Owes Rent (+ Free Calculator)">
+<meta name="twitter:description" content="A collection rate tells you the trend; an outstanding balance tells you who still owes rent and how much, right now. How to calculate it across a rental portfolio, plus a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/outstanding-rent-balance.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Outstanding Rent Balance: How to Track Who Still Owes Rent (+ Free Calculator)",
+  "description": "A collection rate tells you the trend; an outstanding balance tells you who still owes rent and how much, right now. How to calculate it across a rental portfolio, plus a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/outstanding-rent-balance/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/outstanding-rent-balance/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/outstanding-rent-balance.png",
+  "datePublished": "2026-08-07T19:46:44+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Outstanding Rent Balance: How to Track Who Still Owes Rent",
+      "item": "https://niche-ceo.github.io/5/guides/outstanding-rent-balance/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.3;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-result.highlight { border: 1px solid var(--accent); }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between rent collection rate and outstanding rent balance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rent collection rate is a percentage for a period (rent received divided by rent due) that tells you whether collection is trending up or down overall. Outstanding rent balance is a dollar figure at a point in time (rent due minus rent received, per tenant and summed across the portfolio) that tells you exactly who still owes money and how much -- the follow-up list a rate alone doesn't give you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a partial payment still count toward the outstanding balance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A partial payment reduces the balance due by the amount received, but the remaining unpaid portion still counts as outstanding until it is paid in full. A tenant who paid half their rent is not the same as a tenant who paid nothing -- tracking the actual dollar balance (not just a paid/unpaid flag) keeps that distinction visible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should late fees be included in the outstanding rent balance figure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That depends on how you want to track it, and your lease should be the source of truth for whether a late fee is owed. Many landlords keep base rent balance and late-fee balance as separate line items so a late fee dispute doesn't distort the core rent-owed number. Whichever approach you use, apply it consistently across every unit so portfolio totals stay comparable period to period."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I recheck outstanding rent balances?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At minimum, once around your typical rent due date and again a week or two later once most payments have had time to arrive -- a balance figure only reflects the moment you calculate it, so it goes stale the day after a payment comes in or a new charge is added. Some landlords check weekly during the first two weeks of the month specifically to catch late payers early."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Outstanding Rent Balance: How to Track Who Still Owes Rent</h1>
+    <p class="sub">A collection rate tells you the trend. An outstanding balance tells you
+      exactly who still owes rent and how much, right now -- the actual follow-up list. Here's
+      how to calculate it across a rental portfolio, plus a free calculator.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/outstanding-rent-balance.png" alt="Outstanding Rent Balance: How to Track Who Still Owes Rent" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> for each tenant, subtract the rent
+      they've paid so far this period from the rent they owe -- that difference is their
+      balance due. Add every tenant's balance together for your portfolio's total outstanding
+      rent balance, and count how many tenants have a balance above zero to know how many
+      follow-ups you actually need to make.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>A rate tells you the trend; a balance tells you who</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">A rate hides who</div>
+        <p>"92% collected" sounds fine, but it doesn't say whether that missing 8% is one
+          tenant who's badly behind or several tenants each a little short. The dollar balance,
+          per tenant, is what turns a percentage into an actual list of who to call.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">A balance changes daily</div>
+        <p>Unlike a monthly collection rate, an outstanding balance is a snapshot -- it drops
+          the moment a payment posts and rises the moment a new charge is added. Recheck it
+          regularly rather than trusting a number from earlier in the month.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your portfolio's outstanding balance</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="due">Total rent due this period ($)</label>
+          <input type="number" id="due" min="0" step="50" placeholder="8600">
+        </div>
+        <div>
+          <label for="received">Total rent received so far ($)</label>
+          <input type="number" id="received" min="0" step="50" placeholder="6250">
+        </div>
+        <div>
+          <label for="behind">Tenants currently behind (#)</label>
+          <input type="number" id="behind" min="0" step="1" placeholder="2">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result highlight">
+          <div class="label">Total balance due</div>
+          <div class="val" id="result-balance">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Average balance per tenant behind</div>
+          <div class="val" id="result-avg">&mdash;</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Share of rent roll still outstanding</div>
+          <div class="val" id="result-share">&mdash;</div>
+        </div>
+      </div>
+      <p class="calc-hint">This is an organizational planning aid based on the numbers you
+        enter -- not a substitute for your actual lease documents, ledger, or bank records.
+        It does not calculate late fees, apply state-specific notice requirements, or advise
+        on collections -- verify every figure against your own records before acting on it.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Reading the outstanding share</h2>
+    <table class="compare">
+      <tr><th>Share of rent roll outstanding</th><th>What it suggests</th></tr>
+      <tr>
+        <td>0%</td>
+        <td>Fully collected for the period -- nothing to chase down yet.</td>
+      </tr>
+      <tr>
+        <td>Under 10%</td>
+        <td>Typical for a portfolio with one or two tenants running a few days late --
+          usually resolves on its own within the week.</td>
+      </tr>
+      <tr>
+        <td>10%&ndash;25%</td>
+        <td>Worth a direct follow-up with the specific tenants behind rather than waiting --
+          this is often more than one late payer.</td>
+      </tr>
+      <tr>
+        <td>Above 25%</td>
+        <td>A meaningful share of expected income isn't in yet -- check whether it's
+          concentrated in one large balance or spread across several tenants, since the
+          right next step differs.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked</h2>
+    <dl class="faq">
+      <dt>What is the difference between rent collection rate and outstanding rent balance?</dt>
+      <dd>Rent collection rate is a percentage for a period (rent received divided by rent
+        due) that tells you whether collection is trending up or down overall. Outstanding
+        rent balance is a dollar figure at a point in time (rent due minus rent received, per
+        tenant and summed across the portfolio) that tells you exactly who still owes money
+        and how much -- the follow-up list a rate alone doesn't give you.</dd>
+      <dt>Does a partial payment still count toward the outstanding balance?</dt>
+      <dd>Yes. A partial payment reduces the balance due by the amount received, but the
+        remaining unpaid portion still counts as outstanding until it is paid in full. A
+        tenant who paid half their rent is not the same as a tenant who paid nothing --
+        tracking the actual dollar balance (not just a paid/unpaid flag) keeps that
+        distinction visible.</dd>
+      <dt>Should late fees be included in the outstanding rent balance figure?</dt>
+      <dd>That depends on how you want to track it, and your lease should be the source of
+        truth for whether a late fee is owed. Many landlords keep base rent balance and
+        late-fee balance as separate line items so a late fee dispute doesn't distort the
+        core rent-owed number. Whichever approach you use, apply it consistently across every
+        unit so portfolio totals stay comparable period to period.</dd>
+      <dt>How often should I recheck outstanding rent balances?</dt>
+      <dd>At minimum, once around your typical rent due date and again a week or two later
+        once most payments have had time to arrive -- a balance figure only reflects the
+        moment you calculate it, so it goes stale the day after a payment comes in or a new
+        charge is added. Some landlords check weekly during the first two weeks of the month
+        specifically to catch late payers early.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Track balance due per tenant automatically</h3>
+      <p>The Tenant & Lease Tracker's rent-collection section computes Balance Due and a
+        Paid in Full / Partial / Unpaid status for every unit the moment you enter this
+        period's amount received -- alongside the full lease roster, vacancy rate, and
+        security deposit totals in the same file.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../lease-expiration-tracker/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Lease Expiration Tracker: How to Calculate Days Until Lease End (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../rent-collection-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Rent Collection Rate: How to Calculate It (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../rent-roll/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Rent Roll: How to Calculate Your Portfolio's Total Monthly Rent (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>, and does not predict or promise
+    any future return, appraisal outcome, or loan approval. Always verify current lending
+    requirements and consult a qualified professional before making an investment decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+<!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var ids = ['due', 'received', 'behind'];
+  var inputs = {};
+  ids.forEach(function (id) { inputs[id] = document.getElementById(id); });
+  var results = document.getElementById('calc-results');
+  var outBalance = document.getElementById('result-balance');
+  var outAvg = document.getElementById('result-avg');
+  var outShare = document.getElementById('result-share');
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  function recalc() {
+    var due = parseFloat(inputs.due.value);
+    var received = parseFloat(inputs.received.value);
+    var behind = parseFloat(inputs.behind.value);
+
+    if ([due, received, behind].some(function (v) { return isNaN(v); }) || due <= 0 || behind < 0) {
+      results.hidden = true;
+      return;
+    }
+
+    var balance = due - received;
+    var avg = behind > 0 ? balance / behind : null;
+    var share = balance / due;
+
+    outBalance.textContent = money.format(balance);
+    outAvg.textContent = avg === null ? 'N/A' : money.format(avg);
+    outShare.textContent = (share * 100).toFixed(1) + '%';
+    results.hidden = false;
+  }
+
+  ids.forEach(function (id) { inputs[id].addEventListener('input', recalc); });
+})();
+</script>
+
+</body>
+</html>

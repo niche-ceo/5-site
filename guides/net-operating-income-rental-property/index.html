@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Calculate Net Operating Income (NOI) for a Rental Property (+ Free Calculator)</title>
+<meta name="description" content="Net Operating Income (NOI) is the foundational number behind cap rate, DSCR, and portfolio comparisons. How to calculate it from rent, vacancy, and operating expenses, what it excludes, and a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/net-operating-income-rental-property/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="How to Calculate Net Operating Income (NOI) for a Rental Property (+ Free Calculator)">
+<meta property="og:description" content="Net Operating Income (NOI) is the foundational number behind cap rate, DSCR, and portfolio comparisons. How to calculate it from rent, vacancy, and operating expenses, what it excludes, and a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/net-operating-income-rental-property/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/net-operating-income-rental-property.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Calculate Net Operating Income (NOI) for a Rental Property (+ Free Calculator)">
+<meta name="twitter:description" content="Net Operating Income (NOI) is the foundational number behind cap rate, DSCR, and portfolio comparisons. How to calculate it from rent, vacancy, and operating expenses, what it excludes, and a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/net-operating-income-rental-property.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Calculate Net Operating Income (NOI) for a Rental Property (+ Free Calculator)",
+  "description": "Net Operating Income (NOI) is the foundational number behind cap rate, DSCR, and portfolio comparisons. How to calculate it from rent, vacancy, and operating expenses, what it excludes, and a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/net-operating-income-rental-property/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/net-operating-income-rental-property/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/net-operating-income-rental-property.png",
+  "datePublished": "2026-08-05T06:48:58+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Calculate Net Operating Income (NOI)",
+      "item": "https://niche-ceo.github.io/5/guides/net-operating-income-rental-property/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Net Operating Income (NOI) in real estate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Net Operating Income is a rental property's annual income after operating expenses but before any mortgage payment. It equals effective gross income (rent adjusted for vacancy) minus operating expenses such as property management, repairs and maintenance, property taxes, insurance, and HOA dues. It excludes mortgage principal and interest and excludes capital expenditures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate NOI for a rental property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "First calculate effective monthly rent: monthly rent multiplied by (1 minus vacancy rate). Then calculate monthly operating expenses: property management fee plus repairs and maintenance reserve plus property taxes plus insurance plus HOA or other recurring costs. Subtract operating expenses from effective rent to get monthly NOI, then multiply by 12 for annual NOI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does NOI include the mortgage payment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. NOI is an unlevered figure calculated before any mortgage principal or interest payment, which is what makes it useful for comparing properties regardless of how each one is financed. It's the numerator used in cap rate (NOI divided by purchase price)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between NOI and cash flow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NOI is income before debt service. Cash flow is what's left after also subtracting the mortgage payment (principal and interest) from NOI. Two properties can have the same NOI but very different cash flow depending on how each one is financed."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>How to Calculate Net Operating Income (NOI)</h1>
+    <p class="sub">NOI is the number underneath cap rate, DSCR, and every portfolio comparison
+      you'll ever run. Here's exactly what goes in, what stays out, and a free calculator.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/net-operating-income-rental-property.png" alt="How to Calculate Net Operating Income (NOI)" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> NOI = Effective Gross Income
+      (monthly rent adjusted for vacancy) &minus; Operating Expenses (property management,
+      repairs &amp; maintenance, taxes, insurance, HOA), annualized. It does <strong>not</strong>
+      include your mortgage payment or one-time capital improvements.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What goes in, and what stays out</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Vacancy comes off first</div>
+        <p>NOI starts from effective gross income, not the rent you'd collect in a perfect
+          year. Multiply monthly rent by (1 &minus; vacancy rate) before subtracting anything
+          else.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">NOI excludes your mortgage</div>
+        <p>Principal and interest never appear in the NOI calculation. That's deliberate --
+          it makes NOI an unlevered number you can use to compare a cash deal against a
+          heavily-financed one on equal footing.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">It feeds almost every other metric</div>
+        <p>Cap rate is NOI divided by purchase price. Commercial DSCR is NOI divided by debt
+          service. Blended portfolio cap rate is total NOI divided by total price. Get NOI
+          right and the rest follows.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your own NOI</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="rent">Monthly rent ($)</label>
+          <input type="number" id="rent" min="0" step="10" placeholder="2200">
+        </div>
+        <div>
+          <label for="vacancy">Vacancy rate (%)</label>
+          <input type="number" id="vacancy" min="0" max="100" step="0.5" placeholder="5">
+        </div>
+        <div>
+          <label for="mgmt">Property management (%)</label>
+          <input type="number" id="mgmt" min="0" max="100" step="0.5" placeholder="8">
+        </div>
+        <div>
+          <label for="maint">Repairs &amp; maintenance (% of rent)</label>
+          <input type="number" id="maint" min="0" max="100" step="0.5" placeholder="5">
+        </div>
+        <div>
+          <label for="taxes">Monthly property taxes ($)</label>
+          <input type="number" id="taxes" min="0" step="10" placeholder="240">
+        </div>
+        <div>
+          <label for="insurance">Monthly insurance ($)</label>
+          <input type="number" id="insurance" min="0" step="10" placeholder="95">
+        </div>
+        <div>
+          <label for="hoa">Monthly HOA / other ($)</label>
+          <input type="number" id="hoa" min="0" step="10" placeholder="0">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Effective monthly rent</div>
+          <div class="val" id="result-effrent">&mdash;</div>
+          <div class="sub">rent &times; (1 &minus; vacancy)</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Monthly operating expenses</div>
+          <div class="val" id="result-opex">&mdash;</div>
+          <div class="sub">management + maintenance + taxes + insurance + HOA</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Monthly NOI</div>
+          <div class="val" id="result-monthlynoi">&mdash;</div>
+          <div class="sub">effective rent &minus; operating expenses</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Annual NOI</div>
+          <div class="val" id="result-annualnoi">&mdash;</div>
+          <div class="sub">monthly NOI &times; 12</div>
+        </div>
+      </div>
+      <p class="calc-hint">Excludes mortgage principal and interest and any one-time capital
+        improvements, matching the standard NOI definition used in cap rate. This is a
+        planning aid based on the numbers you enter, not a substitute for your own financial
+        statements.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What counts as an operating expense</h2>
+    <table class="compare">
+      <tr><th>Included in NOI</th><th>Excluded from NOI</th></tr>
+      <tr>
+        <td>Property management fee</td>
+        <td>Mortgage principal &amp; interest</td>
+      </tr>
+      <tr>
+        <td>Repairs &amp; maintenance reserve</td>
+        <td>Capital expenditures (roof, HVAC replacement)</td>
+      </tr>
+      <tr>
+        <td>Property taxes</td>
+        <td>Depreciation (a tax concept, not a cash expense)</td>
+      </tr>
+      <tr>
+        <td>Landlord/hazard insurance</td>
+        <td>Income taxes on rental profit</td>
+      </tr>
+      <tr>
+        <td>HOA dues &amp; other recurring costs</td>
+        <td>Down payment or closing costs (one-time, not operating)</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What is Net Operating Income (NOI) in real estate?</dt>
+      <dd>Annual income after operating expenses but before any mortgage payment: effective
+        gross rent minus property management, repairs &amp; maintenance, taxes, insurance,
+        and HOA.</dd>
+      <dt>How do you calculate NOI for a rental property?</dt>
+      <dd>Effective monthly rent (rent &times; (1 &minus; vacancy)) minus monthly operating
+        expenses, then multiplied by 12 for the annual figure.</dd>
+      <dt>Does NOI include the mortgage payment?</dt>
+      <dd>No -- NOI is unlevered and excludes principal and interest, which is what makes it
+        comparable across differently-financed properties. It's the numerator in cap rate.</dd>
+      <dt>What's the difference between NOI and cash flow?</dt>
+      <dd>Cash flow is NOI minus the mortgage payment. Two properties can share the same NOI
+        but produce very different cash flow depending on financing.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>NOI, cap rate, and cash-on-cash from one set of inputs</h3>
+      <p>The Rental Property Deal Analyzer spreadsheet runs this exact NOI calculation
+        alongside cash-on-cash return and cap rate for a single property, so you enter rent
+        and expenses once and see every return metric update together.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../1-percent-rule-rental-property/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">What Is the 1% Rule in Real Estate? (+ Free 1% Rule Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../cash-on-cash-return-vs-cap-rate/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Cash-on-Cash Return vs. Cap Rate: What's the Difference? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../dscr-for-rental-properties/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">What Is a Good DSCR for a Rental Property? (+ Free DSCR Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own
+    numbers against your own statements before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var ids = ['rent', 'vacancy', 'mgmt', 'maint', 'taxes', 'insurance', 'hoa'];
+  var inputs = {};
+  ids.forEach(function (id) { inputs[id] = document.getElementById(id); });
+  var results = document.getElementById('calc-results');
+  var outEffRent = document.getElementById('result-effrent');
+  var outOpex = document.getElementById('result-opex');
+  var outMonthlyNoi = document.getElementById('result-monthlynoi');
+  var outAnnualNoi = document.getElementById('result-annualnoi');
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  function recalc() {
+    var rent = parseFloat(inputs.rent.value);
+    var vacancy = parseFloat(inputs.vacancy.value);
+    var mgmt = parseFloat(inputs.mgmt.value);
+    var maint = parseFloat(inputs.maint.value);
+    var taxes = parseFloat(inputs.taxes.value);
+    var insurance = parseFloat(inputs.insurance.value);
+    var hoa = parseFloat(inputs.hoa.value);
+
+    if ([rent, vacancy, mgmt, maint, taxes, insurance, hoa].some(function (v) { return isNaN(v); })) {
+      results.hidden = true;
+      return;
+    }
+
+    var effRent = rent * (1 - vacancy / 100);
+    var opex = rent * (mgmt / 100) + rent * (maint / 100) + taxes + insurance + hoa;
+    var monthlyNoi = effRent - opex;
+    var annualNoi = monthlyNoi * 12;
+
+    outEffRent.textContent = money.format(effRent);
+    outOpex.textContent = money.format(opex);
+    outMonthlyNoi.textContent = money.format(monthlyNoi);
+    outAnnualNoi.textContent = money.format(annualNoi);
+    results.hidden = false;
+  }
+
+  ids.forEach(function (id) { inputs[id].addEventListener('input', recalc); });
+})();
+</script>
+
+</body>
+</html>

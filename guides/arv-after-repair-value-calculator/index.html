@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Calculate ARV (After Repair Value) Using Comps (+ Free Calculator)</title>
+<meta name="description" content="After-repair value drives the 70% rule and every fix-and-flip offer. How to estimate ARV from comparable sales using the price-per-square-foot method, plus a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/arv-after-repair-value-calculator/">
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="How to Calculate ARV (After Repair Value) Using Comps (+ Free Calculator)">
+<meta property="og:description" content="After-repair value drives the 70% rule and every fix-and-flip offer. How to estimate ARV from comparable sales using the price-per-square-foot method, plus a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/arv-after-repair-value-calculator/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/arv-after-repair-value-calculator.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Calculate ARV (After Repair Value) Using Comps (+ Free Calculator)">
+<meta name="twitter:description" content="After-repair value drives the 70% rule and every fix-and-flip offer. How to estimate ARV from comparable sales using the price-per-square-foot method, plus a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/arv-after-repair-value-calculator.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Calculate ARV (After Repair Value) Using Comps (+ Free Calculator)",
+  "description": "After-repair value drives the 70% rule and every fix-and-flip offer. How to estimate ARV from comparable sales using the price-per-square-foot method, plus a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/arv-after-repair-value-calculator/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/arv-after-repair-value-calculator/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/arv-after-repair-value-calculator.png",
+  "datePublished": "2026-08-07T09:45:52+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Calculate ARV (After Repair Value)",
+      "item": "https://niche-ceo.github.io/5/guides/arv-after-repair-value-calculator/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem 1.25rem;
+    margin-bottom: 1.1rem;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .back-link { display: inline-block; margin-top: 0.5rem; color: #cfe0d8; text-decoration: none; font-size: 0.9rem; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many comps do I need to estimate ARV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three is the common minimum. More comps reduce the risk that one outlier skews the average, but each additional comp should still meet the same recency, proximity, and condition checklist -- a fourth weak comp isn't better than three strong ones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use active listings or sold comps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sold (closed) comps only. Active and pending listings show what a seller is asking or has provisionally agreed to, not what a buyer actually paid -- only a closed sale confirms real market value."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How recent do comps need to be?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ideally within the last 90 days, and under 6 months in a normal market. In a fast-moving market, lean toward the most recent comps available even if it means fewer of them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does ARV feed into the 70% rule?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ARV is the starting input: the 70% rule multiplies ARV by the rule percentage, then subtracts estimated repair costs, to get the maximum allowable offer. An inflated or under-supported ARV inflates the maximum offer right along with it."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>How to Calculate ARV (After Repair Value)</h1>
+    <p class="sub">The comps-based method behind every real ARV estimate, the checklist for
+      picking usable comps, and a free calculator for your own numbers.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/arv-after-repair-value-calculator.png" alt="How to Calculate ARV (After Repair Value)" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> After-repair value (ARV) is
+      estimated from <strong>comparable sales, not a guess</strong>: find 3 or more recently
+      sold properties in fully renovated condition near the subject property, calculate each
+      comp's sale price per square foot, average those figures, and multiply by the subject
+      property's square footage. Example: comps selling at $148, $152, and $155 per square
+      foot average to $151.67/sqft -- on a 1,600 sqft subject property, that's a base ARV of
+      $242,667, before any adjustment for differences between the comps and the subject.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why comps, not a guess</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">Comps anchor ARV to the real market</div>
+        <p>ARV isn't what you think a renovated property should be worth -- it's what buyers
+          actually paid for comparable renovated properties recently. Every input to the 70%
+          rule and the rehab budget's Deal Summary traces back to this one number, so it has
+          to come from real closed sales, not intuition.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Post-renovation condition matters</div>
+        <p>A comp that sold as-is or mid-renovation understates ARV -- you're pricing the
+          finished product you'll deliver, not the current condition of a comparable
+          property. Fully renovated, move-in-ready comps are the ones that match what you're
+          selling.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Recency and proximity keep comps relevant</div>
+        <p>A comp from 8 months ago or two neighborhoods over answers a different market
+          question. Closer in time and location means the comp reflects the same buyer pool
+          and price conditions your finished flip will actually sell into.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Estimate your own ARV</h2>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="comp1-price">Comp 1 sold price ($)</label>
+          <input type="number" id="comp1-price" min="0" step="1000" placeholder="300000">
+        </div>
+        <div>
+          <label for="comp1-sqft">Comp 1 square footage</label>
+          <input type="number" id="comp1-sqft" min="1" step="10" placeholder="1980">
+        </div>
+        <div>
+          <label for="comp2-price">Comp 2 sold price ($)</label>
+          <input type="number" id="comp2-price" min="0" step="1000" placeholder="287000">
+        </div>
+        <div>
+          <label for="comp2-sqft">Comp 2 square footage</label>
+          <input type="number" id="comp2-sqft" min="1" step="10" placeholder="1890">
+        </div>
+        <div>
+          <label for="comp3-price">Comp 3 sold price ($, optional)</label>
+          <input type="number" id="comp3-price" min="0" step="1000" placeholder="312000">
+        </div>
+        <div>
+          <label for="comp3-sqft">Comp 3 square footage (optional)</label>
+          <input type="number" id="comp3-sqft" min="1" step="10" placeholder="2010">
+        </div>
+        <div>
+          <label for="subject-sqft">Subject property square footage</label>
+          <input type="number" id="subject-sqft" min="1" step="10" placeholder="1600">
+        </div>
+        <div>
+          <label for="adjustment">Adjustment for differences ($, optional)</label>
+          <input type="number" id="adjustment" step="500" placeholder="e.g. -5000">
+        </div>
+      </div>
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Average comp $/sqft</div>
+          <div class="val" id="result-psf">&mdash;</div>
+          <div class="sub" id="result-psf-sub"></div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Base ARV</div>
+          <div class="val" id="result-base">&mdash;</div>
+          <div class="sub">average $/sqft &times; subject square footage</div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Adjusted ARV</div>
+          <div class="val" id="result-adjusted">&mdash;</div>
+          <div class="sub">base ARV plus your adjustment</div>
+        </div>
+      </div>
+      <p class="calc-hint">A planning estimate only, not an appraisal. Use it to sanity-check
+        a licensed appraiser's or agent's comparable-sales opinion before it goes into a 70%
+        rule screen or a purchase offer -- not to replace one.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What makes a comp usable</h2>
+    <table class="compare">
+      <tr><th>Criterion</th><th>Why it matters</th></tr>
+      <tr>
+        <td>Sold (closed), not active or pending</td>
+        <td>Active and pending listings show asking prices, not what a buyer actually paid --
+          only closed sales confirm real market value.</td>
+      </tr>
+      <tr>
+        <td>Recently sold -- ideally within 90 days, under 6 months</td>
+        <td>Older sales reflect a market that may have already moved; lean toward the most
+          recent end of that range in a fast-changing market.</td>
+      </tr>
+      <tr>
+        <td>Close by -- typically within 0.5-1 mile, same neighborhood or school zone</td>
+        <td>Location drives price more than almost any other variable; a comp two
+          neighborhoods over is answering a different question.</td>
+      </tr>
+      <tr>
+        <td>Similar size, bed/bath count, and lot -- within roughly 20%</td>
+        <td>Keeps the price-per-square-foot comparison apples-to-apples instead of blending
+          in a materially different property type.</td>
+      </tr>
+      <tr>
+        <td>Sold in fully renovated, move-in-ready condition</td>
+        <td>You're estimating the value of the finished product you'll deliver, not a
+          property's current as-is condition.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How many comps do I need to estimate ARV?</dt>
+      <dd>Three is the common minimum. More comps reduce the risk that one outlier skews the
+        average, but each additional comp should still meet the same recency, proximity, and
+        condition checklist -- a fourth weak comp isn't better than three strong ones.</dd>
+      <dt>Should I use active listings or sold comps?</dt>
+      <dd>Sold (closed) comps only. Active and pending listings show what a seller is asking
+        or has provisionally agreed to, not what a buyer actually paid -- only a closed sale
+        confirms real market value.</dd>
+      <dt>How recent do comps need to be?</dt>
+      <dd>Ideally within the last 90 days, and under 6 months in a normal market. In a
+        fast-moving market, lean toward the most recent comps available even if it means
+        fewer of them.</dd>
+      <dt>How does ARV feed into the 70% rule?</dt>
+      <dd>ARV is the starting input: the 70% rule multiplies ARV by the rule percentage, then
+        subtracts estimated repair costs, to get the maximum allowable offer. An inflated or
+        under-supported ARV inflates the maximum offer right along with it.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Turn ARV into a full deal analysis</h3>
+      <p>The Fix-&amp;-Flip Rehab Budget spreadsheet's Deal Summary tab takes your Estimated
+        ARV as a direct input and rolls it straight into Total Project Cost, Estimated
+        Profit, ROI, and the 70% Rule Max Allowable Offer -- all four in one place.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../70-percent-rule-house-flipping/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">The 70% Rule for House Flipping: How to Calculate Your Max Offer (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../hard-money-draw-schedule/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Hard Money Draw Schedule: How Rehab Draws Work (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../house-flipping-roi-calculator/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">How to Calculate House Flipping Profit and ROI (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not legal, financial, investment, or tax advice</strong>. Always confirm your own
+    numbers and any purchase decisions independently.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+<!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var subjectSqftInput = document.getElementById('subject-sqft');
+  var adjustmentInput = document.getElementById('adjustment');
+  var results = document.getElementById('calc-results');
+  var outPsf = document.getElementById('result-psf');
+  var outPsfSub = document.getElementById('result-psf-sub');
+  var outBase = document.getElementById('result-base');
+  var outAdjusted = document.getElementById('result-adjusted');
+
+  var comps = [
+    { price: document.getElementById('comp1-price'), sqft: document.getElementById('comp1-sqft') },
+    { price: document.getElementById('comp2-price'), sqft: document.getElementById('comp2-sqft') },
+    { price: document.getElementById('comp3-price'), sqft: document.getElementById('comp3-sqft') }
+  ];
+
+  function money(n) {
+    return '$' + n.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  }
+
+  function compute() {
+    var subjectSqft = parseFloat(subjectSqftInput.value);
+    var adjustment = parseFloat(adjustmentInput.value);
+    if (isNaN(adjustment)) adjustment = 0;
+
+    var psfValues = [];
+    for (var i = 0; i < comps.length; i++) {
+      var price = parseFloat(comps[i].price.value);
+      var sqft = parseFloat(comps[i].sqft.value);
+      if (price > 0 && sqft > 0) {
+        psfValues.push(price / sqft);
+      }
+    }
+
+    if (psfValues.length < 2 || !subjectSqft || subjectSqft <= 0) {
+      results.hidden = true;
+      return;
+    }
+
+    var avgPsf = psfValues.reduce(function (a, b) { return a + b; }, 0) / psfValues.length;
+    var baseArv = avgPsf * subjectSqft;
+    var adjustedArv = baseArv + adjustment;
+
+    outPsf.textContent = '$' + avgPsf.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2}) + '/sqft';
+    outPsfSub.textContent = 'averaged across ' + psfValues.length + ' comp' + (psfValues.length === 1 ? '' : 's');
+    outBase.textContent = money(baseArv);
+    outAdjusted.textContent = money(adjustedArv);
+
+    results.hidden = false;
+  }
+
+  comps.forEach(function (comp) {
+    comp.price.addEventListener('input', compute);
+    comp.sqft.addEventListener('input', compute);
+  });
+  subjectSqftInput.addEventListener('input', compute);
+  adjustmentInput.addEventListener('input', compute);
+})();
+</script>
+
+</body>
+</html>

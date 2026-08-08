@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airbnb Cap Rate: How to Calculate It (+ Free Calculator)</title>
+<meta name="description" content="Cap rate is annual NOI divided by purchase price -- a financing-neutral way to compare short-term rental deals regardless of down payment or loan terms. Here's the formula, why it ignores furnishing costs, and a free calculator.">
+<link rel="canonical" href="https://niche-ceo.github.io/5/guides/airbnb-cap-rate/">
+<!-- FAVICON:START -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<!-- FAVICON:END -->
+<!-- RSS-FEED-LINK:START -->
+<link rel="alternate" type="application/rss+xml" title="CapRate Kit — Spreadsheet Templates for Rental Property Investors" href="https://niche-ceo.github.io/5/feed.xml">
+<!-- RSS-FEED-LINK:END -->
+<!-- SOCIAL-META:START -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CapRate Kit">
+<meta property="og:title" content="Airbnb Cap Rate: How to Calculate It (+ Free Calculator)">
+<meta property="og:description" content="Cap rate is annual NOI divided by purchase price -- a financing-neutral way to compare short-term rental deals regardless of down payment or loan terms. Here's the formula, why it ignores furnishing costs, and a free calculator.">
+<meta property="og:url" content="https://niche-ceo.github.io/5/guides/airbnb-cap-rate/">
+<meta property="og:image" content="https://niche-ceo.github.io/5/pinterest/airbnb-cap-rate.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Airbnb Cap Rate: How to Calculate It (+ Free Calculator)">
+<meta name="twitter:description" content="Cap rate is annual NOI divided by purchase price -- a financing-neutral way to compare short-term rental deals regardless of down payment or loan terms. Here's the formula, why it ignores furnishing costs, and a free calculator.">
+<meta name="twitter:image" content="https://niche-ceo.github.io/5/pinterest/airbnb-cap-rate.png">
+<!-- SOCIAL-META:END -->
+<!-- ARTICLE-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Airbnb Cap Rate: How to Calculate It (+ Free Calculator)",
+  "description": "Cap rate is annual NOI divided by purchase price -- a financing-neutral way to compare short-term rental deals regardless of down payment or loan terms. Here's the formula, why it ignores furnishing costs, and a free calculator.",
+  "url": "https://niche-ceo.github.io/5/guides/airbnb-cap-rate/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niche-ceo.github.io/5/guides/airbnb-cap-rate/"
+  },
+  "image": "https://niche-ceo.github.io/5/pinterest/airbnb-cap-rate.png",
+  "datePublished": "2026-08-08T00:43:10+00:00",
+  "dateModified": "2026-08-08T09:46:23+00:00",
+  "author": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CapRate Kit",
+    "url": "https://niche-ceo.github.io/5/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niche-ceo.github.io/5/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    }
+  },
+  "inLanguage": "en"
+}
+</script>
+<!-- ARTICLE-SCHEMA:END -->
+<!-- BREADCRUMB-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://niche-ceo.github.io/5/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://niche-ceo.github.io/5/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Airbnb Cap Rate: How to Calculate It",
+      "item": "https://niche-ceo.github.io/5/guides/airbnb-cap-rate/"
+    }
+  ]
+}
+</script>
+<!-- BREADCRUMB-SCHEMA:END -->
+<style>
+  :root {
+    --navy: #14253d;
+    --navy-light: #1f3a5f;
+    --accent: #2f7a4d;
+    --paper: #faf8f3;
+    --ink: #1b1b1b;
+    --muted: #5a6472;
+    --border: #e3ded2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: #fff;
+    padding: 3rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: #cfe0d8;
+    margin-bottom: 1.1rem;
+  }
+  .brand a { color: inherit; text-decoration: none; }
+  header.hero h1 {
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    margin: 0 0 0.9rem;
+    font-weight: 700;
+  }
+  header.hero p.sub {
+    font-size: 1.05rem;
+    color: #d7dee6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  section { margin-bottom: 2.75rem; }
+  h2 {
+    font-size: 1.35rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .answer {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    font-size: 1.02rem;
+  }
+  .answer strong { color: var(--navy); }
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+  }
+  .rule-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .rule-card .num {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+  }
+  .rule-card p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .calc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  .calc-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.75rem 1rem;
+    margin-bottom: 0.9rem;
+    align-items: end;
+  }
+  .calc label { display: block; font-weight: 600; font-size: 0.85rem; margin-bottom: 0.35rem; color: var(--navy); }
+  .calc input[type="number"] {
+    width: 100%;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 0.95rem;
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.1rem;
+  }
+  .calc-results[hidden] { display: none; }
+  .calc-result {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+  }
+  .calc-result .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+  .calc-result .val { font-size: 1.4rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+  .calc-result .sub { font-size: 0.85rem; color: var(--muted); margin-top: 0.15rem; }
+  .calc-hint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+  table.compare { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  table.compare th, table.compare td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+  table.compare th { background: var(--paper); color: var(--navy); }
+  table.compare tr:last-child td { border-bottom: none; }
+  dl.faq dt { font-weight: 700; color: var(--navy); margin-top: 1.25rem; }
+  dl.faq dt:first-child { margin-top: 0; }
+  dl.faq dd { margin: 0.35rem 0 0; color: var(--ink); }
+  .cta {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .cta h3 { margin-top: 0; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 0.65rem 1.25rem;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+    background: var(--border);
+    color: var(--muted);
+  }
+  .sibling-links { font-size: 0.9rem; color: var(--muted); margin-top: 0.9rem; }
+  .sibling-links a { color: var(--accent); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 1.25rem 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  footer a { color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calculate cap rate for a short-term rental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cap Rate = Annual Net Operating Income (NOI) / Purchase Price. Annual NOI is gross booking revenue minus operating expenses -- cleaning, platform fees, co-hosting/management, utilities, supplies, property taxes, insurance, HOA, and a furnishing replacement reserve -- but before the mortgage payment. Cap rate never subtracts debt service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why use cap rate instead of cash-on-cash return for an Airbnb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cap rate is financing-neutral: it doesn't change with your down payment percentage, interest rate, or loan term, because it never touches debt service or cash invested. That makes it useful for comparing two short-term rental deals on the strength of the property and its operations alone, separate from how each one happens to be financed. Cash-on-cash return answers a different question -- the actual return on the cash you put in, given your specific financing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's a good cap rate for a short-term rental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no universal target -- it depends on market, property type, and risk tolerance, and it varies by region and asset class. Short-term rental cap rates are also harder to compare across markets than long-term rental cap rates, since local short-term-rental regulation, seasonality, and platform competition all affect achievable occupancy and nightly rate, which flow directly into NOI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does cap rate account for furnishing costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Furnishing and setup costs are a one-time cash outlay that adds to Total Cash Invested, the figure used in cash-on-cash return -- not an ongoing operating expense, so it never enters the NOI calculation cap rate is built from. A property with a large furnishing bill can post a high cap rate and a comparatively low cash-on-cash return at the same time, because the two metrics are measuring different things."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><a href="../../index.html">CapRate Kit</a></div>
+    <h1>Airbnb Cap Rate: How to Calculate It</h1>
+    <p class="sub">Cap rate divides annual NOI by purchase price -- no mortgage, no down
+      payment, no cash-invested figure anywhere in the formula. Here's why that makes it
+      the one short-term-rental return metric that doesn't move when your financing does,
+      plus a free calculator.</p>
+<!-- HERO-IMAGE:START -->
+    <img src="../../pinterest/airbnb-cap-rate.png" alt="Airbnb Cap Rate: How to Calculate It" width="1000" height="1500" loading="lazy" decoding="async" style="max-width:200px; width:100%; height:auto; margin:1.5rem auto 0; display:block; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+    <!-- HERO-IMAGE:END -->
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="answer">
+      <p style="margin:0;"><strong>Short answer:</strong> Cap Rate = Annual NOI &divide;
+      Purchase Price. Annual NOI is gross booking revenue minus operating expenses --
+      cleaning, platform fees, co-hosting/management, utilities, supplies, taxes,
+      insurance, HOA, and a furnishing reserve -- but stops before the mortgage. Because
+      debt service, down payment, and furnishing cash outlay never enter the formula, cap
+      rate is the same number whether you pay all cash or finance with 25% down.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why cap rate doesn't move with your financing</h2>
+    <div class="rule-grid">
+      <div class="rule-card">
+        <div class="num">NOI stops before the mortgage</div>
+        <p>NOI is revenue minus operating expenses only. Debt service (principal +
+          interest) is subtracted afterward for cash flow, but never for NOI -- so cap
+          rate is blind to how the deal is financed.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Purchase price, not cash invested</div>
+        <p>The denominator is the full purchase price, not the down payment or total cash
+          invested. A cash buyer and a 25%-down buyer of the same property compute the
+          exact same cap rate.</p>
+      </div>
+      <div class="rule-card">
+        <div class="num">Furnishing never enters the formula</div>
+        <p>Furnishing and setup spend raises Total Cash Invested for cash-on-cash return,
+          but it's a one-time cash outlay, not an operating expense -- so it has zero
+          effect on NOI or cap rate.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Calculate your Airbnb cap rate</h2>
+    <div class="calc">
+      <p style="margin:0 0 1rem; font-size:0.9rem; color:var(--muted);">Enter the purchase
+        price plus your projected annual gross booking revenue and annual operating
+        expenses (cleaning, platform fees, management, utilities, supplies, taxes,
+        insurance, HOA, furnishing reserve) -- everything except the mortgage.</p>
+
+      <div class="calc-row">
+        <div><label for="price">Purchase price ($)</label><input type="number" id="price" step="1000" placeholder="320000"></div>
+        <div><label for="revenue">Annual gross booking revenue ($)</label><input type="number" id="revenue" step="500" placeholder="48876"></div>
+        <div><label for="opex">Annual operating expenses ($)</label><input type="number" id="opex" step="500" placeholder="25459"></div>
+      </div>
+
+      <div class="calc-results" id="calc-results" hidden>
+        <div class="calc-result">
+          <div class="label">Annual NOI</div>
+          <div class="val" id="result-noi">&mdash;</div>
+          <div class="sub" id="result-noi-sub"></div>
+        </div>
+        <div class="calc-result">
+          <div class="label">Cap rate</div>
+          <div class="val" id="result-cap">&mdash;</div>
+          <div class="sub">Annual NOI &divide; purchase price</div>
+        </div>
+      </div>
+      <p class="calc-hint">Annual NOI = Annual Gross Booking Revenue &minus; Annual
+        Operating Expenses (excluding mortgage). Cap Rate = Annual NOI &divide; Purchase
+        Price. This figure doesn't change if you enter a different down payment or
+        interest rate -- try it. This is a planning aid based on the numbers you enter,
+        not a projection.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Same NOI, any financing, same cap rate</h2>
+    <table class="compare">
+      <tr><th>Buyer</th><th>Down payment</th><th>Cap rate</th><th>Cash-on-cash return</th></tr>
+      <tr>
+        <td>All-cash buyer</td>
+        <td>100%</td>
+        <td>Unchanged</td>
+        <td>Lower -- no leverage amplifying the return on cash in</td>
+      </tr>
+      <tr>
+        <td>25%-down buyer</td>
+        <td>25%</td>
+        <td>Unchanged</td>
+        <td>Higher or lower than the cash buyer, depending on whether the loan rate is
+          below or above the property's unlevered return</td>
+      </tr>
+      <tr>
+        <td>Buyer with a large furnishing bill</td>
+        <td>Any</td>
+        <td>Unchanged -- furnishing isn't in the formula</td>
+        <td>Lower -- furnishing raises total cash invested, the denominator</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How do you calculate cap rate for a short-term rental?</dt>
+      <dd>Annual NOI (gross booking revenue minus operating expenses, before the
+        mortgage) divided by purchase price.</dd>
+      <dt>Why use cap rate instead of cash-on-cash return for an Airbnb?</dt>
+      <dd>Cap rate is financing-neutral -- it ignores down payment, loan terms, and cash
+        invested, so it isolates the property and its operations from how the deal
+        happens to be financed.</dd>
+      <dt>What's a good cap rate for a short-term rental?</dt>
+      <dd>There's no universal target -- it depends on market, property type, and risk
+        tolerance, and short-term-rental regulation and seasonality make cross-market
+        comparisons harder than for long-term rentals.</dd>
+      <dt>Does cap rate account for furnishing costs?</dt>
+      <dd>No -- furnishing is a one-time cash outlay that affects Total Cash Invested
+        (used in cash-on-cash return), not an operating expense, so it never touches NOI
+        or cap rate.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>Model NOI and cap rate alongside every other STR return metric</h3>
+      <p>The Short-Term Rental (Airbnb) Profitability Analyzer builds Annual NOI, Cap
+        Rate, Cash-on-Cash Return, and Annual Cash Flow from your purchase price,
+        financing, peak/off-peak occupancy, and every STR-specific operating cost --
+        cleaning, platform fees, co-hosting, furnishing reserve -- in one workbook.</p>
+      <span class="btn">Coming to Gumroad soon</span>
+      <p class="sibling-links">See also: <a href="../airbnb-cash-on-cash-return/">Airbnb
+        cash-on-cash return</a> and <a href="../airbnb-vs-long-term-rental-calculator/">Airbnb
+        vs. long-term rental comparison</a>.</p>
+    </div>
+  </section>
+  <section>
+  <!-- RELATED-GUIDES:START -->
+  <h2>Related guides</h2>
+  <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.75rem;">
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-break-even-occupancy/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Break-Even Occupancy: How Many Nights Do You Need? (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-cash-on-cash-return/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Cash-on-Cash Return: How to Calculate It (+ Free Calculator)</a>
+    </li>
+    <li style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.9rem 1.1rem;">
+      <a href="../airbnb-furnishing-payback-period/index.html" style="color:var(--navy); font-weight:600; text-decoration:none;">Airbnb Furnishing & Setup Cost Payback: How Long to Recoup It? (+ Free Calculator)</a>
+    </li>
+  </ul>
+  <!-- RELATED-GUIDES:END -->
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">
+    This page is an educational, organizational reference only. It is
+    <strong>not financial, investment, or tax advice</strong>. Always verify your own numbers
+    before making a decision.
+  </p>
+  <p><a href="../../index.html">&larr; Back to CapRate Kit</a></p>
+  <!-- LEGAL-LINKS:START -->
+<p class="legal-links"><a href="../../privacy/index.html">Privacy Policy</a> &middot; <a href="../../terms/index.html">Terms of Sale</a></p>
+<!-- LEGAL-LINKS:END -->
+<p>&copy; 2026 CapRate Kit</p>
+</footer>
+
+<script>
+(function () {
+  var results = document.getElementById('calc-results');
+  var outNoi = document.getElementById('result-noi');
+  var outNoiSub = document.getElementById('result-noi-sub');
+  var outCap = document.getElementById('result-cap');
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  var fields = ['price', 'revenue', 'opex'].map(function (id) {
+    return document.getElementById(id);
+  });
+
+  function compute() {
+    var price = parseFloat(fields[0].value);
+    var revenue = parseFloat(fields[1].value);
+    var opex = parseFloat(fields[2].value);
+
+    if ([price, revenue, opex].some(function (v) { return isNaN(v); })) {
+      results.hidden = true;
+      return;
+    }
+
+    var noi = revenue - opex;
+
+    outNoi.textContent = money.format(noi);
+    outNoiSub.textContent = 'Revenue ' + money.format(revenue) + ' minus operating expenses ' + money.format(opex);
+
+    if (price > 0) {
+      var cap = noi / price;
+      outCap.textContent = (cap * 100).toFixed(2) + '%';
+    } else {
+      outCap.textContent = 'N/A';
+    }
+
+    results.hidden = false;
+  }
+
+  fields.forEach(function (el) {
+    el.addEventListener('input', compute);
+  });
+})();
+</script>
+
+</body>
+</html>
