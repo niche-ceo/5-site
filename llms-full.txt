@@ -710,6 +710,29 @@ Yes -- the same days-remaining and status logic can run down an entire roster of
 
 ---
 
+### Lease Renewal Notice Deadline: When You Must Notify a Tenant (+ Free Calculator)
+https://niche-ceo.github.io/5/guides/lease-renewal-notice-deadline/
+
+The deadline to send a renewal or non-renewal notice isn't the lease end date -- it's the lease end date minus your notice period. A free calculator for the exact date you need to act by.
+
+**Short answer:** Notice deadline = lease end date &minus; required notice period. If a lease ends December 31 and the notice period is 60 days, the deadline to send notice is November 1 -- not December 31. Missing that earlier date, not the lease end date, is what triggers an unwanted auto-renewal or a holdover in most leases.
+
+**Frequently asked**
+
+**Q: How do I calculate a lease renewal notice deadline?**
+Subtract the required notice period, in days, from the lease end date. That result is the last date you can send notice and still meet the requirement.
+
+**Q: Why isn't the lease end date the deadline?**
+Notice periods exist to give the other party lead time before the lease ends. Sending notice on the end date itself is already past the deadline by the full length of the notice period.
+
+**Q: Is there a standard notice period I should use?**
+No -- 30 days is common for month-to-month tenancies, fixed-term leases often specify 60 or 90 days, and some states set their own minimums. Use whatever period your own lease and local law actually require as the input here.
+
+**Q: What happens if I miss the notice deadline?**
+It depends on the lease's own renewal or holdover clause and on local law. Some leases auto-renew, some convert to month-to-month, some require a new agreement. Check your specific lease -- this page isn't legal advice.
+
+---
+
 ### How to Track Rental Property Cash Flow Month by Month (+ Free Calculator)
 https://niche-ceo.github.io/5/guides/monthly-cash-flow-tracking-rental-property/
 
@@ -753,6 +776,29 @@ No -- NOI is unlevered and excludes principal and interest, which is what makes 
 
 **Q: What's the difference between NOI and cash flow?**
 Cash flow is NOI minus the mortgage payment. Two properties can share the same NOI but produce very different cash flow depending on financing.
+
+---
+
+### Overdue Next Actions: How to Track Follow-Up Deadlines in a Deal Pipeline (+ Free Calculator)
+https://niche-ceo.github.io/5/guides/next-action-overdue-tracker/
+
+A pipeline doesn't stall all at once -- it stalls one missed follow-up at a time. A free calculator for flagging a deal's next action as overdue, due soon, or on track from its due date.
+
+**Short answer:** A deal's next action is overdue when its due date has already passed with nothing new logged against it. Days in pipeline can look normal on a stalled deal -- overdue next action is the number that actually catches it, because it's tied to the specific task you committed to, not just how long the deal has existed.
+
+**Frequently asked**
+
+**Q: How do I know if a deal's next action is overdue?**
+Compare the next action's due date to today. If the due date already passed with nothing new logged against it, it's overdue.
+
+**Q: Why track overdue next actions separately from days in pipeline?**
+Days in pipeline can look fine on a deal that's actually stalled. Overdue next action is tied to a specific committed task and date, not overall deal age.
+
+**Q: What should the "due soon" warning window be?**
+There's no universal number -- a 2-3 day window fits a daily review cadence, 5-7 days fits a weekly one. Set it to your own review rhythm.
+
+**Q: What happens once a next action is completed?**
+Update the deal's next action and due date to whatever comes next, then re-check. The overdue flag only describes the current due date.
 
 ---
 
