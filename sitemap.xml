@@ -2,15 +2,42 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://niche-ceo.github.io/5/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/og-image.png</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/brrrr-calculator-lite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/rental-deal-analyzer-lite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/fix-flip-rehab-budget-lite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/cash-flow-roi-tracker-lite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/portfolio-dashboard-lite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/tenant-lease-tracker-lite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/deal-pipeline-crm-lite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/1031-exchange-checklist-lite.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://niche-ceo.github.io/5/screenshots/str-airbnb-analyzer-lite.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/1-percent-rule-rental-property/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/1-percent-rule-rental-property.png</image:loc>
@@ -18,7 +45,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/1031-exchange-boot/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/1031-exchange-boot.png</image:loc>
@@ -26,7 +53,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/1031-exchange-deadlines/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/1031-exchange-deadlines.png</image:loc>
@@ -34,7 +61,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/1031-exchange-depreciation-recapture/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/1031-exchange-depreciation-recapture.png</image:loc>
@@ -42,7 +69,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/1031-exchange-identification-rules/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/1031-exchange-identification-rules.png</image:loc>
@@ -50,7 +77,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/1031-exchange-milestone-checklist/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/1031-exchange-milestone-checklist.png</image:loc>
@@ -58,7 +85,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/1031-exchange-tax-filing-deadline/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/1031-exchange-tax-filing-deadline.png</image:loc>
@@ -66,7 +93,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/70-percent-rule-house-flipping/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/70-percent-rule-house-flipping.png</image:loc>
@@ -74,7 +101,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/airbnb-break-even-occupancy/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/airbnb-break-even-occupancy.png</image:loc>
@@ -82,7 +109,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/airbnb-cap-rate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/airbnb-cap-rate.png</image:loc>
@@ -90,7 +117,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/airbnb-cash-on-cash-return/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/airbnb-cash-on-cash-return.png</image:loc>
@@ -98,7 +125,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/airbnb-furnishing-payback-period/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/airbnb-furnishing-payback-period.png</image:loc>
@@ -106,7 +133,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/airbnb-occupancy-rate-calculator/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/airbnb-occupancy-rate-calculator.png</image:loc>
@@ -114,7 +141,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/airbnb-vs-long-term-rental-calculator/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/airbnb-vs-long-term-rental-calculator.png</image:loc>
@@ -122,7 +149,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/arv-after-repair-value-calculator/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/arv-after-repair-value-calculator.png</image:loc>
@@ -130,7 +157,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/blended-cap-rate-portfolio/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/blended-cap-rate-portfolio.png</image:loc>
@@ -138,7 +165,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/blended-cash-on-cash-return-portfolio/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/blended-cash-on-cash-return-portfolio.png</image:loc>
@@ -146,7 +173,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/brrrr-arv-comes-in-low/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/brrrr-arv-comes-in-low.png</image:loc>
@@ -154,7 +181,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/brrrr-cap-rate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/brrrr-cap-rate.png</image:loc>
@@ -162,7 +189,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/brrrr-cash-on-cash-return/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/brrrr-cash-on-cash-return.png</image:loc>
@@ -170,7 +197,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/brrrr-refinance-timing/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/brrrr-refinance-timing.png</image:loc>
@@ -178,7 +205,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/brrrr-total-cash-invested/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/brrrr-total-cash-invested.png</image:loc>
@@ -186,7 +213,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/cash-on-cash-return-vs-cap-rate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/cash-on-cash-return-vs-cap-rate.png</image:loc>
@@ -194,7 +221,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/days-in-pipeline-real-estate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/days-in-pipeline-real-estate.png</image:loc>
@@ -202,7 +229,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/deal-source-win-rate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/deal-source-win-rate.png</image:loc>
@@ -210,7 +237,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/deal-win-rate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/deal-win-rate.png</image:loc>
@@ -218,7 +245,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/deals-closing-next-30-days/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/deals-closing-next-30-days.png</image:loc>
@@ -226,7 +253,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/dscr-for-rental-properties/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/dscr-for-rental-properties.png</image:loc>
@@ -234,7 +261,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/hard-money-draw-schedule/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/hard-money-draw-schedule.png</image:loc>
@@ -242,7 +269,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/house-flipping-roi-calculator/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/house-flipping-roi-calculator.png</image:loc>
@@ -250,7 +277,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/lease-expiration-tracker/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/lease-expiration-tracker.png</image:loc>
@@ -258,7 +285,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/lease-renewal-notice-deadline/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/lease-renewal-notice-deadline.png</image:loc>
@@ -266,7 +293,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/monthly-cash-flow-tracking-rental-property/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/monthly-cash-flow-tracking-rental-property.png</image:loc>
@@ -274,7 +301,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/net-operating-income-rental-property/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/net-operating-income-rental-property.png</image:loc>
@@ -282,7 +309,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/next-action-overdue-tracker/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/next-action-overdue-tracker.png</image:loc>
@@ -290,7 +317,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/operating-expense-ratio-rental-property/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/operating-expense-ratio-rental-property.png</image:loc>
@@ -298,7 +325,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/outstanding-rent-balance/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/outstanding-rent-balance.png</image:loc>
@@ -306,7 +333,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/pipeline-stage-conversion-rate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/pipeline-stage-conversion-rate.png</image:loc>
@@ -314,7 +341,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/portfolio-debt-service-coverage-ratio/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/portfolio-debt-service-coverage-ratio.png</image:loc>
@@ -322,7 +349,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/portfolio-equity-concentration/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/portfolio-equity-concentration.png</image:loc>
@@ -330,7 +357,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/portfolio-equity-growth/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/portfolio-equity-growth.png</image:loc>
@@ -338,7 +365,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/portfolio-gross-rent-multiplier/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/portfolio-gross-rent-multiplier.png</image:loc>
@@ -346,7 +373,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/portfolio-loan-to-value/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/portfolio-loan-to-value.png</image:loc>
@@ -354,7 +381,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/principal-paydown-vs-appreciation/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/principal-paydown-vs-appreciation.png</image:loc>
@@ -362,7 +389,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/rehab-contingency-budget/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/rehab-contingency-budget.png</image:loc>
@@ -370,7 +397,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/rent-collection-rate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/rent-collection-rate.png</image:loc>
@@ -378,7 +405,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/rent-roll/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/rent-roll.png</image:loc>
@@ -386,7 +413,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/security-deposit-liability/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/security-deposit-liability.png</image:loc>
@@ -394,7 +421,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/seller-financing-rental-property/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/seller-financing-rental-property.png</image:loc>
@@ -402,7 +429,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/subcontractor-deposit-exposure/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/subcontractor-deposit-exposure.png</image:loc>
@@ -410,7 +437,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/total-cash-invested-rental-property/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/total-cash-invested-rental-property.png</image:loc>
@@ -418,7 +445,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/total-return-rental-property/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/total-return-rental-property.png</image:loc>
@@ -426,7 +453,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/vacancy-rate/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/vacancy-rate.png</image:loc>
@@ -434,7 +461,7 @@
   </url>
   <url>
     <loc>https://niche-ceo.github.io/5/guides/weighted-pipeline-value/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://niche-ceo.github.io/5/pinterest/weighted-pipeline-value.png</image:loc>
