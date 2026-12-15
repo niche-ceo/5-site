@@ -53,5 +53,4 @@ Allow: /
 Disallow: /api/
 Disallow: /search
 
-Host: https://niche-ceo.github.io
 Sitemap: https://niche-ceo.github.io/5/sitemap.xml
