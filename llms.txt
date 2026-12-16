@@ -1,6 +1,22 @@
 # CapRate Kit
 
-> Free and premium spreadsheet templates for rental property investors: rental deal analyzer, BRRRR calculator, cash-flow tracker, rehab budget, portfolio dashboard, tenant/lease tracker, deal pipeline CRM, and a 1031-exchange timeline checklist. Templates are organizational tools that use your own supplied assumptions -- not financial, investment, or tax advice.
+> CapRate Kit offers free and upcoming paid Excel and Google Sheets spreadsheet templates and interactive calculator guides built for rental property investors, including a BRRRR calculator, rental deal analyzer, fix-&-flip rehab budget, cash-flow tracker, portfolio dashboard, tenant/lease tracker, deal pipeline CRM, 1031-exchange timeline checklist, and short-term rental (Airbnb) profitability analyzer. Templates are organizational tools that use your own supplied assumptions, not financial, investment, or tax advice.
+
+## Verified Facts
+- **Product name**: CapRate Kit
+- **Free templates**: 9 free Lite `.xlsx` templates available for immediate download with no signup required (BRRRR Deal Calculator, Rental Property Deal Analyzer, Fix-&-Flip Rehab Budget, Cash-Flow & ROI Tracker, Portfolio Dashboard, Tenant & Lease Tracker, Deal Pipeline CRM, 1031-Exchange Timeline Checklist, and Short-Term Rental Profitability Analyzer).
+- **Full templates & Complete Bundle**: Paid full versions add expanded features such as amortization schedules, multi-year projections, and DSCR (total $225 if bought separately). Complete Bundle includes all 9 full templates in one download for $79, coming to Gumroad soon.
+- **File format & compatibility**: Plain Excel (`.xlsx`) and Google Sheets templates; work offline; no app login or signup required for free Lite downloads.
+- **Deployment / hosting**: Hosted on GitHub Pages at https://niche-ceo.github.io/5-site/ (canonical https://niche-ceo.github.io/5/).
+- **Official source repository**: https://github.com/niche-ceo/5-site
+- **Language**: English (en)
+- **Disclaimer**: Organizational and educational tools only; not financial, investment, or tax advice.
+
+## Key Pages
+- [Home](https://niche-ceo.github.io/5/): CapRate Kit home page with all 9 free Lite `.xlsx` template downloads and 54 interactive calculator guides
+- [GitHub Pages Mirror](https://niche-ceo.github.io/5-site/): GitHub Pages repository deployment URL
+- [XML Sitemap](https://niche-ceo.github.io/5/sitemap.xml): Full XML sitemap of pages and guides
+- [RSS Feed](https://niche-ceo.github.io/5/feed.xml): Site RSS feed for new guides and updates
 
 ## Free templates
 - [1031-Exchange Timeline Checklist (Lite)](https://niche-ceo.github.io/5/downloads/1031-Exchange-Timeline-Checklist-Lite.xlsx): Track your 45-day identification and 180-day exchange deadlines from your closing date, plus a 5-step core milestone checklist from QI engagement through Form 8824.
