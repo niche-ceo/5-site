@@ -581,6 +581,72 @@
 }
 </script>
 <!-- GUIDES-ITEMLIST-SCHEMA:END -->
+<!-- FAQ-SCHEMA:START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What free spreadsheet templates does CapRate Kit include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CapRate Kit includes 9 free downloadable Lite .xlsx templates with no signup required: BRRRR Deal Calculator, Rental Property Deal Analyzer, Fix-&-Flip Rehab Budget, Cash-Flow & ROI Tracker, Portfolio Dashboard (up to 3 properties), Tenant & Lease Tracker (up to 3 units), Deal Pipeline CRM (up to 3 deals), 1031-Exchange Timeline Checklist, and Short-Term Rental (Airbnb) Profitability Analyzer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do CapRate Kit templates work offline in Excel and Google Sheets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every template is a plain .xlsx spreadsheet that opens in Microsoft Excel or Google Sheets and works offline. You do not need to create an account, log into a subscription app, or sync your deal data to a cloud portal to download and customize the free Lite files."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between the free Lite templates and the paid full versions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 9 free Lite templates are usable on their own for single-property underwriting or small tracking lists (up to 3 properties in the Portfolio Dashboard, 3 units in the Tenant & Lease Tracker, and 3 deals in the Deal Pipeline CRM). The upcoming paid full versions on Gumroad expand those workbooks with features such as amortization schedules, multi-year projections, and DSCR calculations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does the CapRate Kit Complete Bundle cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Complete Bundle includes all 9 full spreadsheet templates in one download for $79, compared with $225 if you buy all 9 full templates separately. Both the individual full templates and the $79 Complete Bundle are built and coming to Gumroad soon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which metrics and calculators can you run before downloading a spreadsheet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can use the free interactive guides and calculators on this site to check 1031 exchange deadlines, BRRRR refinance timing, the 1% Rule, the 70% Rule for house flipping, and your property rent roll before entering your assumptions into Excel or Google Sheets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who are CapRate Kit spreadsheets built for, and who are they not for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They are built for residential real estate investors, landlords, BRRRR investors, house flippers, and short-term rental (Airbnb) operators who want transparent, editable spreadsheet math without another monthly software subscription. They are not cloud-based enterprise property management SaaS, mobile apps, or multi-user portals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do CapRate Kit templates provide financial, investment, or tax advice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All CapRate Kit templates and calculators are organizational and educational tools only, and every result depends on the assumptions you enter. Always verify your numbers and consult a qualified financial, legal, or tax professional, along with official guidance such as IRS Form 8824 for like-kind exchanges and IRS Publication 527 for residential rental property rules."
+      }
+    }
+  ]
+}
+</script>
+<!-- FAQ-SCHEMA:END -->
 <style>
   :root {
     --navy: #14253d;
@@ -715,6 +781,65 @@
     font-size: 0.85rem;
   }
   footer .disclaimer { max-width: 620px; margin: 0 auto 1rem; }
+  .section-intro {
+    color: var(--muted);
+    margin: 0 0 1.25rem;
+    font-size: 0.96rem;
+  }
+  .section-intro a,
+  .faq-item a {
+    color: var(--accent);
+    font-weight: 600;
+    text-underline-offset: 2px;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fff;
+  }
+  .template-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    min-width: 560px;
+  }
+  .template-table th,
+  .template-table td {
+    padding: 0.85rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.93rem;
+    vertical-align: top;
+  }
+  .template-table th {
+    background: var(--paper);
+    color: var(--navy);
+    font-weight: 700;
+  }
+  .template-table tr:last-child td {
+    border-bottom: none;
+  }
+  .faq-list {
+    display: grid;
+    gap: 1rem;
+  }
+  .faq-item {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem 1.4rem;
+  }
+  .faq-item h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.05rem;
+    color: var(--navy);
+  }
+  .faq-item p {
+    margin: 0;
+    color: var(--ink);
+    font-size: 0.95rem;
+  }
 </style>
 <script src="https://api.monstly.com/b.js" data-site="site_632c0cf4b2d5" defer></script>
 </head>
@@ -1262,6 +1387,84 @@
     <p>Built for rental property investors who want a clear, editable spreadsheet — not
       another app to log into. Every template is plain Excel/Google Sheets, works offline,
       and is yours to keep and customize.</p>
+  </section>
+
+  <section id="lite-vs-full">
+    <h2>How do the free Lite templates compare to the full bundle?</h2>
+    <p class="section-intro">You can download all 9 Lite Excel and Google Sheets templates today for $0 with no signup, or wait for the upcoming Gumroad launch to get all 9 expanded full versions in the $79 Complete Bundle ($225 value bought separately). If you are checking rental math first, review our <a href="guides/cash-on-cash-return-vs-cap-rate/">cash-on-cash return vs. cap rate guide</a> and <a href="guides/net-operating-income-rental-property/">Net Operating Income (NOI) calculator</a>.</p>
+    <div class="table-wrap">
+      <table class="template-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Free Lite Templates (Live Now)</th>
+            <th>Full Templates &amp; Complete Bundle (Coming Soon)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Price &amp; availability</strong></td>
+            <td>$0, direct <code>.xlsx</code> download with no signup required</td>
+            <td>$79 Complete Bundle for all 9 full templates ($225 total separately), coming to Gumroad soon</td>
+          </tr>
+          <tr>
+            <td><strong>Included spreadsheets</strong></td>
+            <td>9 Lite workbooks: BRRRR, Rental Analyzer, Fix-&amp;-Flip, Cash-Flow, Portfolio, Tenant/Lease, Deal Pipeline CRM, 1031 Checklist, and Airbnb Analyzer</td>
+            <td>Expanded full versions of all 9 spreadsheets in a single download</td>
+          </tr>
+          <tr>
+            <td><strong>Format &amp; offline use</strong></td>
+            <td>Plain Excel (<code>.xlsx</code>) and Google Sheets; works offline with no app login</td>
+            <td>Plain Excel (<code>.xlsx</code>) and Google Sheets; yours to keep and customize offline</td>
+          </tr>
+          <tr>
+            <td><strong>Tracking limits</strong></td>
+            <td>Single-property analyzers; up to 3 properties in Portfolio Dashboard, 3 units in Tenant &amp; Lease Tracker, and 3 deals in Deal Pipeline CRM</td>
+            <td>Expanded capacity for larger portfolios and deeper multi-property tracking</td>
+          </tr>
+          <tr>
+            <td><strong>Advanced financial schedules</strong></td>
+            <td>Core metrics: monthly cash flow, cap rate, cash-on-cash return, 70% Rule max offer, RevPAR, and 45-day/180-day 1031 milestones</td>
+            <td>Adds features such as amortization schedules, multi-year projections, and DSCR</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>What should you know before downloading CapRate Kit templates?</h2>
+    <p class="section-intro">Verified answers on file formats, Lite limits, Complete Bundle pricing, and how these spreadsheets fit your rental property workflow.</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>What free spreadsheet templates does CapRate Kit include?</h3>
+        <p>CapRate Kit includes 9 free downloadable Lite <code>.xlsx</code> templates with no signup required: BRRRR Deal Calculator, Rental Property Deal Analyzer, Fix-&amp;-Flip Rehab Budget, Cash-Flow &amp; ROI Tracker, Portfolio Dashboard (up to 3 properties), Tenant &amp; Lease Tracker (up to 3 units), Deal Pipeline CRM (up to 3 deals), 1031-Exchange Timeline Checklist, and Short-Term Rental (Airbnb) Profitability Analyzer.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do CapRate Kit templates work offline in Excel and Google Sheets?</h3>
+        <p>Yes. Every template is a plain <code>.xlsx</code> spreadsheet that opens in Microsoft Excel or Google Sheets and works offline. You do not need to create an account, log into a subscription app, or sync your deal data to a cloud portal to download and customize the free Lite files.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is the difference between the free Lite templates and the paid full versions?</h3>
+        <p>The 9 free Lite templates are usable on their own for single-property underwriting or small tracking lists (up to 3 properties in the Portfolio Dashboard, 3 units in the Tenant &amp; Lease Tracker, and 3 deals in the Deal Pipeline CRM). The upcoming paid full versions on Gumroad expand those workbooks with features such as amortization schedules, multi-year projections, and DSCR calculations.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much does the CapRate Kit Complete Bundle cost?</h3>
+        <p>The Complete Bundle includes all 9 full spreadsheet templates in one download for $79, compared with $225 if you buy all 9 full templates separately. Both the individual full templates and the $79 Complete Bundle are built and coming to Gumroad soon.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Which metrics and calculators can you run before downloading a spreadsheet?</h3>
+        <p>You can use the free interactive guides and calculators on this site to check your <a href="guides/1031-exchange-deadlines/">1031 exchange deadlines calculator</a>, <a href="guides/brrrr-refinance-timing/">BRRRR refinance timing guide</a>, <a href="guides/1-percent-rule-rental-property/">1% Rule guide</a>, <a href="guides/70-percent-rule-house-flipping/">70% Rule calculator</a>, and <a href="guides/rent-roll/">rent roll guide</a> before entering your assumptions into Excel or Google Sheets.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Who are CapRate Kit spreadsheets built for, and who are they not for?</h3>
+        <p>They are built for residential real estate investors, landlords, BRRRR investors, house flippers, and short-term rental (Airbnb) operators who want transparent, editable spreadsheet math without another monthly software subscription. They are not cloud-based enterprise property management SaaS, mobile apps, or multi-user portals.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do CapRate Kit templates provide financial, investment, or tax advice?</h3>
+        <p>No. All CapRate Kit templates and calculators are organizational and educational tools only, and every result depends on the assumptions you enter. Always verify your numbers and consult a qualified financial, legal, or tax professional, along with official guidance such as <a href="https://www.irs.gov/forms-pubs/about-form-8824" target="_blank" rel="noopener">IRS Form 8824</a> for like-kind exchanges and <a href="https://www.irs.gov/forms-pubs/about-publication-527" target="_blank" rel="noopener">IRS Publication 527</a> for residential rental property rules.</p>
+      </div>
+    </div>
   </section>
 </main>
 
